@@ -1,0 +1,139 @@
+{
+ "pattern_id": "fan",
+ "control": true,
+ "misprints": [
+  5
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 5,
+    "problem": "Row 5 reads 'Knit 2 together, knit 6, knit 2 together', which uses only 10 stitches. After row 4 there are 11 stitches on the needle, so one stitch is left over. The row also leaves 8 stitches, which cannot work with the 9-stitch repeat of row 7.",
+    "correction": "Row 5 should read 'Knit 2 together, knit 7, knit 2 together' (11 stitches in, 9 out). That matches the 9-stitch repeat of row 7."
+   }
+  ],
+  "summary": "Pattern 'fan' (9-stitch repeat) has one misprint. Row 5 says knit 6 where knit 7 is needed: after row 4 there are 11 stitches, but the printed row 5 only uses 10, leaving 8 stitches that row 7 cannot work with. Rows 1-4, 6 and 7 knit correctly as printed. The knit_rows ledger reported gaps after rows 4 and 5, both traced to row 5."
+ },
+ "trace_id": "cc26e796f88244ecb0ac8fcda7253395",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 6, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k2, (yo, k1)x5, yo, k2"
+     },
+     {
+      "row": 2,
+      "before_star": "",
+      "repeat": "p2, k11, p2"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k2tog, k11, k2tog"
+     },
+     {
+      "row": 4,
+      "before_star": "",
+      "repeat": "p2tog, p9, p2tog"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k2tog, k6, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k2, (yo, k1)x5, yo, k2"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 9,
+      "leaves": 15
+     },
+     {
+      "row": 2,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 3,
+      "uses": 15,
+      "leaves": 13
+     },
+     {
+      "row": 4,
+      "uses": 13,
+      "leaves": 11
+     },
+     {
+      "row": 5,
+      "uses": 10,
+      "leaves": 8
+     },
+     {
+      "row": 7,
+      "uses": 9,
+      "leaves": 15
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 4,
+      "at_row": 5,
+      "stitches_left": 11,
+      "stitches_needed": 10
+     },
+     {
+      "after_row": 5,
+      "at_row": 7,
+      "stitches_left": 8,
+      "stitches_needed": 9
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 5,
+      "problem": "Row 5 reads 'Knit 2 together, knit 6, knit 2 together', which uses only 10 stitches. After row 4 there are 11 stitches on the needle, so one stitch is left over. The row also leaves 8 stitches, which cannot work with the 9-stitch repeat of row 7.",
+      "correction": "Row 5 should read 'Knit 2 together, knit 7, knit 2 together' (11 stitches in, 9 out). That matches the 9-stitch repeat of row 7."
+     }
+    ],
+    "summary": "Pattern 'fan' (9-stitch repeat) has one misprint. Row 5 says knit 6 where knit 7 is needed: after row 4 there are 11 stitches, but the printed row 5 only uses 10, leaving 8 stitches that row 7 cannot work with. Rows 1-4, 6 and 7 knit correctly as printed. The knit_rows ledger reported gaps after rows 4 and 5, both traced to row 5."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 5639,
+ "output_tokens": 3534,
+ "seconds": 17.5,
+ "version": "1.1",
+ "run": 1,
+ "delivery": "not sent"
+}

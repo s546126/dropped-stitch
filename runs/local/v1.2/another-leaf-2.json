@@ -1,0 +1,196 @@
+{
+ "pattern_id": "another-leaf",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Another Leaf (14-stitch repeat, 106 stitches cast on): all 16 numbered rows were translated and knitted. Each odd row takes 14 stitches per repeat and leaves 15; each even row takes 15 and leaves 14. The count therefore alternates consistently, with no gaps, so every row follows on from the one before. No row's printed instruction is wrong, so the pattern can be knitted exactly as printed."
+ },
+ "trace_id": "7d4920373b6a45e296cd8d2dd8aa99cb",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "another-leaf"
+   },
+   "result": {
+    "stitches_in_one_repeat": 14,
+    "text": "Another Leaf Pattern.\n\n\nPins No. 11; 14 stitches to each pattern. Cast on 106 stitches.\n\nFirst row:--Seam 2, knit 1, knit 2 together, seam 4, knit 2,\nseam 2, bring the thread forward and knit 1, pass the thread\nround the needle, and repeat.\n\nSecond row:--Seam 3, knit 2, seam 2, knit 3, knit 2 together,\nseam 1, knit 2, and repeat.\n\nThird row:--Seam 2, knit 1, knit 2 together, seam 2, knit 2,\nseam 2, knit 1, thread forward and knit 1, thread forward and\nknit 1, and repeat.\n\nFourth row:--Seam 5, knit 2, seam 2, knit 1, knit 2 together,\nseam 1, knit 2, and repeat.\n\nFifth row:--Seam 2, knit 1, knit 2 together, knit 2, seam 2,\nknit 2, thread forward, knit 1, thread forward, knit 2, and repeat.\n\nSixth row:--Seam 7, knit 2, seam 1, knit 2 together, seam 1,\nknit 2, and repeat.\n\nSeventh row:--Seam 2, knit 1, knit 2 together, seam 2, knit 3,\nthread forward and knit 1, thread forward, knit 3, and repeat.\n\nEighth row:--Seam 9, knit 2, knit 2 together, knit 2, and repeat.\n\nNinth row:--Seam 2, thread forward and knit 1, thread round the\nneedle and seam 2, knit 1, knit 2 together, seam 1, knit 5, and repeat.\n\nTenth row:--Seam 4, knit 1, knit 2 together, seam 1, knit 2,\nseam 3, knit 2, and repeat.\n\nEleventh row:--Seam 2, knit 1, thread forward and knit 1,\nthread forward, knit 1, seam 2, knit 1, knit 2 together, seam 1,\nknit 3, and repeat.\n\nTwelfth row:--Seam 2, knit 1, knit 2 together, seam 1, knit 2,\nseam 5, knit 2, and repeat.\n\nThirteenth row:--Seam 2, knit 2, thread forward and knit 1,\nthread forward and knit 2, seam 2, knit 1, knit 2 together, knit 2,\nand repeat.\n\nFourteenth row:--Seam 1, knit 2 together, seam 1, knit 2,\nseam 7, knit 2, and repeat.\n\nFifteenth row:--Seam 2, knit 3, thread forward and knit 1, thread\nforward, knit 3, seam 2, knit 1, knit 2 together, and repeat.\n\nSixteenth row:--Knit 2 together, knit 2, seam 9, knit 2, and\nrepeat.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "p2, k1, k2tog, p4, k2, p2, yo, k1, yo"
+     },
+     {
+      "row": 2,
+      "repeat": "p3, k2, p2, k3, k2tog, p1, k2"
+     },
+     {
+      "row": 3,
+      "repeat": "p2, k1, k2tog, p2, k2, p2, k1, yo, k1, yo, k1"
+     },
+     {
+      "row": 4,
+      "repeat": "p5, k2, p2, k1, k2tog, p1, k2"
+     },
+     {
+      "row": 5,
+      "repeat": "p2, k1, k2tog, k2, p2, k2, yo, k1, yo, k2"
+     },
+     {
+      "row": 6,
+      "repeat": "p7, k2, p1, k2tog, p1, k2"
+     },
+     {
+      "row": 7,
+      "repeat": "p2, k1, k2tog, p2, k3, yo, k1, yo, k3"
+     },
+     {
+      "row": 8,
+      "repeat": "p9, k2, k2tog, k2"
+     },
+     {
+      "row": 9,
+      "repeat": "p2, yo, k1, yo, p2, k1, k2tog, p1, k5"
+     },
+     {
+      "row": 10,
+      "repeat": "p4, k1, k2tog, p1, k2, p3, k2"
+     },
+     {
+      "row": 11,
+      "repeat": "p2, k1, yo, k1, yo, k1, p2, k1, k2tog, p1, k3"
+     },
+     {
+      "row": 12,
+      "repeat": "p2, k1, k2tog, p1, k2, p5, k2"
+     },
+     {
+      "row": 13,
+      "repeat": "p2, k2, yo, k1, yo, k2, p2, k1, k2tog, k2"
+     },
+     {
+      "row": 14,
+      "repeat": "p1, k2tog, p1, k2, p7, k2"
+     },
+     {
+      "row": 15,
+      "repeat": "p2, k3, yo, k1, yo, k3, p2, k1, k2tog"
+     },
+     {
+      "row": 16,
+      "repeat": "k2tog, k2, p9, k2"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 16,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 2,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 3,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 4,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 5,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 6,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 7,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 8,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 9,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 10,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 11,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 12,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 13,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 14,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 15,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 16,
+      "uses": 15,
+      "leaves": 14
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Another Leaf (14-stitch repeat, 106 stitches cast on): all 16 numbered rows were translated and knitted. Each odd row takes 14 stitches per repeat and leaves 15; each even row takes 15 and leaves 14. The count therefore alternates consistently, with no gaps, so every row follows on from the one before. No row's printed instruction is wrong, so the pattern can be knitted exactly as printed."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 7669,
+ "output_tokens": 3981,
+ "seconds": 18.06,
+ "version": "1.2",
+ "run": 2,
+ "delivery": "not sent"
+}

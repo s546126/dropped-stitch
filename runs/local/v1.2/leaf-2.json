@@ -1,0 +1,143 @@
+{
+ "pattern_id": "leaf",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Pattern 'leaf' (12-stitch repeat, Pins No. 10). I translated and knitted all ten non-seamed rows (1, 3, 5, 7, 9, 11, 13, 15, 17, 19). Every repeat uses 12 stitches and leaves 12, and the gaps list is empty, so the row-to-row stitch counts are consistent. No row instruction is wrong, so no misprints are listed. Seamed rows (2, 4, 6, 8, 10, 12, 14, 16, 18, 20) were skipped as instructed. One thing outside the scope of the row check: the cast-on of 116 is not a multiple of the 12-stitch repeat (116 = 9 x 12 + 8), so the pattern will not end on a full repeat unless the edge stitches are adjusted. This is a cast-on note, not a row error, so I did not list it as a misprint."
+ },
+ "trace_id": "c3809866b8524e129a0261eafc3f4ecf",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "leaf"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Leaf Pattern.\n\n\nPins No. 10. Cast on 116; 12 stitches to a pattern.\n\nFirst row:--Knit 1, make 1, knit 3, knit 2 together, knit 1,\nknit 2 together, knit 3, make 1, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2, make 1, knit 2, knit 2 together, knit 1,\nknit 2 together, knit 2, make 1, knit 1, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 3, make 1, knit 1, knit 2 together, knit 1,\nknit 2 together, knit 1, make 1, knit 2, and repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 4, make 1, knit 2 together, knit 1, knit 2\ntogether, make 1, knit 3, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 5, make 1, slip 1, knit 2 together and bring\nthe slipped stitch over, make 1, knit 4, and repeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, knit 2 together, knit 3, make 1, knit 1,\nmake 1, knit 3, knit 2 together, and repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1, knit 2 together, knit 2, make 1, knit 3,\nmake 1, knit 2, knit 2 together, and repeat.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1, knit 2 together, knit 1, make 1, knit 5,\nmake 1, knit 1, knit 2 together, and repeat.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 1, knit 2 together, make 1, knit 7,\nmake 1, knit 2 together, and repeat.\n\nEighteenth row:--Seamed.\n\nNineteenth row:--Knit 2 together, make 1, knit 9,* make 1,\nslip 1, knit 2 together and bring the slipped stitch over, make 1,\nknit 9, repeat from * to end, and then begin first row.\n\nTwentieth row:--Seamed.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "k1, yo, k3, k2tog, k1, k2tog, k3, yo"
+     },
+     {
+      "row": 3,
+      "repeat": "k2, yo, k2, k2tog, k1, k2tog, k2, yo, k1"
+     },
+     {
+      "row": 5,
+      "repeat": "k3, yo, k1, k2tog, k1, k2tog, k1, yo, k2"
+     },
+     {
+      "row": 7,
+      "repeat": "k4, yo, k2tog, k1, k2tog, yo, k3"
+     },
+     {
+      "row": 9,
+      "repeat": "k5, yo, sk2p, yo, k4"
+     },
+     {
+      "row": 11,
+      "repeat": "k1, k2tog, k3, yo, k1, yo, k3, k2tog"
+     },
+     {
+      "row": 13,
+      "repeat": "k1, k2tog, k2, yo, k3, yo, k2, k2tog"
+     },
+     {
+      "row": 15,
+      "repeat": "k1, k2tog, k1, yo, k5, yo, k1, k2tog"
+     },
+     {
+      "row": 17,
+      "repeat": "k1, k2tog, yo, k7, yo, k2tog"
+     },
+     {
+      "row": 19,
+      "before_star": "k2tog, yo, k9,",
+      "repeat": "yo, sk2p, yo, k9"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 10,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 3,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 5,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 7,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 9,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 11,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 13,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 15,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 17,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 19,
+      "uses": 12,
+      "leaves": 12
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Pattern 'leaf' (12-stitch repeat, Pins No. 10). I translated and knitted all ten non-seamed rows (1, 3, 5, 7, 9, 11, 13, 15, 17, 19). Every repeat uses 12 stitches and leaves 12, and the gaps list is empty, so the row-to-row stitch counts are consistent. No row instruction is wrong, so no misprints are listed. Seamed rows (2, 4, 6, 8, 10, 12, 14, 16, 18, 20) were skipped as instructed. One thing outside the scope of the row check: the cast-on of 116 is not a multiple of the 12-stitch repeat (116 = 9 x 12 + 8), so the pattern will not end on a full repeat unless the edge stitches are adjusted. This is a cast-on note, not a row error, so I did not list it as a misprint."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 6791,
+ "output_tokens": 3585,
+ "seconds": 16.35,
+ "version": "1.2",
+ "run": 2,
+ "delivery": "not sent"
+}

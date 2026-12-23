@@ -1,0 +1,132 @@
+{
+ "pattern_id": "rose-leaf",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Rose-Leaf pattern (19-stitch repeat, 8 rows) knitted as printed with no errors. Each row's stitch count matches the row before it: row 1 uses 19 and leaves 17, rows 2 to 6 stay at 17, row 7 uses 17 and leaves 19, and row 8 uses and leaves 19, so the cycle closes correctly when it begins again at row 1. The ledger reported no gaps. The stitch changes in rows 1 and 7 are deliberate decreases and increases, not printing errors. Row 5 has no \"and repeat\" but its 17 stitches are complete as printed. The pattern can be knitted exactly as printed."
+ },
+ "trace_id": "d5e3f0a3f5f548beaf1240ccc736bb08",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "rose-leaf"
+   },
+   "result": {
+    "stitches_in_one_repeat": 19,
+    "text": "Rose-Leaf Pattern.\n\n\nPins No. 10; 19 stitches to a pattern. Fifteen shades of blue\nfour-thread German wool, and 6 rows of each colour. Cast on\n122 stitches.\n\nFirst row:--Knit 1, seam 2, knit 1, make 1, knit 1, slip 1, knit\n1, pass the slipped stitch over, seam 1, knit 2 together, knit 1,\nseam 1, knit 1, slip 1, knit 1, pass the slipped stitch over, seam 1,\nknit 2 together, knit 1, make 1, and repeat.\n\nSecond row:--Seam 3, knit 1, seam 2, knit 1, seam 2, knit 1,\nseam 4, knit 2, seam 1; repeat.\n\nThird row:--Knit 1, seam 2, knit 1, make 1, knit 1, make 1,\nslip 1, knit 1, pass the slipped stitch over, seam 1, knit 2 together,\nseam 1, slip 1, knit 1, pass the slipped stitch over, seam 1, knit 2\ntogether, make 1, knit 1, make 1, and repeat.\n\nFourth row:--Seam 4, knit 1, seam 1, knit 1, seam 1, knit 1,\nseam 5, knit 2, seam 1, and repeat.\n\nFifth row:--Knit 1, seam 2, knit 1, make 1, knit 3, make 1, slip\n1, knit 2 together, pass the slipped stitch over, seam 1, slip 1, knit\n2 together, pass the slipped stitch over, make 1, knit 3, make 1.\n\nSixth row:--Seam 6, knit 1, seam 7, knit 2, seam 1, and repeat.\n\nSeventh row:--Knit 1, seam 2, knit 1, make 1, knit 5, make 1,\nslip 1, knit 2 together, pass the slipped stitch over, make 1, knit\n5, make 1, and repeat.\n\nEighth row:--Seam 16, knit 2, seam 1, and repeat.\n\nBegin again from the 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k1, p2, k1, yo, k1, skp, p1, k2tog, k1, p1, k1, skp, p1, k2tog, k1, yo"
+     },
+     {
+      "row": 2,
+      "before_star": "",
+      "repeat": "p3, k1, p2, k1, p2, k1, p4, k2, p1"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k1, p2, k1, yo, k1, yo, skp, p1, k2tog, p1, skp, p1, k2tog, yo, k1, yo"
+     },
+     {
+      "row": 4,
+      "before_star": "",
+      "repeat": "p4, k1, p1, k1, p1, k1, p5, k2, p1"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k1, p2, k1, yo, k3, yo, sk2p, p1, sk2p, yo, k3, yo"
+     },
+     {
+      "row": 6,
+      "before_star": "",
+      "repeat": "p6, k1, p7, k2, p1"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k1, p2, k1, yo, k5, yo, sk2p, yo, k5, yo"
+     },
+     {
+      "row": 8,
+      "before_star": "",
+      "repeat": "p16, k2, p1"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 8,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 19,
+      "leaves": 17
+     },
+     {
+      "row": 2,
+      "uses": 17,
+      "leaves": 17
+     },
+     {
+      "row": 3,
+      "uses": 17,
+      "leaves": 17
+     },
+     {
+      "row": 4,
+      "uses": 17,
+      "leaves": 17
+     },
+     {
+      "row": 5,
+      "uses": 17,
+      "leaves": 17
+     },
+     {
+      "row": 6,
+      "uses": 17,
+      "leaves": 17
+     },
+     {
+      "row": 7,
+      "uses": 17,
+      "leaves": 19
+     },
+     {
+      "row": 8,
+      "uses": 19,
+      "leaves": 19
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Rose-Leaf pattern (19-stitch repeat, 8 rows) knitted as printed with no errors. Each row's stitch count matches the row before it: row 1 uses 19 and leaves 17, rows 2 to 6 stay at 17, row 7 uses 17 and leaves 19, and row 8 uses and leaves 19, so the cycle closes correctly when it begins again at row 1. The ledger reported no gaps. The stitch changes in rows 1 and 7 are deliberate decreases and increases, not printing errors. Row 5 has no \"and repeat\" but its 17 stitches are complete as printed. The pattern can be knitted exactly as printed."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 11274,
+ "output_tokens": 8094,
+ "seconds": 33.62,
+ "version": "1.1",
+ "run": 3,
+ "delivery": "not sent"
+}

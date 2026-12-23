@@ -1,0 +1,157 @@
+{
+ "pattern_id": "shawl-diamond",
+ "control": false,
+ "misprints": [
+  13
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 13,
+    "problem": "Printed as 'slip 1, knit 2 together' with no pass-over. As printed, each 12-stitch repeat leaves 13 stitches instead of 12, which throws off the count for row 15 (13 stitches on the needle where 12 are needed).",
+    "correction": "slip 1, knit 2 together, pass the slipped stitch over (sk2p), as in row 9: yo, k2tog, yo, k5, yo, k2tog, yo, sk2p."
+   }
+  ],
+  "summary": "Pattern 'shawl-diamond' (Open Diamond, 12-stitch repeat). I knit all nine non-seamed rows (1, 3, 5, 7, 9, 11, 13, 15, 17). Only row 13 is misprinted: its 'slip 1, knit 2 together' omits 'pass the slipped stitch over', so each repeat leaves 13 stitches instead of 12. The row 15 gap is a knock-on effect of that error. With the pass-over added, the ledger balances throughout. Note: row 13 ends with a trailing 'knit 2 together' after the last repeat, and rows 13 and 15 begin with a single 'knit 1' before the repeat. These edge stitches fall outside the 12-stitch repeat, so I did not count them as misprints. The 240-stitch cast-on is a multiple of 12, so the edge stitches need checking when the shawl is worked."
+ },
+ "trace_id": "40c0b824f44c42bab9ea46aced3af01d",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shawl-diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Open Diamond Pattern for the Centre of a Shawl.\n\n\nTwelve stitches to a pattern. This pattern looks extremely well\nin stripes of scarlet and white, 18 rows of each. For a large\nshawl, cast on 240 stitches.\n\nFirst row:--Make 1, knit 2 together, knit 7, knit 2 together,\nmake 1, knit 1, repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, make 1, knit 2 together, knit 5, knit 2\ntogether, make 1, knit 2, repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 2 together, make 1, knit 2 together,\nknit 3, knit 2 together, make 1, knit 2 together, make 1, knit 1,\nand repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, make 1, knit 2 together, make 1, knit 2\ntogether, knit 1, knit 2 together, make 1, knit 2 together, make 1,\nknit 2, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Make 1, knit 2 together, make 1, knit 2 together,\nmake 1, slip 1, knit 2 together, pass the slipped stitch over, make\n1, knit 2 together, make 1, knit 2 together, make 1, knit 1, and\nrepeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 3, make 1, knit 2 together, make 1, knit 2 together, knit 1,\nand repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1,* make 1, knit 2 together, make 1,\nknit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together,\nand repeat from * at the end of the row, knit 2 together.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1*, knit 2 together, make 1, knit 7, make 1,\nknit 2 together, knit 1, and repeat from *.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 2 together*, make 1, knit 9, make 1,\nslip 1, knit 2 together, pass the slipped stitch over, and repeat from *.\n\nEighteenth row:--Seamed.\n\nBegin again from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k2tog, k7, k2tog, yo, k1"
+     },
+     {
+      "row": 3,
+      "repeat": "k1, yo, k2tog, k5, k2tog, yo, k2"
+     },
+     {
+      "row": 5,
+      "repeat": "yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 7,
+      "repeat": "k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2"
+     },
+     {
+      "row": 9,
+      "repeat": "yo, k2tog, yo, k2tog, yo, sk2p, yo, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 11,
+      "repeat": "k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1"
+     },
+     {
+      "row": 13,
+      "before_star": "k1",
+      "repeat": "yo, k2tog, yo, k5, yo, k2tog, yo, sl1, k2tog"
+     },
+     {
+      "row": 15,
+      "before_star": "k1",
+      "repeat": "k2tog, yo, k7, yo, k2tog, k1"
+     },
+     {
+      "row": 17,
+      "before_star": "k2tog",
+      "repeat": "yo, k9, yo, sk2p"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 9,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 3,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 5,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 7,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 9,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 11,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 13,
+      "uses": 12,
+      "leaves": 13
+     },
+     {
+      "row": 15,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 17,
+      "uses": 12,
+      "leaves": 12
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 13,
+      "at_row": 15,
+      "stitches_left": 13,
+      "stitches_needed": 12
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 13,
+      "problem": "Printed as 'slip 1, knit 2 together' with no pass-over. As printed, each 12-stitch repeat leaves 13 stitches instead of 12, which throws off the count for row 15 (13 stitches on the needle where 12 are needed).",
+      "correction": "slip 1, knit 2 together, pass the slipped stitch over (sk2p), as in row 9: yo, k2tog, yo, k5, yo, k2tog, yo, sk2p."
+     }
+    ],
+    "summary": "Pattern 'shawl-diamond' (Open Diamond, 12-stitch repeat). I knit all nine non-seamed rows (1, 3, 5, 7, 9, 11, 13, 15, 17). Only row 13 is misprinted: its 'slip 1, knit 2 together' omits 'pass the slipped stitch over', so each repeat leaves 13 stitches instead of 12. The row 15 gap is a knock-on effect of that error. With the pass-over added, the ledger balances throughout. Note: row 13 ends with a trailing 'knit 2 together' after the last repeat, and rows 13 and 15 begin with a single 'knit 1' before the repeat. These edge stitches fall outside the 12-stitch repeat, so I did not count them as misprints. The 240-stitch cast-on is a multiple of 12, so the edge stitches need checking when the shawl is worked."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 8732,
+ "output_tokens": 7018,
+ "seconds": 30.96,
+ "version": "1.2",
+ "run": 3,
+ "delivery": "not sent"
+}

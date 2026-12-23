@@ -1,0 +1,154 @@
+{
+ "pattern_id": "fan",
+ "control": true,
+ "misprints": [
+  5
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 5,
+    "problem": "Printed as 'Knit 2 together, knit 6, knit 2 together' which uses only 10 stitches, but the work has 11 stitches on the needle at this point (after row 4), so the row does not fit.",
+    "correction": "Knit 2 together, knit 7, knit 2 together (uses 11 stitches and leaves 9, which matches the 9-stitch repeat and lets row 7 work as Row 1)."
+   }
+  ],
+  "summary": "Checked rows 1-5 and 7 by knitting; rows 6 ('Seamed') was skipped as instructed. Rows 1-4 and 7 fit the stitch counts as printed. Row 5 does not: the printed 'knit 6' leaves one stitch over on 11 stitches. Changing it to 'knit 7' makes the row fit and returns the count to 9 for the repeat. The correction is a best reading of an apparent typo; the book's intent could also differ."
+ },
+ "trace_id": "c289dfa0331a4f9fadb5d2045333167c",
+ "turns": 8,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 6, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*k2, (yo, k1)x5, yo, k2, repeat from *"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*k2, (yo, k1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2, (yo, k1)x5, yo, k2"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 9,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "p2, k11, p2"
+   },
+   "result": {
+    "row": 2,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, k11, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 13
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "p2tog, p9, p2tog"
+   },
+   "result": {
+    "row": 4,
+    "fits": true,
+    "stitches_on_needle": 13,
+    "stitches_after": 11
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k6, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": false,
+    "stitches_on_needle": 11,
+    "row_uses": 10
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k7, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 11,
+    "stitches_after": 9
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2, (yo, k1)x5, yo, k2"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 9,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 5,
+      "problem": "Printed as 'Knit 2 together, knit 6, knit 2 together' which uses only 10 stitches, but the work has 11 stitches on the needle at this point (after row 4), so the row does not fit.",
+      "correction": "Knit 2 together, knit 7, knit 2 together (uses 11 stitches and leaves 9, which matches the 9-stitch repeat and lets row 7 work as Row 1)."
+     }
+    ],
+    "summary": "Checked rows 1-5 and 7 by knitting; rows 6 ('Seamed') was skipped as instructed. Rows 1-4 and 7 fit the stitch counts as printed. Row 5 does not: the printed 'knit 6' leaves one stitch over on 11 stitches. Changing it to 'knit 7' makes the row fit and returns the count to 9 for the repeat. The correction is a best reading of an apparent typo; the book's intent could also differ."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 21691,
+ "output_tokens": 4008,
+ "seconds": 24.19,
+ "version": "1.0",
+ "run": 3
+}

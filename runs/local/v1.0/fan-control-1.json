@@ -1,0 +1,141 @@
+{
+ "pattern_id": "fan",
+ "control": true,
+ "misprints": [
+  5
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 5,
+    "problem": "Row 5 reads 'Knit 2 together, knit 6, knit 2 together' with no repeat. On the 11 stitches left after row 4, this uses only 10, leaving one stitch unworked.",
+    "correction": "Knit 2 together, knit 7, knit 2 together. This uses all 11 stitches and leaves 9, the repeat count, which row 6 (seamed) and row 7 (same as row 1, which needs 9) then require."
+   }
+  ],
+  "summary": "Checked all rows of the Fan pattern (9 stitches to a repeat). Rows 1-4 knit correctly: 9 to 15, 15 to 15, 15 to 13, 13 to 11. Row 5 is misprinted: k2tog, k6, k2tog uses 10 of the 11 stitches on the needle. Correcting 'knit 6' to 'knit 7' gives 9 stitches, which matches row 7 (same as row 1, which needs 9). Row 6 is 'Seamed' and was not knitted. My row 7 test failed only because row 5 left 11 stitches on the needle, so it is not a separate misprint."
+ },
+ "trace_id": "1db17283a59f48c1b18ed0a4e59c36d7",
+ "turns": 6,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 6, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2, *(yo, k1)x5, yo, k2, repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read ' *(yo, k1)x5'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2, (yo, k1)x5, yo, k2"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 9,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "p2, k11, p2"
+   },
+   "result": {
+    "row": 2,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, k11, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 13
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "p2tog, p9, p2tog"
+   },
+   "result": {
+    "row": 4,
+    "fits": true,
+    "stitches_on_needle": 13,
+    "stitches_after": 11
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k6, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": false,
+    "stitches_on_needle": 11,
+    "row_uses": 10
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2, (yo, k1)x5, yo, k2"
+   },
+   "result": {
+    "row": 7,
+    "fits": false,
+    "stitches_on_needle": 11,
+    "row_uses": 9
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 5,
+      "problem": "Row 5 reads 'Knit 2 together, knit 6, knit 2 together' with no repeat. On the 11 stitches left after row 4, this uses only 10, leaving one stitch unworked.",
+      "correction": "Knit 2 together, knit 7, knit 2 together. This uses all 11 stitches and leaves 9, the repeat count, which row 6 (seamed) and row 7 (same as row 1, which needs 9) then require."
+     }
+    ],
+    "summary": "Checked all rows of the Fan pattern (9 stitches to a repeat). Rows 1-4 knit correctly: 9 to 15, 15 to 15, 15 to 13, 13 to 11. Row 5 is misprinted: k2tog, k6, k2tog uses 10 of the 11 stitches on the needle. Correcting 'knit 6' to 'knit 7' gives 9 stitches, which matches row 7 (same as row 1, which needs 9). Row 6 is 'Seamed' and was not knitted. My row 7 test failed only because row 5 left 11 stitches on the needle, so it is not a separate misprint."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 16350,
+ "output_tokens": 3616,
+ "seconds": 20.1,
+ "version": "1.0",
+ "run": 1
+}

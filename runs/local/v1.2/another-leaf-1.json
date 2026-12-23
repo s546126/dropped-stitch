@@ -1,0 +1,212 @@
+{
+ "pattern_id": "another-leaf",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Another Leaf (14-stitch repeat, 16 rows): I knitted all 16 rows as printed. The stitch ledger has no gaps. Each row uses the stitch count the previous row left: rows 1, 3, 5, 7, 9, 11, 13 and 15 use 14 and leave 15, and rows 2, 4, 6, 8, 10, 12, 14 and 16 use 15 and leave 14, so the pattern closes on itself. Two readings were needed: \"thread the needle round\" (rows 1 and 9) is a second yarn-over, since without it row 2 would have no matching count; and the printed \"seam\" is purl. The cast-on of 106 is not a multiple of 14 (seven full repeats and 8 stitches), but the rows say \"and repeat\" without saying how to finish a partial repeat, so I have not counted that as a misprint."
+ },
+ "trace_id": "9fa8afc31df849daa25f010eb2f7beb2",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "another-leaf"
+   },
+   "result": {
+    "stitches_in_one_repeat": 14,
+    "text": "Another Leaf Pattern.\n\n\nPins No. 11; 14 stitches to each pattern. Cast on 106 stitches.\n\nFirst row:--Seam 2, knit 1, knit 2 together, seam 4, knit 2,\nseam 2, bring the thread forward and knit 1, pass the thread\nround the needle, and repeat.\n\nSecond row:--Seam 3, knit 2, seam 2, knit 3, knit 2 together,\nseam 1, knit 2, and repeat.\n\nThird row:--Seam 2, knit 1, knit 2 together, seam 2, knit 2,\nseam 2, knit 1, thread forward and knit 1, thread forward and\nknit 1, and repeat.\n\nFourth row:--Seam 5, knit 2, seam 2, knit 1, knit 2 together,\nseam 1, knit 2, and repeat.\n\nFifth row:--Seam 2, knit 1, knit 2 together, knit 2, seam 2,\nknit 2, thread forward, knit 1, thread forward, knit 2, and repeat.\n\nSixth row:--Seam 7, knit 2, seam 1, knit 2 together, seam 1,\nknit 2, and repeat.\n\nSeventh row:--Seam 2, knit 1, knit 2 together, seam 2, knit 3,\nthread forward and knit 1, thread forward, knit 3, and repeat.\n\nEighth row:--Seam 9, knit 2, knit 2 together, knit 2, and repeat.\n\nNinth row:--Seam 2, thread forward and knit 1, thread round the\nneedle and seam 2, knit 1, knit 2 together, seam 1, knit 5, and repeat.\n\nTenth row:--Seam 4, knit 1, knit 2 together, seam 1, knit 2,\nseam 3, knit 2, and repeat.\n\nEleventh row:--Seam 2, knit 1, thread forward and knit 1,\nthread forward, knit 1, seam 2, knit 1, knit 2 together, seam 1,\nknit 3, and repeat.\n\nTwelfth row:--Seam 2, knit 1, knit 2 together, seam 1, knit 2,\nseam 5, knit 2, and repeat.\n\nThirteenth row:--Seam 2, knit 2, thread forward and knit 1,\nthread forward and knit 2, seam 2, knit 1, knit 2 together, knit 2,\nand repeat.\n\nFourteenth row:--Seam 1, knit 2 together, seam 1, knit 2,\nseam 7, knit 2, and repeat.\n\nFifteenth row:--Seam 2, knit 3, thread forward and knit 1, thread\nforward, knit 3, seam 2, knit 1, knit 2 together, and repeat.\n\nSixteenth row:--Knit 2 together, knit 2, seam 9, knit 2, and\nrepeat.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "p2, k1, k2tog, p4, k2, p2, yo, k1, yo"
+     },
+     {
+      "row": 2,
+      "before_star": "",
+      "repeat": "p3, k2, p2, k3, k2tog, p1, k2"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "p2, k1, k2tog, p2, k2, p2, k1, yo, k1, yo, k1"
+     },
+     {
+      "row": 4,
+      "before_star": "",
+      "repeat": "p5, k2, p2, k1, k2tog, p1, k2"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "p2, k1, k2tog, k2, p2, k2, yo, k1, yo, k2"
+     },
+     {
+      "row": 6,
+      "before_star": "",
+      "repeat": "p7, k2, p1, k2tog, p1, k2"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "p2, k1, k2tog, p2, k3, yo, k1, yo, k3"
+     },
+     {
+      "row": 8,
+      "before_star": "",
+      "repeat": "p9, k2, k2tog, k2"
+     },
+     {
+      "row": 9,
+      "before_star": "",
+      "repeat": "p2, yo, k1, yo, p2, k1, k2tog, p1, k5"
+     },
+     {
+      "row": 10,
+      "before_star": "",
+      "repeat": "p4, k1, k2tog, p1, k2, p3, k2"
+     },
+     {
+      "row": 11,
+      "before_star": "",
+      "repeat": "p2, k1, yo, k1, yo, k1, p2, k1, k2tog, p1, k3"
+     },
+     {
+      "row": 12,
+      "before_star": "",
+      "repeat": "p2, k1, k2tog, p1, k2, p5, k2"
+     },
+     {
+      "row": 13,
+      "before_star": "",
+      "repeat": "p2, k2, yo, k1, yo, k2, p2, k1, k2tog, k2"
+     },
+     {
+      "row": 14,
+      "before_star": "",
+      "repeat": "p1, k2tog, p1, k2, p7, k2"
+     },
+     {
+      "row": 15,
+      "before_star": "",
+      "repeat": "p2, k3, yo, k1, yo, k3, p2, k1, k2tog"
+     },
+     {
+      "row": 16,
+      "before_star": "",
+      "repeat": "k2tog, k2, p9, k2"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 16,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 2,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 3,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 4,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 5,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 6,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 7,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 8,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 9,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 10,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 11,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 12,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 13,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 14,
+      "uses": 15,
+      "leaves": 14
+     },
+     {
+      "row": 15,
+      "uses": 14,
+      "leaves": 15
+     },
+     {
+      "row": 16,
+      "uses": 15,
+      "leaves": 14
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Another Leaf (14-stitch repeat, 16 rows): I knitted all 16 rows as printed. The stitch ledger has no gaps. Each row uses the stitch count the previous row left: rows 1, 3, 5, 7, 9, 11, 13 and 15 use 14 and leave 15, and rows 2, 4, 6, 8, 10, 12, 14 and 16 use 15 and leave 14, so the pattern closes on itself. Two readings were needed: \"thread the needle round\" (rows 1 and 9) is a second yarn-over, since without it row 2 would have no matching count; and the printed \"seam\" is purl. The cast-on of 106 is not a multiple of 14 (seven full repeats and 8 stitches), but the rows say \"and repeat\" without saying how to finish a partial repeat, so I have not counted that as a misprint."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 11427,
+ "output_tokens": 7530,
+ "seconds": 31.15,
+ "version": "1.2",
+ "run": 1,
+ "delivery": "not sent"
+}

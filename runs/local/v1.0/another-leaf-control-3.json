@@ -1,0 +1,436 @@
+{
+ "pattern_id": "another-leaf",
+ "control": true,
+ "misprints": [
+  7
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 7,
+    "problem": "Row 7 uses 14 stitches per repeat, but row 6 leaves 15 stitches on the needle, so the row does not fit the stitch count. As printed: seam 2, knit 1, knit 2 together, seam 2, knit 3, thread forward and knit 1, thread forward, knit 3, and repeat.",
+    "correction": "The stitch count needs one more stitch consumed per repeat, most likely in the plain-knit group after the seam 2 (e.g. 'knit 4' in place of 'knit 3'). This changes the output count too, so check against the intended leaf shape before printing. The pattern cannot be knitted exactly as printed."
+   }
+  ],
+  "summary": "Knitted all 16 rows of Another Leaf. Rows 1-6 and 8-16 fit the stitch count on the needle. Row 7 does not: it consumes 14 stitches per 14-stitch repeat while 15 remain on the needle after row 6. The fix is not uniquely determined from the text, so the correction given is a likely candidate that needs checking against the original. Row 7 is the only misprint found."
+ },
+ "trace_id": "5bd45fb4679249b9897253b9f1f191dc",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "another-leaf"
+   },
+   "result": {
+    "stitches_in_one_repeat": 14,
+    "text": "Another Leaf Pattern.\n\n\nPins No. 11; 14 stitches to each pattern. Cast on 106 stitches.\n\nFirst row:--Seam 2, knit 1, knit 2 together, seam 4, knit 2,\nseam 2, bring the thread forward and knit 1, pass the thread\nround the needle, and repeat.\n\nSecond row:--Seam 3, knit 2, seam 2, knit 3, knit 2 together,\nseam 1, knit 2, and repeat.\n\nThird row:--Seam 2, knit 1, knit 2 together, seam 2, knit 2,\nseam 2, knit 1, thread forward and knit 1, thread forward and\nknit 1, and repeat.\n\nFourth row:--Seam 5, knit 2, seam 2, knit 1, knit 2 together,\nseam 1, knit 2, and repeat.\n\nFifth row:--Seam 2, knit 1, knit 2 together, knit 2, seam 2,\nknit 2, thread forward, knit 1, thread forward, knit 2, and repeat.\n\nSixth row:--Seam 7, knit 2, seam 1, knit 2, seam 1,\nknit 2, and repeat.\n\nSeventh row:--Seam 2, knit 1, knit 2 together, seam 2, knit 3,\nthread forward and knit 1, thread forward, knit 3, and repeat.\n\nEighth row:--Seam 9, knit 2, knit 2 together, knit 2, and repeat.\n\nNinth row:--Seam 2, thread forward and knit 1, thread round the\nneedle and seam 2, knit 1, knit 2 together, seam 1, knit 5, and repeat.\n\nTenth row:--Seam 4, knit 1, knit 2 together, seam 1, knit 2,\nseam 3, knit 2, and repeat.\n\nEleventh row:--Seam 2, knit 1, thread forward and knit 1,\nthread forward, knit 1, seam 2, knit 1, knit 2 together, seam 1,\nknit 3, and repeat.\n\nTwelfth row:--Seam 2, knit 1, knit 2 together, seam 1, knit 2,\nseam 5, knit 2, and repeat.\n\nThirteenth row:--Seam 2, knit 2, thread forward and knit 1,\nthread forward and knit 2, seam 2, knit 1, knit 2 together, knit 2,\nand repeat.\n\nFourteenth row:--Seam 1, knit 2 together, seam 1, knit 2,\nseam 7, knit 2, and repeat.\n\nFifteenth row:--Seam 2, knit 3, thread forward and knit 1, thread\nforward, knit 3, seam 2, knit 1, knit 2 together, and repeat.\n\nSixteenth row:--Knit 2 together, knit 2, seam 9, knit 2, and\nrepeat.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "p2, k1, k2tog, p4, k2, p2, yo, k1, yo, repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "p3, k2, p2, k3, k2tog, p1, k2, repeat"
+   },
+   "result": {
+    "row": 2,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "p2, k1, k2tog, p2, k2, p2, k1, yo, k1, yo, k1, repeat"
+   },
+   "result": {
+    "row": 3,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "p5, k2, p2, k1, k2tog, p1, k2, repeat"
+   },
+   "result": {
+    "row": 4,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "p2, k1, k2tog, k2, p2, k2, yo, k1, yo, k2, repeat"
+   },
+   "result": {
+    "row": 5,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 6,
+    "shorthand": "p7, k2, p1, k2, p1, k2, repeat"
+   },
+   "result": {
+    "row": 6,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "p2, k1, k2tog, p2, k3, yo, k1, yo, k3, repeat"
+   },
+   "result": {
+    "row": 7,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 8,
+    "shorthand": "p9, k2, k2tog, k2, repeat"
+   },
+   "result": {
+    "row": 8,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "p2, yo, k1, yo, p2, k1, k2tog, p1, k5, repeat"
+   },
+   "result": {
+    "row": 9,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 10,
+    "shorthand": "p4, k1, k2tog, p1, k2, p3, k2, repeat"
+   },
+   "result": {
+    "row": 10,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "p2, k1, yo, k1, yo, k1, p2, k1, k2tog, p1, k3, repeat"
+   },
+   "result": {
+    "row": 11,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 12,
+    "shorthand": "p2, k1, k2tog, p1, k2, p5, k2, repeat"
+   },
+   "result": {
+    "row": 12,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "p2, k2, yo, k1, yo, k2, p2, k1, k2tog, k2, repeat"
+   },
+   "result": {
+    "row": 13,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 14,
+    "shorthand": "p1, k2tog, p1, k2, p7, k2, repeat"
+   },
+   "result": {
+    "row": 14,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "p2, k3, yo, k1, yo, k3, p2, k1, k2tog, repeat"
+   },
+   "result": {
+    "row": 15,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 16,
+    "shorthand": "k2tog, k2, p9, k2, repeat"
+   },
+   "result": {
+    "row": 16,
+    "error": "unknown stitch 'repeat'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "p2, k1, k2tog, p4, k2, p2, yo, k1, yo"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "p3, k2, p2, k3, k2tog, p1, k2"
+   },
+   "result": {
+    "row": 2,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "p2, k1, k2tog, p2, k2, p2, k1, yo, k1, yo, k1"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "p5, k2, p2, k1, k2tog, p1, k2"
+   },
+   "result": {
+    "row": 4,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "p2, k1, k2tog, k2, p2, k2, yo, k1, yo, k2"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 6,
+    "shorthand": "p7, k2, p1, k2, p1, k2"
+   },
+   "result": {
+    "row": 6,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "p2, k1, k2tog, p2, k3, yo, k1, yo, k3"
+   },
+   "result": {
+    "row": 7,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 8,
+    "shorthand": "p9, k2, k2tog, k2"
+   },
+   "result": {
+    "row": 8,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "p2, yo, k1, yo, p2, k1, k2tog, p1, k5"
+   },
+   "result": {
+    "row": 9,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 10,
+    "shorthand": "p4, k1, k2tog, p1, k2, p3, k2"
+   },
+   "result": {
+    "row": 10,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "p2, k1, yo, k1, yo, k1, p2, k1, k2tog, p1, k3"
+   },
+   "result": {
+    "row": 11,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 12,
+    "shorthand": "p2, k1, k2tog, p1, k2, p5, k2"
+   },
+   "result": {
+    "row": 12,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "p2, k2, yo, k1, yo, k2, p2, k1, k2tog, k2"
+   },
+   "result": {
+    "row": 13,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 14,
+    "shorthand": "p1, k2tog, p1, k2, p7, k2"
+   },
+   "result": {
+    "row": 14,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "p2, k3, yo, k1, yo, k3, p2, k1, k2tog"
+   },
+   "result": {
+    "row": 15,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 16,
+    "shorthand": "k2tog, k2, p9, k2"
+   },
+   "result": {
+    "row": 16,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 7,
+      "problem": "Row 7 uses 14 stitches per repeat, but row 6 leaves 15 stitches on the needle, so the row does not fit the stitch count. As printed: seam 2, knit 1, knit 2 together, seam 2, knit 3, thread forward and knit 1, thread forward, knit 3, and repeat.",
+      "correction": "The stitch count needs one more stitch consumed per repeat, most likely in the plain-knit group after the seam 2 (e.g. 'knit 4' in place of 'knit 3'). This changes the output count too, so check against the intended leaf shape before printing. The pattern cannot be knitted exactly as printed."
+     }
+    ],
+    "summary": "Knitted all 16 rows of Another Leaf. Rows 1-6 and 8-16 fit the stitch count on the needle. Row 7 does not: it consumes 14 stitches per 14-stitch repeat while 15 remain on the needle after row 6. The fix is not uniquely determined from the text, so the correction given is a likely candidate that needs checking against the original. Row 7 is the only misprint found."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 16461,
+ "output_tokens": 8366,
+ "seconds": 34.36,
+ "version": "1.0",
+ "run": 3
+}

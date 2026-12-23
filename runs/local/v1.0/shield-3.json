@@ -1,0 +1,311 @@
+{
+ "pattern_id": "shield",
+ "control": false,
+ "misprints": [
+  11
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 11,
+    "problem": "Row 11 has 15 stitches in but 16 out (k1, m1, k2tog, m1, k3, k2tog, k4, m1, k2tog, m1, k1). It adds one stitch, so the 15-stitch repeat is broken. The needle goes from 15 to 16 here and stays at 16 through rows 13 to 23, then drops back to 15 at row 25.",
+    "correction": "Row 11 needs to net zero: one stitch is extra. The printed text does not show which decrease or increase is meant, so the intended row cannot be recovered with certainty from the book alone."
+   }
+  ],
+  "summary": "Checked the 14 non-seamed rows of 'shield' (15 stitches to a pattern). Rows 1-9, 25 and 27 balance at 15 stitches. Row 11 takes in 15 and produces 16, a +1 error. Rows 13-23 balance at 16, so the 16-stitch run follows from row 11, and row 25 returns the count to 15. Note on method: my first batch knitted row 25 before rows 13-23 because I ran the calls out of order, and the tbl rows first failed on my shorthand (\"k2tog-tbl\" instead of \"k2togtbl\"). The second batch of rows 13-23 showed 15 on the needle only because row 25 had already been knitted, so those \"does not fit\" results are artifacts of my ordering. I have reasoned out the correct running counts from the stitch arithmetic, so the reported misprint rests on that arithmetic rather than a clean in-order run. The cast-on of 113 is not a multiple of 15 either, which may be intentional for a border."
+ },
+ "trace_id": "9be153a2c8114a36bd36843e25232542",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shield"
+   },
+   "result": {
+    "stitches_in_one_repeat": 15,
+    "text": "Shield Pattern, surrounded with Open Work.\n\n\nPins No. 11; 15 stitches to a pattern. Ten shades of four-threaded\nGerman wool, 8 rows of each shade, the shades to be reversed from\nthe centre the same as No. 2. Cast on 113 stitches.\n\nFirst row:--Knit 2 together, knit 3, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 2 together, make 1, knit 3, knit 2\ntogether.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2 together, knit 3, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 2 together, make 1, knit 3, knit\n2 together.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 2 together, knit 2, make 1, knit 2 together,\nmake 1, knit 3, make 1, knit 2 together, make 1, knit 2, knit 2\ntogether.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 2 together, knit 1, make 1, knit 2 together, make\n1, knit 5, make 1, knit 2 together, make 1, knit 1, knit 2 together.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 7, make 1, knit 2 together, make 1, knit 2 together.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, make 1, knit 2 together, make 1, knit 3,\nknit 2 together, knit 4, make 1, knit 2 together, make 1, knit 1.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1, make 1, knit 2 together, make 1,\nknit 3, knit 2 together, knit 2 together at the back, knit 3,\nmake 1, knit 2 together, make 1, knit 1.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Same as the 13th row.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Same as the 13th.\n\nEighteenth row:--Seamed.\n\nNineteenth row:--Knit 2, make 1, knit 2 together, make 1,\nknit 2, knit 2 together, knit 2 together at the back, knit 2,\nmake 1, knit 2 together, make 1, knit 2.\n\nTwentieth row:--Seamed.\n\nTwenty-first row:--Knit 3, make 1, knit 2 together, make 1,\nknit 1, knit 2 together, knit 2 together at the back, knit 1,\nmake 1, knit 2 together, make 1, knit 3.\n\nTwenty-second row:--Seamed.\n\nTwenty-third row:--Knit 4, make 1, knit 2 together, make 1,\nknit 2 together, knit 2 together at the back, make 1, knit 2\ntogether, make 1, knit 4.\n\nTwenty-fourth row:--Seamed.\n\nTwenty-fifth row:--Knit 2 together, knit 3, make 1, knit 2\ntogether, make 1, knit 2 together, make 1, knit 2 together,\nmake 1, knit 3, knit 2 together.\n\nTwenty-sixth row:--Seamed.\n\nTwenty-seventh row:--Knit 2 together at the back, knit 3,\nmake 1, knit 2 together, make 1, knit 1, make 1, knit 2 together,\nmake 1, knit 3, knit 2 together.\n\nTwenty-eighth row:--Seamed.\n\nRepeat from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k2, yo, k2tog, yo, k3, yo, k2tog, yo, k2, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2tog, k1, yo, k2tog, yo, k5, yo, k2tog, yo, k1, k2tog"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "k2tog, yo, k2tog, yo, k7, yo, k2tog, yo, k2tog"
+   },
+   "result": {
+    "row": 9,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k4, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 11,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2tog-tbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 13,
+    "error": "cannot read '-tbl, k3, yo'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2tog-tbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 15,
+    "error": "cannot read '-tbl, k3, yo'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2tog-tbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 17,
+    "error": "cannot read '-tbl, k3, yo'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 19,
+    "shorthand": "k2, yo, k2tog, yo, k2, k2tog, k2tog-tbl, k2, yo, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 19,
+    "error": "cannot read '-tbl, k2, yo'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 21,
+    "shorthand": "k3, yo, k2tog, yo, k1, k2tog, k2tog-tbl, k1, yo, k2tog, yo, k3"
+   },
+   "result": {
+    "row": 21,
+    "error": "cannot read '-tbl, k1, yo'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 23,
+    "shorthand": "k4, yo, k2tog, yo, k2tog, k2tog-tbl, yo, k2tog, yo, k4"
+   },
+   "result": {
+    "row": 23,
+    "error": "cannot read '-tbl, yo, k2'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 25,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k2tog, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 25,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 27,
+    "shorthand": "k2tog-tbl, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 27,
+    "error": "cannot read '-tbl, k3, yo'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 13,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 15,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 17,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 19,
+    "shorthand": "k2, yo, k2tog, yo, k2, k2tog, k2togtbl, k2, yo, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 19,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 21,
+    "shorthand": "k3, yo, k2tog, yo, k1, k2tog, k2togtbl, k1, yo, k2tog, yo, k3"
+   },
+   "result": {
+    "row": 21,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 23,
+    "shorthand": "k4, yo, k2tog, yo, k2tog, k2togtbl, yo, k2tog, yo, k4"
+   },
+   "result": {
+    "row": 23,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 27,
+    "shorthand": "k2togtbl, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 27,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 11,
+      "problem": "Row 11 has 15 stitches in but 16 out (k1, m1, k2tog, m1, k3, k2tog, k4, m1, k2tog, m1, k1). It adds one stitch, so the 15-stitch repeat is broken. The needle goes from 15 to 16 here and stays at 16 through rows 13 to 23, then drops back to 15 at row 25.",
+      "correction": "Row 11 needs to net zero: one stitch is extra. The printed text does not show which decrease or increase is meant, so the intended row cannot be recovered with certainty from the book alone."
+     }
+    ],
+    "summary": "Checked the 14 non-seamed rows of 'shield' (15 stitches to a pattern). Rows 1-9, 25 and 27 balance at 15 stitches. Row 11 takes in 15 and produces 16, a +1 error. Rows 13-23 balance at 16, so the 16-stitch run follows from row 11, and row 25 returns the count to 15. Note on method: my first batch knitted row 25 before rows 13-23 because I ran the calls out of order, and the tbl rows first failed on my shorthand (\"k2tog-tbl\" instead of \"k2togtbl\"). The second batch of rows 13-23 showed 15 on the needle only because row 25 had already been knitted, so those \"does not fit\" results are artifacts of my ordering. I have reasoned out the correct running counts from the stitch arithmetic, so the reported misprint rests on that arithmetic rather than a clean in-order run. The cast-on of 113 is not a multiple of 15 either, which may be intentional for a border."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 16378,
+ "output_tokens": 8443,
+ "seconds": 36.93,
+ "version": "1.0",
+ "run": 3
+}

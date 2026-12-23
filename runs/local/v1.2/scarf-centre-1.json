@@ -1,0 +1,106 @@
+{
+ "pattern_id": "scarf-centre",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Pattern 'scarf-centre' (16-stitch repeat, 1 edge stitch each side). Rows 1, 3, 5, 7, 9 and 11 were knitted as printed; each uses and leaves 16 stitches with no gaps. Rows 2, 4, 6, 8, 10 and 12 are \"Seamed\" and were skipped. No misprints found; the pattern can be knitted exactly as printed."
+ },
+ "trace_id": "b411e42dbf124fc29d1b9dfbc7dff614",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "scarf-centre"
+   },
+   "result": {
+    "stitches_in_one_repeat": 16,
+    "text": "Beautiful Pattern for a Scarf. (Centre.)\n\n\nOnly 1 stitch is for the edge at each side, the pattern is of 16 stitches.\n\nFirst row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 5, make 1, slip 1, knit 2 together,\npass the slipped stitch over, make 1, knit 4; repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2 together, make 1, knit 1, make 1, knit 2\ntogether, knit 2, knit 2 together, make 1, knit 3, make 1, knit 2\ntogether, taking the back of the stitches, knit 2; repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 2, knit 2 together, make 1, knit\n5, make 1, knit 2 together, taking the back of the stitches, knit\n1; repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 2 together, make 1, knit 1, make 1,\nknit 2 together twice, make 1, knit 7, make 1, knit 2 together;\nrepeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 3, make 1, knit 2 together, knit 3,\nknit 2 together, make 1, knit 2; repeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 1, make 1, knit\n2 together, knit 3, make 1, knit 2 together, knit 1, knit 2 together,\nmake 1, knit 3; repeat.\n\nTwelfth row:--Seamed.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "k1, yo, sl1, k2tog, psso, yo, k5, yo, sl1, k2tog, psso, yo, k4"
+     },
+     {
+      "row": 3,
+      "repeat": "k2tog, yo, k1, yo, k2tog, k2, k2tog, yo, k3, yo, k2togtbl, k2"
+     },
+     {
+      "row": 5,
+      "repeat": "k1, yo, sl1, k2tog, psso, yo, k2, k2tog, yo, k5, yo, k2togtbl, k1"
+     },
+     {
+      "row": 7,
+      "repeat": "k2tog, yo, k1, yo, k2tog, k2tog, yo, k7, yo, k2tog"
+     },
+     {
+      "row": 9,
+      "repeat": "k1, yo, sl1, k2tog, psso, yo, k3, yo, k2tog, k3, k2tog, yo, k2"
+     },
+     {
+      "row": 11,
+      "repeat": "k2tog, yo, k1, yo, k2tog, k3, yo, k2tog, k1, k2tog, yo, k3"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 3,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 5,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 7,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 9,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 11,
+      "uses": 16,
+      "leaves": 16
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Pattern 'scarf-centre' (16-stitch repeat, 1 edge stitch each side). Rows 1, 3, 5, 7, 9 and 11 were knitted as printed; each uses and leaves 16 stitches with no gaps. Rows 2, 4, 6, 8, 10 and 12 are \"Seamed\" and were skipped. No misprints found; the pattern can be knitted exactly as printed."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 6012,
+ "output_tokens": 2920,
+ "seconds": 13.3,
+ "version": "1.2",
+ "run": 1,
+ "delivery": "not sent"
+}

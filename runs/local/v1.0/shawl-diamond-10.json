@@ -1,0 +1,280 @@
+{
+ "pattern_id": "shawl-diamond",
+ "control": false,
+ "misprints": [
+  13,
+  17
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 17,
+    "problem": "The repeat 'knit 2 together, make 1, knit 9, make 1, slip 1, knit 2 together, pass the slipped stitch over' uses 14 stitches per repeat, not the 12 the book gives, and it loses one stitch every repeat, so the stitch count cannot stay at 240. The knitter's count fails on the first repeat (needle holds 12, repeat uses 14).",
+    "correction": "The book should give a 12-stitch repeat that balances. The printed stitch counts cannot be reconciled as written. The editor needs to check the intended stitch counts against the source, for example by confirming the number of plain stitches between the decreases."
+   },
+   {
+    "row": 13,
+    "problem": "The row is only partly consistent. Each repeat balances, but the lone 'knit 2 together' at the end of the row removes one stitch, so a row that starts from 240 leaves 239. Row 15 then begins with 'knit 1' and repeats of 12, which cannot take the resulting count of 12k+2 stitches. The edge stitches of row 13 do not match the stitch count the following rows assume.",
+    "correction": "The end-of-row edge stitch in row 13 (the final 'knit 2 together') should be checked against the source. Possibly it should be 'knit 1' or the starting 'knit 1' should be removed, so that the count after row 13 matches what row 15 requires. This needs confirmation from the original."
+   }
+  ],
+  "summary": "Checked all non-seamed rows (1, 3, 5, 7, 9, 11, 13, 15, 17) by knitting one repeat of each. Rows 1\u201311 and 15 balance on 12 stitches. Row 17 fails outright: its repeat uses 14 stitches and loses one every repeat. Row 13 is a suspect: each repeat balances, but the trailing knit 2 together removes a stitch at the row's edge, leaving a count that row 15 cannot take. The row 13 finding rests on my own stitch arithmetic, since the tool only checks one repeat. The misprint list is therefore firm for row 17 and less certain for row 13. The corrections are suggestions only, because the book does not show the intended stitch counts."
+ },
+ "trace_id": "eebefc3bc38d414484a25b378666e01c",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shawl-diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Open Diamond Pattern for the Centre of a Shawl.\n\n\nTwelve stitches to a pattern. This pattern looks extremely well\nin stripes of scarlet and white, 18 rows of each. For a large\nshawl, cast on 240 stitches.\n\nFirst row:--Make 1, knit 2 together, knit 7, knit 2 together,\nmake 1, knit 1, repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, make 1, knit 2 together, knit 5, knit 2\ntogether, make 1, knit 2, repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 2 together, make 1, knit 2 together,\nknit 3, knit 2 together, make 1, knit 2 together, make 1, knit 1,\nand repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, make 1, knit 2 together, make 1, knit 2\ntogether, knit 1, knit 2 together, make 1, knit 2 together, make 1,\nknit 2, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Make 1, knit 2 together, make 1, knit 2 together,\nmake 1, slip 1, knit 2 together, pass the slipped stitch over, make\n1, knit 2 together, make 1, knit 2 together, make 1, knit 1, and\nrepeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 3, make 1, knit 2 together, make 1, knit 2 together, knit 1,\nand repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1,* make 1, knit 2 together, make 1,\nknit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together,\nand repeat from * at the end of the row, knit 2 together.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1*, knit 2 together, make 1, knit 7, make 1,\nknit 2 together, knit 1, and repeat from *.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 2 together*, make 1, knit 9, make 1,\nslip 1, knit 2 together, pass the slipped stitch over, and repeat from *.\n\nEighteenth row:--Seamed.\n\nBegin again from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "m1, k2tog, k7, k2tog, m1, k1"
+   },
+   "result": {
+    "row": 1,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k1, m1, k2tog, k5, k2tog, m1, k2"
+   },
+   "result": {
+    "row": 3,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "m1, k2tog, m1, k2tog, k3, k2tog, m1, k2tog, m1, k1"
+   },
+   "result": {
+    "row": 5,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k1, m1, k2tog, m1, k2tog, k1, k2tog, m1, k2tog, m1, k2"
+   },
+   "result": {
+    "row": 7,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "m1, k2tog, m1, k2tog, m1, sk2p, m1, k2tog, m1, k2tog, m1, k1"
+   },
+   "result": {
+    "row": 9,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k2tog, m1, k2tog, m1, k3, m1, k2tog, m1, k2tog, k1"
+   },
+   "result": {
+    "row": 11,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "m1, k2tog, m1, k5, m1, k2tog, m1, sk2p"
+   },
+   "result": {
+    "row": 13,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k2tog, m1, k7, m1, k2tog, k1"
+   },
+   "result": {
+    "row": 15,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k2tog, m1, k9, m1, sk2p"
+   },
+   "result": {
+    "row": 17,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k2tog, k7, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k1, yo, k2tog, k5, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "yo, k2tog, yo, k2tog, yo, sk2p, yo, k2tog, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 9,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1"
+   },
+   "result": {
+    "row": 11,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "yo, k2tog, yo, k5, yo, k2tog, yo, sk2p"
+   },
+   "result": {
+    "row": 13,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k2tog, yo, k7, yo, k2tog, k1"
+   },
+   "result": {
+    "row": 15,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k2tog, yo, k9, yo, sk2p"
+   },
+   "result": {
+    "row": 17,
+    "fits": false,
+    "stitches_on_needle": 12,
+    "row_uses": 14
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 17,
+      "problem": "The repeat 'knit 2 together, make 1, knit 9, make 1, slip 1, knit 2 together, pass the slipped stitch over' uses 14 stitches per repeat, not the 12 the book gives, and it loses one stitch every repeat, so the stitch count cannot stay at 240. The knitter's count fails on the first repeat (needle holds 12, repeat uses 14).",
+      "correction": "The book should give a 12-stitch repeat that balances. The printed stitch counts cannot be reconciled as written. The editor needs to check the intended stitch counts against the source, for example by confirming the number of plain stitches between the decreases."
+     },
+     {
+      "row": 13,
+      "problem": "The row is only partly consistent. Each repeat balances, but the lone 'knit 2 together' at the end of the row removes one stitch, so a row that starts from 240 leaves 239. Row 15 then begins with 'knit 1' and repeats of 12, which cannot take the resulting count of 12k+2 stitches. The edge stitches of row 13 do not match the stitch count the following rows assume.",
+      "correction": "The end-of-row edge stitch in row 13 (the final 'knit 2 together') should be checked against the source. Possibly it should be 'knit 1' or the starting 'knit 1' should be removed, so that the count after row 13 matches what row 15 requires. This needs confirmation from the original."
+     }
+    ],
+    "summary": "Checked all non-seamed rows (1, 3, 5, 7, 9, 11, 13, 15, 17) by knitting one repeat of each. Rows 1\u201311 and 15 balance on 12 stitches. Row 17 fails outright: its repeat uses 14 stitches and loses one every repeat. Row 13 is a suspect: each repeat balances, but the trailing knit 2 together removes a stitch at the row's edge, leaving a count that row 15 cannot take. The row 13 finding rests on my own stitch arithmetic, since the tool only checks one repeat. The misprint list is therefore firm for row 17 and less certain for row 13. The corrections are suggestions only, because the book does not show the intended stitch counts."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 21157,
+ "output_tokens": 9689,
+ "seconds": 42.31,
+ "version": "1.0",
+ "run": 10,
+ "delivery": "not sent"
+}

@@ -1,0 +1,173 @@
+{
+ "pattern_id": "leaf",
+ "control": true,
+ "misprints": [
+  13
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 13,
+    "problem": "Row 13 as printed (k1, k2tog, k2, k3, m1, k2, k2tog) consumes 12 stitches per repeat but produces only 11. Row 14 is seamed, so row 15 receives 11 stitches per repeat, yet row 15 needs 12 (k1, k2tog, k1, m1, k5, m1, k1, k2tog), so the stitch count goes out of step from row 15 onward.",
+    "correction": "Row 13 needs one more stitch produced per repeat, so that it leaves 12 as row 15 expects. The exact intended wording cannot be recovered from the text alone; a likely fix is to restore the missing make 1 or knit stitch so the row balances (for example, k1, k2tog, k2, k3, m1, k2, m1, k2tog, which would still need checking against the intended motif)."
+   }
+  ],
+  "summary": "Pattern 'leaf' knitted as printed for rows 1-19 (Seamed rows skipped). Rows 1-11, 15, 17 and 19 balance at 12 stitches per repeat. Row 13 is the misprint: it consumes 12 stitches per repeat but leaves only 11, so row 15 receives too few stitches (gap after row 13). Separately, the cast-on of 116 is not a multiple of the 12-stitch repeat (116 = 9x12 + 8), which is not a row instruction and so is not listed as a misprint, but it is worth checking against the intended width."
+ },
+ "trace_id": "8f27e3e29870475db960c2983dba8524",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "leaf"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Leaf Pattern.\n\n\nPins No. 10. Cast on 116; 12 stitches to a pattern.\n\nFirst row:--Knit 1, make 1, knit 3, knit 2 together, knit 1,\nknit 2 together, knit 3, make 1, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2, make 1, knit 2, knit 2 together, knit 1,\nknit 2 together, knit 2, make 1, knit 1, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 3, make 1, knit 1, knit 2 together, knit 1,\nknit 2 together, knit 1, make 1, knit 2, and repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 4, make 1, knit 2 together, knit 1, knit 2\ntogether, make 1, knit 3, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 5, make 1, slip 1, knit 2 together and bring\nthe slipped stitch over, make 1, knit 4, and repeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, knit 2 together, knit 3, make 1, knit 1,\nmake 1, knit 3, knit 2 together, and repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1, knit 2 together, knit 2, knit 3,\nmake 1, knit 2, knit 2 together, and repeat.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1, knit 2 together, knit 1, make 1, knit 5,\nmake 1, knit 1, knit 2 together, and repeat.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 1, knit 2 together, make 1, knit 7,\nmake 1, knit 2 together, and repeat.\n\nEighteenth row:--Seamed.\n\nNineteenth row:--Knit 2 together, make 1, knit 9,* make 1,\nslip 1, knit 2 together and bring the slipped stitch over, make 1,\nknit 9, repeat from * to end, and then begin first row.\n\nTwentieth row:--Seamed.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k1, yo, k3, k2tog, k1, k2tog, k3, yo"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k2, yo, k2, k2tog, k1, k2tog, k2, yo, k1"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k3, yo, k1, k2tog, k1, k2tog, k1, yo, k2"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k4, yo, k2tog, k1, k2tog, yo, k3"
+     },
+     {
+      "row": 9,
+      "before_star": "",
+      "repeat": "k5, yo, sk2p, yo, k4"
+     },
+     {
+      "row": 11,
+      "before_star": "",
+      "repeat": "k1, k2tog, k3, yo, k1, yo, k3, k2tog"
+     },
+     {
+      "row": 13,
+      "before_star": "",
+      "repeat": "k1, k2tog, k2, k3, yo, k2, k2tog"
+     },
+     {
+      "row": 15,
+      "before_star": "",
+      "repeat": "k1, k2tog, k1, yo, k5, yo, k1, k2tog"
+     },
+     {
+      "row": 17,
+      "before_star": "",
+      "repeat": "k1, k2tog, yo, k7, yo, k2tog"
+     },
+     {
+      "row": 19,
+      "before_star": "k2tog, yo, k9",
+      "repeat": "yo, sk2p, yo, k9"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 10,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 3,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 5,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 7,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 9,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 11,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 13,
+      "uses": 12,
+      "leaves": 11
+     },
+     {
+      "row": 15,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 17,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 19,
+      "uses": 12,
+      "leaves": 12
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 13,
+      "at_row": 15,
+      "stitches_left": 11,
+      "stitches_needed": 12
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 13,
+      "problem": "Row 13 as printed (k1, k2tog, k2, k3, m1, k2, k2tog) consumes 12 stitches per repeat but produces only 11. Row 14 is seamed, so row 15 receives 11 stitches per repeat, yet row 15 needs 12 (k1, k2tog, k1, m1, k5, m1, k1, k2tog), so the stitch count goes out of step from row 15 onward.",
+      "correction": "Row 13 needs one more stitch produced per repeat, so that it leaves 12 as row 15 expects. The exact intended wording cannot be recovered from the text alone; a likely fix is to restore the missing make 1 or knit stitch so the row balances (for example, k1, k2tog, k2, k3, m1, k2, m1, k2tog, which would still need checking against the intended motif)."
+     }
+    ],
+    "summary": "Pattern 'leaf' knitted as printed for rows 1-19 (Seamed rows skipped). Rows 1-11, 15, 17 and 19 balance at 12 stitches per repeat. Row 13 is the misprint: it consumes 12 stitches per repeat but leaves only 11, so row 15 receives too few stitches (gap after row 13). Separately, the cast-on of 116 is not a multiple of the 12-stitch repeat (116 = 9x12 + 8), which is not a row instruction and so is not listed as a misprint, but it is worth checking against the intended width."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 8462,
+ "output_tokens": 5639,
+ "seconds": 25.4,
+ "version": "1.2",
+ "run": 3,
+ "delivery": "not sent"
+}

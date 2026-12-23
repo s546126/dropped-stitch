@@ -1,0 +1,116 @@
+{
+ "pattern_id": "fan",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Checked all seven rows of the 'fan' pattern (nine stitches to a repeat). Rows 6 is \"Seamed\" and was skipped. Rows 1, 2, 3, 4, 5 and 7 were knitted and the stitch counts matched at every step: 9 \u2192 15 (row 1), 15 \u2192 15 (row 2), 15 \u2192 13 (row 3), 13 \u2192 11 (row 4), 11 \u2192 9 (row 5), 9 \u2192 15 (row 7). Each row's stitch total agreed with the count on the needle, and the pattern returns to the starting state for the next repeat. No misprints found; the pattern can be knitted as printed."
+ },
+ "trace_id": "adc818e7ffaf445a8e9a3867b131694f",
+ "turns": 6,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 7, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2, (yo, k1)x5, yo, k2"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 9,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "p2, k11, p2"
+   },
+   "result": {
+    "row": 2,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, k11, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 13
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "p2tog, p9, p2tog"
+   },
+   "result": {
+    "row": 4,
+    "fits": true,
+    "stitches_on_needle": 13,
+    "stitches_after": 11
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k7, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 11,
+    "stitches_after": 9
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2, (yo, k1)x5, yo, k2"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 9,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Checked all seven rows of the 'fan' pattern (nine stitches to a repeat). Rows 6 is \"Seamed\" and was skipped. Rows 1, 2, 3, 4, 5 and 7 were knitted and the stitch counts matched at every step: 9 \u2192 15 (row 1), 15 \u2192 15 (row 2), 15 \u2192 13 (row 3), 13 \u2192 11 (row 4), 11 \u2192 9 (row 5), 9 \u2192 15 (row 7). Each row's stitch total agreed with the count on the needle, and the pattern returns to the starting state for the next repeat. No misprints found; the pattern can be knitted as printed."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 12874,
+ "output_tokens": 2872,
+ "seconds": 18.39,
+ "version": "1.0",
+ "run": 3
+}

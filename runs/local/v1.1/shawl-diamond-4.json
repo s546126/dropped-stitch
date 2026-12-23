@@ -1,0 +1,172 @@
+{
+ "pattern_id": "shawl-diamond",
+ "control": false,
+ "misprints": [
+  13,
+  15,
+  17
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 13,
+    "problem": "As printed, the row is k1, then repeats of a 12-stitch unit, then a final k2tog. That is 12n+3 stitches in and 12n+2 out, so it cannot be worked on the 240 stitches left by row 11 (240 is a multiple of 12). It also leaves one stitch fewer than it takes in, so the pattern loses a stitch each time it runs.",
+    "correction": "Work only the 12-stitch repeat across the row: yo, k2tog, yo, k5, yo, k2tog, yo, sk2p, repeated to the end (no leading k1 and no closing k2tog). The 'knit 2 together' at the end is probably an edge decrease that was not intended."
+   },
+   {
+    "row": 15,
+    "problem": "As printed, the row is k1 once, then repeats of a 12-stitch unit ending in k1. That is 12n+1 stitches, which cannot match the 240 stitches of the shawl or the 12n+2 left by the printed row 13.",
+    "correction": "Work only the repeat across the row: k2tog, yo, k7, yo, k2tog, k1, repeated to the end (no leading k1)."
+   },
+   {
+    "row": 17,
+    "problem": "As printed, the row begins with one k2tog before the repeat, giving 12n+2 stitches. This does not match the stitch count left by row 15 and drops one stitch per 18-row cycle, so the pattern cannot be repeated from row 1.",
+    "correction": "Work only the repeat across the row: yo, k9, yo, sk2p, repeated to the end (no leading k2tog)."
+   }
+  ],
+  "summary": "I opened 'shawl-diamond' and translated the nine non-seamed rows into shorthand. The knit check reported no gaps, but that check counted only the 12-stitch repeats and ignored the edge stitches printed outside them. Working the edge stitches against the 240-stitch count shows three rows that cannot be knitted as printed: row 13 (a 12n+3 row ending in k2tog), row 15 (a 12n+1 row starting with k1) and row 17 (a 12n+2 row starting with k2tog). Rows 1 to 11 are consistent. The corrections given are my best reading of the intended rows and should be checked against the original source if possible."
+ },
+ "trace_id": "a911f380fd584dc2be09da55229373a5",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shawl-diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Open Diamond Pattern for the Centre of a Shawl.\n\n\nTwelve stitches to a pattern. This pattern looks extremely well\nin stripes of scarlet and white, 18 rows of each. For a large\nshawl, cast on 240 stitches.\n\nFirst row:--Make 1, knit 2 together, knit 7, knit 2 together,\nmake 1, knit 1, repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, make 1, knit 2 together, knit 5, knit 2\ntogether, make 1, knit 2, repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 2 together, make 1, knit 2 together,\nknit 3, knit 2 together, make 1, knit 2 together, make 1, knit 1,\nand repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, make 1, knit 2 together, make 1, knit 2\ntogether, knit 1, knit 2 together, make 1, knit 2 together, make 1,\nknit 2, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Make 1, knit 2 together, make 1, knit 2 together,\nmake 1, slip 1, knit 2 together, pass the slipped stitch over, make\n1, knit 2 together, make 1, knit 2 together, make 1, knit 1, and\nrepeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 3, make 1, knit 2 together, make 1, knit 2 together, knit 1,\nand repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1,* make 1, knit 2 together, make 1,\nknit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together,\nand repeat from * at the end of the row, knit 2 together.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1*, knit 2 together, make 1, knit 7, make 1,\nknit 2 together, knit 1, and repeat from *.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 2 together*, make 1, knit 9, make 1,\nslip 1, knit 2 together, pass the slipped stitch over, and repeat from *.\n\nEighteenth row:--Seamed.\n\nBegin again from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k2tog, k7, k2tog, yo, k1"
+     },
+     {
+      "row": 3,
+      "repeat": "k1, yo, k2tog, k5, k2tog, yo, k2"
+     },
+     {
+      "row": 5,
+      "repeat": "yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 7,
+      "repeat": "k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2"
+     },
+     {
+      "row": 9,
+      "repeat": "yo, k2tog, yo, k2tog, yo, sk2p, yo, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 11,
+      "repeat": "k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1"
+     },
+     {
+      "row": 13,
+      "before_star": "k1",
+      "repeat": "yo, k2tog, yo, k5, yo, k2tog, yo, sk2p"
+     },
+     {
+      "row": 15,
+      "before_star": "k1",
+      "repeat": "k2tog, yo, k7, yo, k2tog, k1"
+     },
+     {
+      "row": 17,
+      "before_star": "k2tog",
+      "repeat": "yo, k9, yo, sk2p"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 9,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 3,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 5,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 7,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 9,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 11,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 13,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 15,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 17,
+      "uses": 12,
+      "leaves": 12
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 13,
+      "problem": "As printed, the row is k1, then repeats of a 12-stitch unit, then a final k2tog. That is 12n+3 stitches in and 12n+2 out, so it cannot be worked on the 240 stitches left by row 11 (240 is a multiple of 12). It also leaves one stitch fewer than it takes in, so the pattern loses a stitch each time it runs.",
+      "correction": "Work only the 12-stitch repeat across the row: yo, k2tog, yo, k5, yo, k2tog, yo, sk2p, repeated to the end (no leading k1 and no closing k2tog). The 'knit 2 together' at the end is probably an edge decrease that was not intended."
+     },
+     {
+      "row": 15,
+      "problem": "As printed, the row is k1 once, then repeats of a 12-stitch unit ending in k1. That is 12n+1 stitches, which cannot match the 240 stitches of the shawl or the 12n+2 left by the printed row 13.",
+      "correction": "Work only the repeat across the row: k2tog, yo, k7, yo, k2tog, k1, repeated to the end (no leading k1)."
+     },
+     {
+      "row": 17,
+      "problem": "As printed, the row begins with one k2tog before the repeat, giving 12n+2 stitches. This does not match the stitch count left by row 15 and drops one stitch per 18-row cycle, so the pattern cannot be repeated from row 1.",
+      "correction": "Work only the repeat across the row: yo, k9, yo, sk2p, repeated to the end (no leading k2tog)."
+     }
+    ],
+    "summary": "I opened 'shawl-diamond' and translated the nine non-seamed rows into shorthand. The knit check reported no gaps, but that check counted only the 12-stitch repeats and ignored the edge stitches printed outside them. Working the edge stitches against the 240-stitch count shows three rows that cannot be knitted as printed: row 13 (a 12n+3 row ending in k2tog), row 15 (a 12n+1 row starting with k1) and row 17 (a 12n+2 row starting with k2tog). Rows 1 to 11 are consistent. The corrections given are my best reading of the intended rows and should be checked against the original source if possible."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 12616,
+ "output_tokens": 10655,
+ "seconds": 47.09,
+ "version": "1.1",
+ "run": 4,
+ "delivery": "not sent"
+}

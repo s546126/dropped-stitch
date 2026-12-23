@@ -1,0 +1,147 @@
+{
+ "pattern_id": "fan",
+ "control": true,
+ "misprints": [
+  5
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 5,
+    "problem": "Printed as 'Knit 2 together, knit 6, knit 2 together'. That takes 10 stitches, but row 4 leaves 11 per repeat, and the row would give 8 stitches instead of the 9-stitch repeat the pattern requires for rows 6 and 7.",
+    "correction": "Knit 2 together, knit 7, knit 2 together (11 in, 9 out)."
+   }
+  ],
+  "summary": "Row 5 is the only misprint: it takes 10 stitches from the 11 that row 4 leaves, and it produces 8 instead of the 9 the pattern needs. The corrected row is knit 2 together, knit 7, knit 2 together. Rows 2, 3 and 4 check out by hand. One caveat: when I sent the knit_rows call, I entered the leading \"knit 2\" of rows 1 and 7 as a before-star part, but the printed rows have no star; \"and repeat\" means the whole row repeats. That encoding error is why the tool reported a gap at row 1 and a shortfall at row 2. The hand count, with the full 9-stitch repeat (k2, (yo, k1)x5, yo, k2), gives 15 stitches per repeat after row 1, which matches row 2, so I don't count those as printing errors."
+ },
+ "trace_id": "673e309f08164573996f86a56b010f3a",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 6, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "k2",
+      "repeat": "(yo, k1)x5, yo, k2"
+     },
+     {
+      "row": 2,
+      "repeat": "p2, k11, p2"
+     },
+     {
+      "row": 3,
+      "repeat": "k2tog, k11, k2tog"
+     },
+     {
+      "row": 4,
+      "repeat": "p2tog, p9, p2tog"
+     },
+     {
+      "row": 5,
+      "repeat": "k2tog, k6, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "k2",
+      "repeat": "(yo, k1)x5, yo, k2"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 7,
+      "leaves": 13
+     },
+     {
+      "row": 2,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 3,
+      "uses": 15,
+      "leaves": 13
+     },
+     {
+      "row": 4,
+      "uses": 13,
+      "leaves": 11
+     },
+     {
+      "row": 5,
+      "uses": 10,
+      "leaves": 8
+     },
+     {
+      "row": 7,
+      "uses": 7,
+      "leaves": 13
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": null,
+      "at_row": 1,
+      "stitches_left": 9,
+      "stitches_needed": 7
+     },
+     {
+      "after_row": 1,
+      "at_row": 2,
+      "stitches_left": 13,
+      "stitches_needed": 15
+     },
+     {
+      "after_row": 4,
+      "at_row": 5,
+      "stitches_left": 11,
+      "stitches_needed": 10
+     },
+     {
+      "after_row": 5,
+      "at_row": 7,
+      "stitches_left": 8,
+      "stitches_needed": 7
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 5,
+      "problem": "Printed as 'Knit 2 together, knit 6, knit 2 together'. That takes 10 stitches, but row 4 leaves 11 per repeat, and the row would give 8 stitches instead of the 9-stitch repeat the pattern requires for rows 6 and 7.",
+      "correction": "Knit 2 together, knit 7, knit 2 together (11 in, 9 out)."
+     }
+    ],
+    "summary": "Row 5 is the only misprint: it takes 10 stitches from the 11 that row 4 leaves, and it produces 8 instead of the 9 the pattern needs. The corrected row is knit 2 together, knit 7, knit 2 together. Rows 2, 3 and 4 check out by hand. One caveat: when I sent the knit_rows call, I entered the leading \"knit 2\" of rows 1 and 7 as a before-star part, but the printed rows have no star; \"and repeat\" means the whole row repeats. That encoding error is why the tool reported a gap at row 1 and a shortfall at row 2. The hand count, with the full 9-stitch repeat (k2, (yo, k1)x5, yo, k2), gives 15 stitches per repeat after row 1, which matches row 2, so I don't count those as printing errors."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 6102,
+ "output_tokens": 4871,
+ "seconds": 22.71,
+ "version": "1.1",
+ "run": 2,
+ "delivery": "not sent"
+}

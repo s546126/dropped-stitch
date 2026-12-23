@@ -1,0 +1,157 @@
+{
+ "pattern_id": "nuns-pattern",
+ "control": true,
+ "misprints": [
+  3
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 3,
+    "problem": "The row uses only 7 stitches per 8-stitch repeat (make 1, knit 3, make 1, knit 1, slip 1, knit 2 together, pass slipped stitch over = 3+1+3 input stitches). The repeat is one stitch short of the 8 the book specifies, so it does not fit the pattern.",
+    "correction": "Change 'knit 1' to 'knit 2' so the row reads: Make 1, knit 3, make 1, knit 2, slip 1, knit 2 together, pass the slipped stitch over, and repeat (8 stitches per repeat). This is a suggested fix; the printed text itself does not specify which stitch was intended."
+   }
+  ],
+  "summary": "Knitted the four non-seamed rows (1, 3, 5) as one repeat each on an 8-stitch needle. Rows 1 and 5 fit exactly. Row 3 consumes only 7 stitches per 8-stitch repeat, so it is misprinted. Rows 2, 4 and 6 are seamed and were not knitted. The suggested correction (knit 2 in place of knit 1) is inferred and not confirmed by the book."
+ },
+ "trace_id": "f6d003acf27e4858bf7844d10ba193f4",
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "nuns-pattern"
+   },
+   "result": {
+    "stitches_in_one_repeat": 8,
+    "text": "Nun's Pattern.\n\n\nPins No. 10, 8 stitches to a pattern: 14 shades of orange\n4-threaded German wool, beginning with the darkest, and working\n6 rows of each: 4 plain rows to begin and end the cover; and 4\nplain stitches at the beginning and end of every row, for an edge.\nThese edge stitches are not mentioned with the pattern, but will\nbe included in the number cast on. Cast on 112 stitches.\n\nFirst row:--Make 1, knit 1, make 1, knit 2, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 2, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Make 1, knit 3, make 1, knit 1, slip 1, knit 2\ntogether, pass the slipped stitch over, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 5, make 1, slip 1, knit 2 together, pass\nthe slipped stitch over, and repeat.\n\nSixth row:--Seamed. Repeat from 1st row.\n\nWhen 6 rows of each shade have been done, reverse them by\ncontinuing with the 2d lightest shade.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*yo, k1, yo, k2, sl1, k2tog, psso, k2, repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*yo, k1, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "*yo, k3, yo, k1, sl1, k2tog, psso, repeat"
+   },
+   "result": {
+    "row": 3,
+    "error": "cannot read '*yo, k3, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "*yo, k5, yo, sl1, k2tog, psso, repeat"
+   },
+   "result": {
+    "row": 5,
+    "error": "cannot read '*yo, k5, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k1, yo, k2, sl1, k2tog, psso, k2"
+   },
+   "result": {
+    "row": 1,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "yo, k3, yo, k1, sl1, k2tog, psso"
+   },
+   "result": {
+    "row": 3,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k5, yo, sl1, k2tog, psso"
+   },
+   "result": {
+    "row": 5,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k1, yo, k2, sk2p, k2"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "yo, k3, yo, k1, sk2p"
+   },
+   "result": {
+    "row": 3,
+    "fits": false,
+    "stitches_on_needle": 8,
+    "row_uses": 7
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k5, yo, sk2p"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 3,
+      "problem": "The row uses only 7 stitches per 8-stitch repeat (make 1, knit 3, make 1, knit 1, slip 1, knit 2 together, pass slipped stitch over = 3+1+3 input stitches). The repeat is one stitch short of the 8 the book specifies, so it does not fit the pattern.",
+      "correction": "Change 'knit 1' to 'knit 2' so the row reads: Make 1, knit 3, make 1, knit 2, slip 1, knit 2 together, pass the slipped stitch over, and repeat (8 stitches per repeat). This is a suggested fix; the printed text itself does not specify which stitch was intended."
+     }
+    ],
+    "summary": "Knitted the four non-seamed rows (1, 3, 5) as one repeat each on an 8-stitch needle. Rows 1 and 5 fit exactly. Row 3 consumes only 7 stitches per 8-stitch repeat, so it is misprinted. Rows 2, 4 and 6 are seamed and were not knitted. The suggested correction (knit 2 in place of knit 1) is inferred and not confirmed by the book."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 10867,
+ "output_tokens": 2961,
+ "seconds": 16.93,
+ "version": "1.0",
+ "run": 1
+}

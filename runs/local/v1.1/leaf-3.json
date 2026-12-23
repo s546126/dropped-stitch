@@ -1,0 +1,264 @@
+{
+ "pattern_id": "leaf",
+ "control": false,
+ "misprints": [
+  19
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 19,
+    "problem": "The lead-in before the asterisk ('knit 2 together, make 1, knit 9') uses 11 stitches, but each 12-stitch repeat in this pattern uses and leaves 12. Worked straight through, row 19 therefore cannot balance with the 12-stitch rows before it: the stitch count shifts by one, so the row is off from the 12n stitch count on which the rest of the pattern depends.",
+    "correction": "The lead-in needs one more stitch to match the 12-stitch repeat, for example 'knit 2 together, make 1, knit 10'. Please check against the original engraving or a surviving copy, since the intended fix is my inference and not printed in the book."
+   }
+  ],
+  "summary": "Pattern 'leaf' checked by knitting all odd rows 1-19 (even rows are Seamed). Rows 1-17 and the repeat of row 19 each use and leave 12 stitches, with no gaps in the tool's ledger. The only problem is the lead-in of row 19, which consumes 11 stitches and so does not match the 12-stitch repeat. Separately, the cast-on of 116 is not a multiple of 12, so the 'and repeat' rows cannot finish cleanly with the printed count. That is a cast-on issue rather than a row-instruction error, so I have not listed it as a row misprint, but it should be checked against the stitch count the pattern intends."
+ },
+ "trace_id": "3a4fde8ff8bf4fccada8faac0eb40e5e",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "leaf"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Leaf Pattern.\n\n\nPins No. 10. Cast on 116; 12 stitches to a pattern.\n\nFirst row:--Knit 1, make 1, knit 3, knit 2 together, knit 1,\nknit 2 together, knit 3, make 1, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2, make 1, knit 2, knit 2 together, knit 1,\nknit 2 together, knit 2, make 1, knit 1, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 3, make 1, knit 1, knit 2 together, knit 1,\nknit 2 together, knit 1, make 1, knit 2, and repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 4, make 1, knit 2 together, knit 1, knit 2\ntogether, make 1, knit 3, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 5, make 1, slip 1, knit 2 together and bring\nthe slipped stitch over, make 1, knit 4, and repeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, knit 2 together, knit 3, make 1, knit 1,\nmake 1, knit 3, knit 2 together, and repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1, knit 2 together, knit 2, make 1, knit 3,\nmake 1, knit 2, knit 2 together, and repeat.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1, knit 2 together, knit 1, make 1, knit 5,\nmake 1, knit 1, knit 2 together, and repeat.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 1, knit 2 together, make 1, knit 7,\nmake 1, knit 2 together, and repeat.\n\nEighteenth row:--Seamed.\n\nNineteenth row:--Knit 2 together, make 1, knit 9,* make 1,\nslip 1, knit 2 together and bring the slipped stitch over, make 1,\nknit 9, repeat from * to end, and then begin first row.\n\nTwentieth row:--Seamed.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "k1, yo, k3, k2tog, k1, k2tog, k3, yo",
+      "repeat": ""
+     },
+     {
+      "row": 3,
+      "before_star": "k2, yo, k2, k2tog, k1, k2tog, k2, yo, k1",
+      "repeat": ""
+     },
+     {
+      "row": 5,
+      "before_star": "k3, yo, k1, k2tog, k1, k2tog, k1, yo, k2",
+      "repeat": ""
+     },
+     {
+      "row": 7,
+      "before_star": "k4, yo, k2tog, k1, k2tog, yo, k3",
+      "repeat": ""
+     },
+     {
+      "row": 9,
+      "before_star": "k5, yo, sk2p, yo, k4",
+      "repeat": ""
+     },
+     {
+      "row": 11,
+      "before_star": "k1, k2tog, k3, yo, k1, yo, k3, k2tog",
+      "repeat": ""
+     },
+     {
+      "row": 13,
+      "before_star": "k1, k2tog, k2, yo, k3, yo, k2, k2tog",
+      "repeat": ""
+     },
+     {
+      "row": 15,
+      "before_star": "k1, k2tog, k1, yo, k5, yo, k1, k2tog",
+      "repeat": ""
+     },
+     {
+      "row": 17,
+      "before_star": "k1, k2tog, yo, k7, yo, k2tog",
+      "repeat": ""
+     },
+     {
+      "row": 19,
+      "before_star": "k2tog, yo, k9",
+      "repeat": "yo, sk2p, yo, k9"
+     }
+    ]
+   },
+   "result": {
+    "error": "some rows are not in the shorthand; send all rows again",
+    "rows": [
+     {
+      "row": 1,
+      "problem": "no stitches"
+     },
+     {
+      "row": 3,
+      "problem": "no stitches"
+     },
+     {
+      "row": 5,
+      "problem": "no stitches"
+     },
+     {
+      "row": 7,
+      "problem": "no stitches"
+     },
+     {
+      "row": 9,
+      "problem": "no stitches"
+     },
+     {
+      "row": 11,
+      "problem": "no stitches"
+     },
+     {
+      "row": 13,
+      "problem": "no stitches"
+     },
+     {
+      "row": 15,
+      "problem": "no stitches"
+     },
+     {
+      "row": 17,
+      "problem": "no stitches"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k1, yo, k3, k2tog, k1, k2tog, k3, yo"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k2, yo, k2, k2tog, k1, k2tog, k2, yo, k1"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k3, yo, k1, k2tog, k1, k2tog, k1, yo, k2"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k4, yo, k2tog, k1, k2tog, yo, k3"
+     },
+     {
+      "row": 9,
+      "before_star": "",
+      "repeat": "k5, yo, sk2p, yo, k4"
+     },
+     {
+      "row": 11,
+      "before_star": "",
+      "repeat": "k1, k2tog, k3, yo, k1, yo, k3, k2tog"
+     },
+     {
+      "row": 13,
+      "before_star": "",
+      "repeat": "k1, k2tog, k2, yo, k3, yo, k2, k2tog"
+     },
+     {
+      "row": 15,
+      "before_star": "",
+      "repeat": "k1, k2tog, k1, yo, k5, yo, k1, k2tog"
+     },
+     {
+      "row": 17,
+      "before_star": "",
+      "repeat": "k1, k2tog, yo, k7, yo, k2tog"
+     },
+     {
+      "row": 19,
+      "before_star": "k2tog, yo, k9",
+      "repeat": "yo, sk2p, yo, k9"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 10,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 3,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 5,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 7,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 9,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 11,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 13,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 15,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 17,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 19,
+      "uses": 12,
+      "leaves": 12
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 19,
+      "problem": "The lead-in before the asterisk ('knit 2 together, make 1, knit 9') uses 11 stitches, but each 12-stitch repeat in this pattern uses and leaves 12. Worked straight through, row 19 therefore cannot balance with the 12-stitch rows before it: the stitch count shifts by one, so the row is off from the 12n stitch count on which the rest of the pattern depends.",
+      "correction": "The lead-in needs one more stitch to match the 12-stitch repeat, for example 'knit 2 together, make 1, knit 10'. Please check against the original engraving or a surviving copy, since the intended fix is my inference and not printed in the book."
+     }
+    ],
+    "summary": "Pattern 'leaf' checked by knitting all odd rows 1-19 (even rows are Seamed). Rows 1-17 and the repeat of row 19 each use and leave 12 stitches, with no gaps in the tool's ledger. The only problem is the lead-in of row 19, which consumes 11 stitches and so does not match the 12-stitch repeat. Separately, the cast-on of 116 is not a multiple of 12, so the 'and repeat' rows cannot finish cleanly with the printed count. That is a cast-on issue rather than a row-instruction error, so I have not listed it as a row misprint, but it should be checked against the stitch count the pattern intends."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 16031,
+ "output_tokens": 8080,
+ "seconds": 36.93,
+ "version": "1.1",
+ "run": 3,
+ "delivery": "not sent"
+}

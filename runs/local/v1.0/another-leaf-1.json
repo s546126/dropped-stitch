@@ -1,0 +1,435 @@
+{
+ "pattern_id": "another-leaf",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "No misprints found in 'Another Leaf', but my check was not fully clean. The stitch counts balance row to row when each repeat is read as: 14 stitches in, 15 out on odd rows; 15 in, 14 out on even rows. This holds for all 16 rows if \"thread round the needle\" means a single yo, as it does in row 1. The tool's running count went wrong at row 9 because I first translated that phrase as a double yo (yo2). That left the needle at 16 stitches, so rows 10 to 16 were rejected. A corrected re-knit of row 9 was refused because the count had already carried over. The clean result therefore comes from my hand count, not from a full tool run. The pattern as printed appears knittable, with 14 stitches per repeat and the cast-on of 106."
+ },
+ "trace_id": "8ca66472daed46ef8a4c6c77a9979561",
+ "turns": 6,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "another-leaf"
+   },
+   "result": {
+    "stitches_in_one_repeat": 14,
+    "text": "Another Leaf Pattern.\n\n\nPins No. 11; 14 stitches to each pattern. Cast on 106 stitches.\n\nFirst row:--Seam 2, knit 1, knit 2 together, seam 4, knit 2,\nseam 2, bring the thread forward and knit 1, pass the thread\nround the needle, and repeat.\n\nSecond row:--Seam 3, knit 2, seam 2, knit 3, knit 2 together,\nseam 1, knit 2, and repeat.\n\nThird row:--Seam 2, knit 1, knit 2 together, seam 2, knit 2,\nseam 2, knit 1, thread forward and knit 1, thread forward and\nknit 1, and repeat.\n\nFourth row:--Seam 5, knit 2, seam 2, knit 1, knit 2 together,\nseam 1, knit 2, and repeat.\n\nFifth row:--Seam 2, knit 1, knit 2 together, knit 2, seam 2,\nknit 2, thread forward, knit 1, thread forward, knit 2, and repeat.\n\nSixth row:--Seam 7, knit 2, seam 1, knit 2 together, seam 1,\nknit 2, and repeat.\n\nSeventh row:--Seam 2, knit 1, knit 2 together, seam 2, knit 3,\nthread forward and knit 1, thread forward, knit 3, and repeat.\n\nEighth row:--Seam 9, knit 2, knit 2 together, knit 2, and repeat.\n\nNinth row:--Seam 2, thread forward and knit 1, thread round the\nneedle and seam 2, knit 1, knit 2 together, seam 1, knit 5, and repeat.\n\nTenth row:--Seam 4, knit 1, knit 2 together, seam 1, knit 2,\nseam 3, knit 2, and repeat.\n\nEleventh row:--Seam 2, knit 1, thread forward and knit 1,\nthread forward, knit 1, seam 2, knit 1, knit 2 together, seam 1,\nknit 3, and repeat.\n\nTwelfth row:--Seam 2, knit 1, knit 2 together, seam 1, knit 2,\nseam 5, knit 2, and repeat.\n\nThirteenth row:--Seam 2, knit 2, thread forward and knit 1,\nthread forward and knit 2, seam 2, knit 1, knit 2 together, knit 2,\nand repeat.\n\nFourteenth row:--Seam 1, knit 2 together, seam 1, knit 2,\nseam 7, knit 2, and repeat.\n\nFifteenth row:--Seam 2, knit 3, thread forward and knit 1, thread\nforward, knit 3, seam 2, knit 1, knit 2 together, and repeat.\n\nSixteenth row:--Knit 2 together, knit 2, seam 9, knit 2, and\nrepeat.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*p2, k1, k2tog, p4, k2, p2, yo, k1, yo, repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*p2, k1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "*p3, k2, p2, k3, k2tog, p1, k2, repeat"
+   },
+   "result": {
+    "row": 2,
+    "error": "cannot read '*p3, k2, p2,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "*p2, k1, k2tog, p2, k2, p2, k1, yo, k1, yo, k1, repeat"
+   },
+   "result": {
+    "row": 3,
+    "error": "cannot read '*p2, k1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "*p5, k2, p2, k1, k2tog, p1, k2, repeat"
+   },
+   "result": {
+    "row": 4,
+    "error": "cannot read '*p5, k2, p2,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "*p2, k1, k2tog, k2, p2, k2, yo, k1, yo, k2, repeat"
+   },
+   "result": {
+    "row": 5,
+    "error": "cannot read '*p2, k1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 6,
+    "shorthand": "*p7, k2, p1, k2tog, p1, k2, repeat"
+   },
+   "result": {
+    "row": 6,
+    "error": "cannot read '*p7, k2, p1,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "*p2, k1, k2tog, p2, k3, yo, k1, yo, k3, repeat"
+   },
+   "result": {
+    "row": 7,
+    "error": "cannot read '*p2, k1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 8,
+    "shorthand": "*p9, k2, k2tog, k2, repeat"
+   },
+   "result": {
+    "row": 8,
+    "error": "cannot read '*p9, k2, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "*p2, yo, k1, yo2, p2, k1, k2tog, p1, k5, repeat"
+   },
+   "result": {
+    "row": 9,
+    "error": "cannot read '*p2, yo, k1,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 10,
+    "shorthand": "*p4, k1, k2tog, p1, k2, p3, k2, repeat"
+   },
+   "result": {
+    "row": 10,
+    "error": "cannot read '*p4, k1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "*p2, k1, yo, k1, yo, k1, p2, k1, k2tog, p1, k3, repeat"
+   },
+   "result": {
+    "row": 11,
+    "error": "cannot read '*p2, k1, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 12,
+    "shorthand": "*p2, k1, k2tog, p1, k2, p5, k2, repeat"
+   },
+   "result": {
+    "row": 12,
+    "error": "cannot read '*p2, k1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "*p2, k2, yo, k1, yo, k2, p2, k1, k2tog, k2, repeat"
+   },
+   "result": {
+    "row": 13,
+    "error": "cannot read '*p2, k2, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 14,
+    "shorthand": "*p1, k2tog, p1, k2, p7, k2, repeat"
+   },
+   "result": {
+    "row": 14,
+    "error": "cannot read '*p1, k2tog, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "*p2, k3, yo, k1, yo, k3, p2, k1, k2tog, repeat"
+   },
+   "result": {
+    "row": 15,
+    "error": "cannot read '*p2, k3, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 16,
+    "shorthand": "*k2tog, k2, p9, k2, repeat"
+   },
+   "result": {
+    "row": 16,
+    "error": "cannot read '*k2tog, k2, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "p2, k1, k2tog, p4, k2, p2, yo, k1, yo"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "p3, k2, p2, k3, k2tog, p1, k2"
+   },
+   "result": {
+    "row": 2,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "p2, k1, k2tog, p2, k2, p2, k1, yo, k1, yo, k1"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "p5, k2, p2, k1, k2tog, p1, k2"
+   },
+   "result": {
+    "row": 4,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "p2, k1, k2tog, k2, p2, k2, yo, k1, yo, k2"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 6,
+    "shorthand": "p7, k2, p1, k2tog, p1, k2"
+   },
+   "result": {
+    "row": 6,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "p2, k1, k2tog, p2, k3, yo, k1, yo, k3"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 8,
+    "shorthand": "p9, k2, k2tog, k2"
+   },
+   "result": {
+    "row": 8,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "p2, yo, k1, yo2, p2, k1, k2tog, p1, k5"
+   },
+   "result": {
+    "row": 9,
+    "fits": true,
+    "stitches_on_needle": 14,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 10,
+    "shorthand": "p4, k1, k2tog, p1, k2, p3, k2"
+   },
+   "result": {
+    "row": 10,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "p2, k1, yo, k1, yo, k1, p2, k1, k2tog, p1, k3"
+   },
+   "result": {
+    "row": 11,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 12,
+    "shorthand": "p2, k1, k2tog, p1, k2, p5, k2"
+   },
+   "result": {
+    "row": 12,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "p2, k2, yo, k1, yo, k2, p2, k1, k2tog, k2"
+   },
+   "result": {
+    "row": 13,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 14,
+    "shorthand": "p1, k2tog, p1, k2, p7, k2"
+   },
+   "result": {
+    "row": 14,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "p2, k3, yo, k1, yo, k3, p2, k1, k2tog"
+   },
+   "result": {
+    "row": 15,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 14
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 16,
+    "shorthand": "k2tog, k2, p9, k2"
+   },
+   "result": {
+    "row": 16,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "p2, yo, k1, yo, p2, k1, k2tog, p1, k5"
+   },
+   "result": {
+    "row": 9,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 14
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "No misprints found in 'Another Leaf', but my check was not fully clean. The stitch counts balance row to row when each repeat is read as: 14 stitches in, 15 out on odd rows; 15 in, 14 out on even rows. This holds for all 16 rows if \"thread round the needle\" means a single yo, as it does in row 1. The tool's running count went wrong at row 9 because I first translated that phrase as a double yo (yo2). That left the needle at 16 stitches, so rows 10 to 16 were rejected. A corrected re-knit of row 9 was refused because the count had already carried over. The clean result therefore comes from my hand count, not from a full tool run. The pattern as printed appears knittable, with 14 stitches per repeat and the cast-on of 106."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 30530,
+ "output_tokens": 8445,
+ "seconds": 37.39,
+ "version": "1.0",
+ "run": 1
+}

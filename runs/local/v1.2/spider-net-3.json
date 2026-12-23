@@ -1,0 +1,142 @@
+{
+ "pattern_id": "spider-net",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Spider-Net pattern checked row by row. All ten rows were translated and knitted once through the 35-stitch repeat. The stitch ledger matches my hand count: rows 3 and 8 each leave 33 stitches, and rows 4 and 9 each use 33, so there are no gaps. Each row's instruction is internally consistent and the pattern can be knitted exactly as printed. No misprints found."
+ },
+ "trace_id": "2322ce11db1444edb31275dd6b21a745",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "spider-net"
+   },
+   "result": {
+    "stitches_in_one_repeat": 35,
+    "text": "Pretty Spider-Net Pattern, with Open Work between.\n\n\nPins No. 12; 35 stitches to a pattern. Fourteen shades of four-threaded\nscarlet German wool, 6 rows of each shade. Cast on 113 stitches.\n\nFirst row:--Knit 2, knit 2 together, make 1, knit 1, make 1,\nknit 2 together, make 1, knit 2 together, knit 9 (make 1, and knit\n2 together 6 times), knit 5; repeat.\n\nSecond row:--Seam 4 (seam 2 together and make 1 six times),\nseam 9 (seam 2 together and make 1 twice), seam 3, make 1,\nseam 2 together, seam 1, and repeat.\n\nThird row:--Knit 2 together, make 1, knit 2 together, knit 1,\nknit 2 together (make 1 and knit 2 together twice), knit 9 (make\n1 and knit 2 together six times), knit 3, and repeat.\n\nFourth row:--Seam 2 (seam 2 together and make 1 six times),\nseam 9 (seam 2 together and make 1 twice), seam 1, make 1, seam 3,\nmake 1, seam 2, and repeat.\n\nFifth row:--Knit 3, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 3 (make 1 and knit 2 together\ntwice), knit 9 (make 1 and knit 2 together six times), knit 1, repeat.\n\nSixth row:--Seam 3 (make 1 and seam 2 together six times), seam\n6, seam 2 together, make 1, seam 1, make 1, seam 2 together,\nmake 1, seam 2 together, seam 7, repeat.\n\nSeventh row:--Knit 6, knit 2 together, make 1, knit 2 together,\nmake 1, knit 3, make 1, knit 2 together, knit 4 (knit 2 together\nand make 1 six times), knit 4, repeat.\n\nEighth row:--Seam 5 (make 1 and seam 2 together six times),\nseam 2, seam 2 together, make 1, seam 2 together, seam 1, seam\n2 together, make 1, seam 2 together, make 1, seam 2 together,\nseam 5, repeat.\n\nNinth row:--Knit 4, knit 2 together, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 3, make 1, knit 3 (knit 2 together\nand make 1 six times), knit 6, repeat.\n\nTenth row:--Seam 7 (make 1 and seam 2 together six times),\nseam 3, make 1, slip 1, seam 2 together, pass the slipped stitch\nover, make 1, seam 3, make 1, seam 2 together, make 1, seam 2\ntogether, seam 3, repeat.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "k2, k2tog, yo, k1, yo, k2tog, yo, k2tog, k9, (yo, k2tog)x6, k5"
+     },
+     {
+      "row": 2,
+      "repeat": "p4, (p2tog, yo)x6, p9, (p2tog, yo)x2, p3, yo, p2tog, p1"
+     },
+     {
+      "row": 3,
+      "repeat": "k2tog, yo, k2tog, k1, k2tog, (yo, k2tog)x2, k9, (yo, k2tog)x6, k3"
+     },
+     {
+      "row": 4,
+      "repeat": "p2, (p2tog, yo)x6, p9, (p2tog, yo)x2, p1, yo, p3, yo, p2"
+     },
+     {
+      "row": 5,
+      "repeat": "k3, yo, sk2p, yo, k3, (yo, k2tog)x2, k9, (yo, k2tog)x6, k1"
+     },
+     {
+      "row": 6,
+      "repeat": "p3, (yo, p2tog)x6, p6, p2tog, yo, p1, yo, p2tog, yo, p2tog, p7"
+     },
+     {
+      "row": 7,
+      "repeat": "k6, k2tog, yo, k2tog, yo, k3, yo, k2tog, k4, (k2tog, yo)x6, k4"
+     },
+     {
+      "row": 8,
+      "repeat": "p5, (yo, p2tog)x6, p2, p2tog, yo, p2tog, p1, p2tog, yo, p2tog, yo, p2tog, p5"
+     },
+     {
+      "row": 9,
+      "repeat": "k4, k2tog, yo, k2tog, yo, k1, yo, k3, yo, k3, (k2tog, yo)x6, k6"
+     },
+     {
+      "row": 10,
+      "repeat": "p7, (yo, p2tog)x6, p3, yo, sp2p, yo, p3, yo, p2tog, yo, p2tog, p3"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 10,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 35,
+      "leaves": 35
+     },
+     {
+      "row": 2,
+      "uses": 35,
+      "leaves": 35
+     },
+     {
+      "row": 3,
+      "uses": 35,
+      "leaves": 33
+     },
+     {
+      "row": 4,
+      "uses": 33,
+      "leaves": 35
+     },
+     {
+      "row": 5,
+      "uses": 35,
+      "leaves": 35
+     },
+     {
+      "row": 6,
+      "uses": 35,
+      "leaves": 35
+     },
+     {
+      "row": 7,
+      "uses": 35,
+      "leaves": 35
+     },
+     {
+      "row": 8,
+      "uses": 35,
+      "leaves": 33
+     },
+     {
+      "row": 9,
+      "uses": 33,
+      "leaves": 35
+     },
+     {
+      "row": 10,
+      "uses": 35,
+      "leaves": 35
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Spider-Net pattern checked row by row. All ten rows were translated and knitted once through the 35-stitch repeat. The stitch ledger matches my hand count: rows 3 and 8 each leave 33 stitches, and rows 4 and 9 each use 33, so there are no gaps. Each row's instruction is internally consistent and the pattern can be knitted exactly as printed. No misprints found."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 14122,
+ "output_tokens": 10377,
+ "seconds": 40.62,
+ "version": "1.2",
+ "run": 3,
+ "delivery": "not sent"
+}

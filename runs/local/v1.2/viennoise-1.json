@@ -1,0 +1,167 @@
+{
+ "pattern_id": "viennoise",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Viennoise: I checked all twelve rows. The six numbered rows that are not plain or seamed (1, 3, 5, 7, 9, 11) each use 9 stitches per repeat and leave 9, with no gaps between rows, so the stitch counts agree with the 9-stitch pattern repeat and with the 116 cast-on (108 + 8 edge stitches). The seamed rows (2, 4, 6, 8, 10, 12) are instructed correctly. No misprints found; the pattern can be knitted as printed."
+ },
+ "trace_id": "a469f4b82a0247c9a5cb4688c81358db",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "viennoise"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Viennoise Pattern.\n\n\nPins No. 10, 9 stitches to a pattern. Eight shades of scarlet\nfour-threaded German wool, 12 rows of each, the shades to be\narranged and reversed as No. 2. Cast on 116 stitches (this\nincludes the 8 edge stitches).\n\nFirst row:--Make 1, knit 5, knit 2 together, pass the wool\ntwice over the pin, knit 2 together, repeat.\n\nSecond row:--Seamed. The stitches that were passed twice\nover the pin to be knitted only as 1 stitch.\n\nThird row:--Knit 1, make 1, knit 4, knit 2 together, pass the\nwool twice over the pin, knit 2 together, repeat.\n\nFourth row:--Seamed as before.\n\nFifth row:--Knit 2, make 1, knit 3, knit 2 together, pass the\nwool twice over the pin, knit 2 together, repeat.\n\nSixth row:--Seamed as before.\n\nSeventh row:--Knit 3, make 1, knit 2, knit 2 together, pass\nthe wool twice over the pin, knit 2 together, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 4, make 1, knit 1, knit 2 together, pass the\nwool twice over the pin, knit 2 together, and repeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 5, make 1, knit 2 together, pass the wool\ntwice over the pin, knit 2 together, and repeat.\n\nTwelfth row:--Seamed, then repeat from the 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k5, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 3,
+      "before_star": "k1",
+      "repeat": "yo, k4, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 5,
+      "before_star": "k2",
+      "repeat": "yo, k3, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "k3",
+      "repeat": "yo, k2, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 9,
+      "before_star": "k4",
+      "repeat": "yo, k1, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 11,
+      "before_star": "k5",
+      "repeat": "yo, k2tog, yo2, k2tog"
+     }
+    ]
+   },
+   "result": {
+    "error": "The shorthand must say what the page says, mistakes included. Send all rows again.",
+    "rows": [
+     {
+      "row": 3,
+      "problem": "no * is printed: put the whole row in repeat"
+     },
+     {
+      "row": 5,
+      "problem": "no * is printed: put the whole row in repeat"
+     },
+     {
+      "row": 7,
+      "problem": "no * is printed: put the whole row in repeat"
+     },
+     {
+      "row": 9,
+      "problem": "no * is printed: put the whole row in repeat"
+     },
+     {
+      "row": 11,
+      "problem": "no * is printed: put the whole row in repeat"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k5, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 3,
+      "repeat": "k1, yo, k4, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 5,
+      "repeat": "k2, yo, k3, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 7,
+      "repeat": "k3, yo, k2, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 9,
+      "repeat": "k4, yo, k1, k2tog, yo2, k2tog"
+     },
+     {
+      "row": 11,
+      "repeat": "k5, yo, k2tog, yo2, k2tog"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 9,
+      "leaves": 9
+     },
+     {
+      "row": 3,
+      "uses": 9,
+      "leaves": 9
+     },
+     {
+      "row": 5,
+      "uses": 9,
+      "leaves": 9
+     },
+     {
+      "row": 7,
+      "uses": 9,
+      "leaves": 9
+     },
+     {
+      "row": 9,
+      "uses": 9,
+      "leaves": 9
+     },
+     {
+      "row": 11,
+      "uses": 9,
+      "leaves": 9
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Viennoise: I checked all twelve rows. The six numbered rows that are not plain or seamed (1, 3, 5, 7, 9, 11) each use 9 stitches per repeat and leave 9, with no gaps between rows, so the stitch counts agree with the 9-stitch pattern repeat and with the 116 cast-on (108 + 8 edge stitches). The seamed rows (2, 4, 6, 8, 10, 12) are instructed correctly. No misprints found; the pattern can be knitted as printed."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 9811,
+ "output_tokens": 3008,
+ "seconds": 15.46,
+ "version": "1.2",
+ "run": 1,
+ "delivery": "not sent"
+}
