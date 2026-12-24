@@ -17,22 +17,32 @@ ROOT = Path(__file__).resolve().parent.parent
 def claims(s: dict) -> dict[str, bool]:
     """Every statement in the template that a new run could falsify."""
     a, b, c = s["1.0"], s["1.1"], s["1.2"]
-    jobs = [t for v in s.values() for t in v["traces"]]
+    pages = [t for v in (a, b) for t in v["traces"] if t["pattern"] == "shawl-diamond"]
+    shield = [t for t in a["traces"] if t["pattern"] == "shield" and not t["control"]]
+    blamed = [t for t in b["traces"] if not t["expected"] and t["false_rows"]]
+    wrong = [(t["pattern"], t["control"], t["reported"]) for t in c["traces"] if not t["right"]]
     return {
-        "all releases ran the same number of jobs": a["jobs"] == b["jobs"] == c["jobs"] == 58,
+        "all releases ran the same 58 jobs, and every job finished": all(v["jobs"] == v["finished"] == 58 for v in s.values()),
         "each release is better than the one before": a["right"] < b["right"] < c["right"],
         "1.1 has a run on the faulty page with green spans, a repair and no misprints": any(is_hook(t) for t in b["traces"]),
-        "no job with a green repair gave the right diagnosis":
-            not any(t["green_repairs"] and t["named_missing_words"] for t in jobs),
-        "the repair happened in 1.0 and 1.1 with green spans": a["green_repairs"] > 0 and b["green_repairs"] > 0,
+        "there are 20 runs of 1.0 and 1.1 on the faulty page": len(pages) == 20,
+        "every run that missed row 13 had a repaired row behind a green span":
+            any(not t["found"] for t in pages) and all(t["green_repairs"] for t in pages if not t["found"]),
         "1.2 saw repairs and knitted none": c["genuine_repairs"] > 0 and c["green_repairs"] == 0,
-        "1.1 accused correct patterns although its needle showed no gap": b["clean_accused"] > 0
-            and all(t["last_gaps"] == 0 for t in b["traces"] if not t["expected"] and t["false_rows"]),
-        "1.2 sent back accusations without evidence": c["accusations_blocked"] > 0,
+        "row 17 was blamed in every 1.0 run and in no 1.2 run":
+            a["row_17_accused"] == a["genuine_jobs"] and c["row_17_accused"] == 0,
+        "all three 1.0 runs blamed row 11 of the shield although every row fitted":
+            len(shield) == 3 and all(11 in t["reported"] and t["misfits"] == 0 for t in shield),
+        "1.1 accused patterns although its needle showed no gap, three times for the rose-leaf's row 5":
+            all(t["last_gaps"] == 0 for t in blamed)
+            and sum(t["pattern"] == "rose-leaf" and t["reported"] == [5] for t in blamed) == 3,
+        "accusations fell with each release": a["clean_accused"] > b["clean_accused"] > c["clean_accused"],
+        "the evidence rule refused no accusation and one unexplained gap":
+            c["accusations_blocked"] == 0 and c["gaps_sent_back"] == 1,
         "1.1 cut tokens and failed calls": b["input_per_job"] < a["input_per_job"] and b["knit_errors"] < a["knit_errors"],
         "1.2 costs more input tokens than 1.1 and less than 1.0": b["input_per_job"] < c["input_per_job"] < a["input_per_job"],
-        "1.2 wrongly accuses fewer correct patterns than 1.0": c["clean_accused"] < a["clean_accused"],
-        "1.2 is not perfect": c["right"] < c["jobs"],
+        "1.2's two wrong jobs are the ones described":
+            sorted(wrong) == [("another-leaf", True, [7]), ("diamond", False, [1, 3])],
         "there is a corrected 1.2 run to show": any(is_fixed(t) for t in c["traces"]),
     }
 
@@ -42,21 +52,7 @@ def is_hook(t: dict) -> bool:
 
 
 def is_fixed(t: dict) -> bool:
-    return t["pattern"] == "shawl-diamond" and t["right"] and t["named_missing_words"] and t["silent_repairs"] > 0
-
-
-def residual(v: dict) -> str:
-    """Plain account of each job release 1.2 got wrong."""
-    parts = []
-    for t in (t for t in v["traces"] if not t["right"]):
-        what = f"the copy of `{t['pattern']}` with a planted misprint" if t["control"] else f"`{t['pattern']}`"
-        if not t["finished"]:
-            parts.append(f"On {what}, one run stopped without a report")
-        else:
-            rows = ", ".join(map(str, t["reported"])) or "nothing"
-            parts.append(f"On {what}, one run named row {rows} instead of row {', '.join(map(str, t['expected'])) or 'nothing'}")
-    n = len(parts)
-    return f"{n} of {v['jobs']} jobs were wrong. " + ". ".join(parts) + "."
+    return t["pattern"] == "shawl-diamond" and t["right"] and t["named_missing_words"] and t["silent_repairs"] > 0 and t["knit_errors"] == 1
 
 
 def main() -> None:
@@ -74,10 +70,18 @@ def main() -> None:
 
     def fill(m: re.Match) -> str:
         key = m[1]
-        if key == "residual":
-            return residual(s["1.2"])
-        if key == "green_repair_jobs":
-            return str(s["1.0"]["green_repair_jobs"] + s["1.1"]["green_repair_jobs"])
+        pages = [t for v in ("1.0", "1.1") for t in s[v]["traces"] if t["pattern"] == "shawl-diamond"]
+        if key == "green_genuine":
+            return str(sum(t["green_repairs"] > 0 for t in pages))
+        if key == "missed":
+            return str(sum(not t["found"] for t in pages))
+        if key == "wrong_12":
+            return str(s["1.2"]["jobs"] - s["1.2"]["right"])
+        if key == "args13":
+            hook = next(t["trace_id"] for t in s["1.1"]["traces"] if is_hook(t))
+            job = next(j for p in (folder / "v1.1").glob("*.json") if (j := json.loads(p.read_text()))["trace_id"] == hook)
+            return next(json.dumps(r) for call in job["calls"] if call["tool"] == "knit_rows"
+                        for r in call["args"]["rows"] if r["row"] == 13)
         if key == "saved_percent":
             return str(round(100 * (1 - s["1.2"]["input_per_job"] / s["1.0"]["input_per_job"])))
         if key == "trace:1.1":

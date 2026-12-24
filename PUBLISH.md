@@ -3,11 +3,8 @@
 Deadline: December 27, 2026, 11:59 PM PST. One entry per person; only the first counts. Entrants must be 18 or older and
 eligible under the [official rules](https://dev.to/page/official-hackathon-rules).
 
-1. **Sentry project.** Create a free Sentry account and a Python project, or sign in to one. In a terminal in this folder:
-   `read -rs SENTRY_DSN && export SENTRY_DSN`, then paste the DSN. Do not write it to a file, and do not paste it in a chat.
-2. **Record the runs.** `scripts/cloud_run.sh` repeats all 174 jobs. The local set took about 25 minutes and cost about
-   $0.86 at list price. It stops if Sentry does not accept the data, and builds `article/article.md` at the end.
-   If it says a sentence is no longer true, edit `article/template.md` and `claims()` to match the new runs.
+1. Done: Sentry project created (free plan).
+2. Done: all 174 jobs recorded in Sentry; `article/article.md` built from them.
 3. **Four screenshots from Sentry**, saved in `media/sentry/`. The trace IDs are in `article/article.md`.
    - `trace-1.1.png`: the span waterfall of the 1.1 trace
    - `arguments-1.1.png`: the `knit_rows` span of that trace, arguments open at row 13

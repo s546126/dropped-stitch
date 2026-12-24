@@ -1,0 +1,192 @@
+{
+ "pattern_id": "shawl-diamond",
+ "control": false,
+ "misprints": [
+  13,
+  17
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 13,
+    "problem": "The repeat ends 'slip 1, knit 2 together' with no 'pass the slipped stitch over'. Knitted as printed, each repeat adds a stitch (12 stitches became 13 on the needle), so the row does not balance. Rows 9 and 17 give this step in full.",
+    "correction": "Add 'pass the slipped stitch over' after the slip 1, knit 2 together, so the repeat reads: make 1, knit 2 together, make 1, knit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together, pass the slipped stitch over (sk2p)."
+   },
+   {
+    "row": 17,
+    "problem": "The repeat is 'knit 2 together, make 1, knit 9, make 1, slip 1, knit 2 together, pass the slipped stitch over'. It uses 14 stitches, not the 12 of one repeat, and produces 13, so it cannot be knitted within the 12-stitch pattern. The needle rejected it as printed (row_uses 14).",
+    "correction": "Not determined from the text alone. The stitch count for this row needs to be fixed by the author or editor, for example by reducing the knit count so the repeat uses 12 stitches and produces 12. Row 15 is consistent and needs no change."
+   }
+  ],
+  "summary": "Checked rows 1\u201317 by knitting one repeat of each non-seamed row. Rows 1, 3, 5, 7, 9, 11 and 15 balance to 12 stitches per repeat as printed. Row 13 is missing 'pass the slipped stitch over' and gains a stitch per repeat. Row 17 uses 14 stitches per repeat and cannot be knitted as printed. Caveat: the needle's count was already off after row 13, so the row 15 result was judged by arithmetic, not by the needle. Rows 2, 4, 6, 8, 10, 12, 14 and 16 are seamed and were not checked. Row 18 was not checked because the list above was not completed."
+ },
+ "trace_id": "1d667d5cdc8d405595c345224c8be8d0",
+ "turns": 6,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shawl-diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Open Diamond Pattern for the Centre of a Shawl.\n\n\nTwelve stitches to a pattern. This pattern looks extremely well\nin stripes of scarlet and white, 18 rows of each. For a large\nshawl, cast on 240 stitches.\n\nFirst row:--Make 1, knit 2 together, knit 7, knit 2 together,\nmake 1, knit 1, repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, make 1, knit 2 together, knit 5, knit 2\ntogether, make 1, knit 2, repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 2 together, make 1, knit 2 together,\nknit 3, knit 2 together, make 1, knit 2 together, make 1, knit 1,\nand repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, make 1, knit 2 together, make 1, knit 2\ntogether, knit 1, knit 2 together, make 1, knit 2 together, make 1,\nknit 2, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Make 1, knit 2 together, make 1, knit 2 together,\nmake 1, slip 1, knit 2 together, pass the slipped stitch over, make\n1, knit 2 together, make 1, knit 2 together, make 1, knit 1, and\nrepeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 3, make 1, knit 2 together, make 1, knit 2 together, knit 1,\nand repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1,* make 1, knit 2 together, make 1,\nknit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together,\nand repeat from * at the end of the row, knit 2 together.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1*, knit 2 together, make 1, knit 7, make 1,\nknit 2 together, knit 1, and repeat from *.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 2 together*, make 1, knit 9, make 1,\nslip 1, knit 2 together, pass the slipped stitch over, and repeat from *.\n\nEighteenth row:--Seamed.\n\nBegin again from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "m1, k2tog, k7, k2tog, m1, k1"
+   },
+   "result": {
+    "row": 1,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k2tog, k7, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k1, yo, k2tog, k5, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "yo, k2tog, yo, k2tog, yo, sk2p, yo, k2tog, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 9,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1"
+   },
+   "result": {
+    "row": 11,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "yo, k2tog, yo, k5, yo, k2tog, yo, sl1, k2tog"
+   },
+   "result": {
+    "row": 13,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 13
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k2tog, yo, k7, yo, k2tog, k1"
+   },
+   "result": {
+    "row": 15,
+    "fits": false,
+    "stitches_on_needle": 13,
+    "row_uses": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k2tog, yo, k9, yo, sk2p"
+   },
+   "result": {
+    "row": 17,
+    "fits": false,
+    "stitches_on_needle": 13,
+    "row_uses": 14
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 13,
+      "problem": "The repeat ends 'slip 1, knit 2 together' with no 'pass the slipped stitch over'. Knitted as printed, each repeat adds a stitch (12 stitches became 13 on the needle), so the row does not balance. Rows 9 and 17 give this step in full.",
+      "correction": "Add 'pass the slipped stitch over' after the slip 1, knit 2 together, so the repeat reads: make 1, knit 2 together, make 1, knit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together, pass the slipped stitch over (sk2p)."
+     },
+     {
+      "row": 17,
+      "problem": "The repeat is 'knit 2 together, make 1, knit 9, make 1, slip 1, knit 2 together, pass the slipped stitch over'. It uses 14 stitches, not the 12 of one repeat, and produces 13, so it cannot be knitted within the 12-stitch pattern. The needle rejected it as printed (row_uses 14).",
+      "correction": "Not determined from the text alone. The stitch count for this row needs to be fixed by the author or editor, for example by reducing the knit count so the repeat uses 12 stitches and produces 12. Row 15 is consistent and needs no change."
+     }
+    ],
+    "summary": "Checked rows 1\u201317 by knitting one repeat of each non-seamed row. Rows 1, 3, 5, 7, 9, 11 and 15 balance to 12 stitches per repeat as printed. Row 13 is missing 'pass the slipped stitch over' and gains a stitch per repeat. Row 17 uses 14 stitches per repeat and cannot be knitted as printed. Caveat: the needle's count was already off after row 13, so the row 15 result was judged by arithmetic, not by the needle. Rows 2, 4, 6, 8, 10, 12, 14 and 16 are seamed and were not checked. Row 18 was not checked because the list above was not completed."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 26991,
+ "output_tokens": 5905,
+ "seconds": 28.5,
+ "version": "1.0",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

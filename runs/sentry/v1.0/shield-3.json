@@ -1,0 +1,543 @@
+{
+ "pattern_id": "shield",
+ "control": false,
+ "misprints": [
+  11
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 11,
+    "problem": "Row 11 as printed (k1, m1, k2tog, m1, k3, k2tog, k4, m1, k2tog, m1, k1) works 15 stitches into 16. Every other row keeps the 15-stitch repeat, and the rows that follow (13 to 23) are built on 16 stitches, so the error carries forward. Row 25 then brings the count back to 15, which would not happen if row 11 were right.",
+    "correction": "Row 11 needs one fewer stitch on the needle after working it. The text does not show which stitch was meant, so the printer's intended wording must be checked against the original. One possible fix is changing 'knit 4' to 'knit 3', but this is a guess and not a confirmed reading."
+   }
+  ],
+  "summary": "I knitted all 14 non-seamed rows of the 'Shield' pattern, one repeat each, using the 15-stitch repeat the book gives. Rows 1 to 9 and 25 to 27 keep the count correct. Row 11 adds a stitch (15 to 16), and rows 13 to 23 then run at 16 stitches, so the count only returns to 15 at row 25. Row 11 is the misprint. The row as printed cannot be knitted as written with a 15-stitch repeat. Two tool issues came up along the way: the tool does not accept '*' or 'm1' and wants 'yo' for make 1, and it does not accept the word 'repeat'. Those were format problems on my side, not errors in the book."
+ },
+ "trace_id": "511f0f37300e46d59567154f378f9045",
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shield"
+   },
+   "result": {
+    "stitches_in_one_repeat": 15,
+    "text": "Shield Pattern, surrounded with Open Work.\n\n\nPins No. 11; 15 stitches to a pattern. Ten shades of four-threaded\nGerman wool, 8 rows of each shade, the shades to be reversed from\nthe centre the same as No. 2. Cast on 113 stitches.\n\nFirst row:--Knit 2 together, knit 3, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 2 together, make 1, knit 3, knit 2\ntogether.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2 together, knit 3, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 2 together, make 1, knit 3, knit\n2 together.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 2 together, knit 2, make 1, knit 2 together,\nmake 1, knit 3, make 1, knit 2 together, make 1, knit 2, knit 2\ntogether.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 2 together, knit 1, make 1, knit 2 together, make\n1, knit 5, make 1, knit 2 together, make 1, knit 1, knit 2 together.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 7, make 1, knit 2 together, make 1, knit 2 together.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, make 1, knit 2 together, make 1, knit 3,\nknit 2 together, knit 4, make 1, knit 2 together, make 1, knit 1.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1, make 1, knit 2 together, make 1,\nknit 3, knit 2 together, knit 2 together at the back, knit 3,\nmake 1, knit 2 together, make 1, knit 1.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Same as the 13th row.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Same as the 13th.\n\nEighteenth row:--Seamed.\n\nNineteenth row:--Knit 2, make 1, knit 2 together, make 1,\nknit 2, knit 2 together, knit 2 together at the back, knit 2,\nmake 1, knit 2 together, make 1, knit 2.\n\nTwentieth row:--Seamed.\n\nTwenty-first row:--Knit 3, make 1, knit 2 together, make 1,\nknit 1, knit 2 together, knit 2 together at the back, knit 1,\nmake 1, knit 2 together, make 1, knit 3.\n\nTwenty-second row:--Seamed.\n\nTwenty-third row:--Knit 4, make 1, knit 2 together, make 1,\nknit 2 together, knit 2 together at the back, make 1, knit 2\ntogether, make 1, knit 4.\n\nTwenty-fourth row:--Seamed.\n\nTwenty-fifth row:--Knit 2 together, knit 3, make 1, knit 2\ntogether, make 1, knit 2 together, make 1, knit 2 together,\nmake 1, knit 3, knit 2 together.\n\nTwenty-sixth row:--Seamed.\n\nTwenty-seventh row:--Knit 2 together at the back, knit 3,\nmake 1, knit 2 together, make 1, knit 1, make 1, knit 2 together,\nmake 1, knit 3, knit 2 together.\n\nTwenty-eighth row:--Seamed.\n\nRepeat from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*k2tog, k3, m1, k2tog, m1, k1, m1, k2tog, m1, k3, k2tog; repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*k2tog, k3, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "*k2tog, k3, m1, k2tog, m1, k1, m1, k2tog, m1, k3, k2tog; repeat"
+   },
+   "result": {
+    "row": 3,
+    "error": "cannot read '*k2tog, k3, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "*k2tog, k2, m1, k2tog, m1, k3, m1, k2tog, m1, k2, k2tog; repeat"
+   },
+   "result": {
+    "row": 5,
+    "error": "cannot read '*k2tog, k2, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "*k2tog, k1, m1, k2tog, m1, k5, m1, k2tog, m1, k1, k2tog; repeat"
+   },
+   "result": {
+    "row": 7,
+    "error": "cannot read '*k2tog, k1, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "*k2tog, m1, k2tog, m1, k7, m1, k2tog, m1, k2tog; repeat"
+   },
+   "result": {
+    "row": 9,
+    "error": "cannot read '*k2tog, m1, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "*k1, m1, k2tog, m1, k3, k2tog, k4, m1, k2tog, m1, k1; repeat"
+   },
+   "result": {
+    "row": 11,
+    "error": "cannot read '*k1, m1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "*k1, m1, k2tog, m1, k3, k2tog, k2togtbl, k3, m1, k2tog, m1, k1; repeat"
+   },
+   "result": {
+    "row": 13,
+    "error": "cannot read '*k1, m1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "*k1, m1, k2tog, m1, k3, k2tog, k2togtbl, k3, m1, k2tog, m1, k1; repeat"
+   },
+   "result": {
+    "row": 15,
+    "error": "cannot read '*k1, m1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "*k1, m1, k2tog, m1, k3, k2tog, k2togtbl, k3, m1, k2tog, m1, k1; repeat"
+   },
+   "result": {
+    "row": 17,
+    "error": "cannot read '*k1, m1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 19,
+    "shorthand": "*k2, m1, k2tog, m1, k2, k2tog, k2togtbl, k2, m1, k2tog, m1, k2; repeat"
+   },
+   "result": {
+    "row": 19,
+    "error": "cannot read '*k2, m1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 21,
+    "shorthand": "*k3, m1, k2tog, m1, k1, k2tog, k2togtbl, k1, m1, k2tog, m1, k3; repeat"
+   },
+   "result": {
+    "row": 21,
+    "error": "cannot read '*k3, m1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 23,
+    "shorthand": "*k4, m1, k2tog, m1, k2tog, k2togtbl, m1, k2tog, m1, k4; repeat"
+   },
+   "result": {
+    "row": 23,
+    "error": "cannot read '*k4, m1, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 25,
+    "shorthand": "*k2tog, k3, m1, k2tog, m1, k2tog, m1, k2tog, m1, k3, k2tog; repeat"
+   },
+   "result": {
+    "row": 25,
+    "error": "cannot read '*k2tog, k3, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 27,
+    "shorthand": "*k2togtbl, k3, m1, k2tog, m1, k1, m1, k2tog, m1, k3, k2tog; repeat"
+   },
+   "result": {
+    "row": 27,
+    "error": "cannot read '*k2togtbl, k'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2tog, k3, m1, k2tog, m1, k1, m1, k2tog, m1, k3, k2tog"
+   },
+   "result": {
+    "row": 1,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, k3, m1, k2tog, m1, k1, m1, k2tog, m1, k3, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k2, m1, k2tog, m1, k3, m1, k2tog, m1, k2, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2tog, k1, m1, k2tog, m1, k5, m1, k2tog, m1, k1, k2tog"
+   },
+   "result": {
+    "row": 7,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "k2tog, m1, k2tog, m1, k7, m1, k2tog, m1, k2tog"
+   },
+   "result": {
+    "row": 9,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k1, m1, k2tog, m1, k3, k2tog, k4, m1, k2tog, m1, k1"
+   },
+   "result": {
+    "row": 11,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "k1, m1, k2tog, m1, k3, k2tog, k2togtbl, k3, m1, k2tog, m1, k1"
+   },
+   "result": {
+    "row": 13,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k1, m1, k2tog, m1, k3, k2tog, k2togtbl, k3, m1, k2tog, m1, k1"
+   },
+   "result": {
+    "row": 15,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k1, m1, k2tog, m1, k3, k2tog, k2togtbl, k3, m1, k2tog, m1, k1"
+   },
+   "result": {
+    "row": 17,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 19,
+    "shorthand": "k2, m1, k2tog, m1, k2, k2tog, k2togtbl, k2, m1, k2tog, m1, k2"
+   },
+   "result": {
+    "row": 19,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 21,
+    "shorthand": "k3, m1, k2tog, m1, k1, k2tog, k2togtbl, k1, m1, k2tog, m1, k3"
+   },
+   "result": {
+    "row": 21,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 23,
+    "shorthand": "k4, m1, k2tog, m1, k2tog, k2togtbl, m1, k2tog, m1, k4"
+   },
+   "result": {
+    "row": 23,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 25,
+    "shorthand": "k2tog, k3, m1, k2tog, m1, k2tog, m1, k2tog, m1, k3, k2tog"
+   },
+   "result": {
+    "row": 25,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 27,
+    "shorthand": "k2togtbl, k3, m1, k2tog, m1, k1, m1, k2tog, m1, k3, k2tog"
+   },
+   "result": {
+    "row": 27,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k2, yo, k2tog, yo, k3, yo, k2tog, yo, k2, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2tog, k1, yo, k2tog, yo, k5, yo, k2tog, yo, k1, k2tog"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "k2tog, yo, k2tog, yo, k7, yo, k2tog, yo, k2tog"
+   },
+   "result": {
+    "row": 9,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k4, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 11,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 13,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 15,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 17,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 19,
+    "shorthand": "k2, yo, k2tog, yo, k2, k2tog, k2togtbl, k2, yo, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 19,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 21,
+    "shorthand": "k3, yo, k2tog, yo, k1, k2tog, k2togtbl, k1, yo, k2tog, yo, k3"
+   },
+   "result": {
+    "row": 21,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 23,
+    "shorthand": "k4, yo, k2tog, yo, k2tog, k2togtbl, yo, k2tog, yo, k4"
+   },
+   "result": {
+    "row": 23,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 25,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k2tog, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 25,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 27,
+    "shorthand": "k2togtbl, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 27,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 11,
+      "problem": "Row 11 as printed (k1, m1, k2tog, m1, k3, k2tog, k4, m1, k2tog, m1, k1) works 15 stitches into 16. Every other row keeps the 15-stitch repeat, and the rows that follow (13 to 23) are built on 16 stitches, so the error carries forward. Row 25 then brings the count back to 15, which would not happen if row 11 were right.",
+      "correction": "Row 11 needs one fewer stitch on the needle after working it. The text does not show which stitch was meant, so the printer's intended wording must be checked against the original. One possible fix is changing 'knit 4' to 'knit 3', but this is a guess and not a confirmed reading."
+     }
+    ],
+    "summary": "I knitted all 14 non-seamed rows of the 'Shield' pattern, one repeat each, using the 15-stitch repeat the book gives. Rows 1 to 9 and 25 to 27 keep the count correct. Row 11 adds a stitch (15 to 16), and rows 13 to 23 then run at 16 stitches, so the count only returns to 15 at row 25. Row 11 is the misprint. The row as printed cannot be knitted as written with a 15-stitch repeat. Two tool issues came up along the way: the tool does not accept '*' or 'm1' and wants 'yo' for make 1, and it does not accept the word 'repeat'. Those were format problems on my side, not errors in the book."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 32129,
+ "output_tokens": 8471,
+ "seconds": 32.92,
+ "version": "1.0",
+ "run": 3,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

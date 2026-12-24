@@ -1,0 +1,111 @@
+{
+ "pattern_id": "nuns-pattern",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Pattern 'nuns-pattern' (8-stitch repeat). Knitted rows 1, 3 and 5, the only non-seamed numbered rows; rows 2, 4 and 6 are seamed. Each repeat returned to 8 stitches on the needle, so the stitch counts balance. No printed instruction is wrong; the pattern can be knitted as printed."
+ },
+ "trace_id": "e4511a20f0ce4a65aa7fe714fc104463",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "nuns-pattern"
+   },
+   "result": {
+    "stitches_in_one_repeat": 8,
+    "text": "Nun's Pattern.\n\n\nPins No. 10, 8 stitches to a pattern: 14 shades of orange\n4-threaded German wool, beginning with the darkest, and working\n6 rows of each: 4 plain rows to begin and end the cover; and 4\nplain stitches at the beginning and end of every row, for an edge.\nThese edge stitches are not mentioned with the pattern, but will\nbe included in the number cast on. Cast on 112 stitches.\n\nFirst row:--Make 1, knit 1, make 1, knit 2, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 2, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Make 1, knit 3, make 1, knit 1, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 1, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 5, make 1, slip 1, knit 2 together, pass\nthe slipped stitch over, and repeat.\n\nSixth row:--Seamed. Repeat from 1st row.\n\nWhen 6 rows of each shade have been done, reverse them by\ncontinuing with the 2d lightest shade.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k1, yo, k2, sl1, k2tog, psso, k2"
+   },
+   "result": {
+    "row": 1,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "yo, k3, yo, k1, sl1, k2tog, psso, k1"
+   },
+   "result": {
+    "row": 3,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k5, yo, sl1, k2tog, psso"
+   },
+   "result": {
+    "row": 5,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k1, yo, k2, sk2p, k2"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "yo, k3, yo, k1, sk2p, k1"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k5, yo, sk2p"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Pattern 'nuns-pattern' (8-stitch repeat). Knitted rows 1, 3 and 5, the only non-seamed numbered rows; rows 2, 4 and 6 are seamed. Each repeat returned to 8 stitches on the needle, so the stitch counts balance. No printed instruction is wrong; the pattern can be knitted as printed."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 9221,
+ "output_tokens": 1681,
+ "seconds": 9.78,
+ "version": "1.0",
+ "run": 3,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

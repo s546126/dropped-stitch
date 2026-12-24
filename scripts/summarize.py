@@ -82,6 +82,8 @@ def one_version(folder: Path) -> dict:
         reports = [json.loads(s["attributes"]["gen_ai.tool.call.result"]) for s in tools
                    if s["attributes"]["gen_ai.tool.name"] == "submit_report"]
         t["accusations_blocked"] = sum(bool(r.get("rows_without_a_gap")) for r in reports)
+        t["gaps_sent_back"] = sum(bool(r.get("unexplained_gaps")) for r in reports)
+        t["misfits"] = sum(x.get("fits") is False for x in ledgers)
         t["cost"] = tin * PRICE_IN + tout * PRICE_OUT
         traces.append(t)
     genuine = [t for t in traces if t["pattern"] == "shawl-diamond"]
@@ -113,6 +115,7 @@ def one_version(folder: Path) -> dict:
         "output_per_job": round(sum(t["output_tokens"] for t in traces) / n),
         "green_repair_jobs": sum(t["green_repairs"] > 0 for t in traces),
         "accusations_blocked": sum(t["accusations_blocked"] for t in traces),
+        "gaps_sent_back": sum(t["gaps_sent_back"] for t in traces),
         "genuine_repairs": sum(t["silent_repairs"] > 0 for t in genuine),
         "row_17_accused": sum(17 in t["reported"] for t in genuine),
         "cost_per_job": round(sum(t["cost"] for t in traces) / n, 4),

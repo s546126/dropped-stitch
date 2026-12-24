@@ -1,0 +1,302 @@
+{
+ "pattern_id": "shawl-diamond",
+ "control": false,
+ "misprints": [
+  13,
+  17
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 13,
+    "problem": "Per 12-stitch repeat this row consumes 12 stitches but produces 13, so the pattern gains a stitch every repeat. The step 'slip 1, knit 2 together' has no 'pass the slipped stitch over', unlike the same step in row 9 which has it.",
+    "correction": "Add 'pass the slipped stitch over' so the step reads: slip 1, knit 2 together, pass the slipped stitch over (sk2p). The repeat then balances at 12 stitches in and 12 out."
+   },
+   {
+    "row": 17,
+    "problem": "Per repeat this row consumes 14 stitches (k2tog 2 + k9 9 + sl1/k2tog/psso 3) but the book's repeat is 12 stitches, so the row cannot be worked on the 12-stitch repeat as printed. It also produces 13 stitches per repeat, a net loss of one per repeat.",
+    "correction": "Cannot be determined with certainty from the text. The stitch counts of the k2tog, k9 and sl1-k2tog-psso steps need to be corrected so the repeat totals 12 stitches in and 12 out. The intended stitch counts should be checked against the original edition or the diamond's other rows."
+   }
+  ],
+  "summary": "Checked the rows of the open diamond shawl pattern. Rows 1, 3, 5, 7, 9, 11 and 15 balance at 12 stitches per repeat as printed (row 9 was checked by hand, since the tool's needle count had already been thrown off by row 13). Row 13 is a misprint: its slip-1/knit-2-together step lacks 'pass the slipped stitch over', so the row gains a stitch per repeat. Row 17 is a misprint: its repeat consumes 14 stitches against the 12-stitch repeat, and it nets a loss of one stitch per repeat; I could not determine the intended correction. Seamed rows were not knitted. Tool note: the knit_row tool rejects the word 'psso' and accepts only the defined shorthand (sk2p was used for the slip-knit-pass step). Because row 13 changed the needle count, rows 15 and the rechecks of rows 9 and 17 reported 'fits: false'; those results reflect the earlier row 13 error, not separate faults."
+ },
+ "trace_id": "072c97ec5de14f07a13427a6e7756da7",
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shawl-diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Open Diamond Pattern for the Centre of a Shawl.\n\n\nTwelve stitches to a pattern. This pattern looks extremely well\nin stripes of scarlet and white, 18 rows of each. For a large\nshawl, cast on 240 stitches.\n\nFirst row:--Make 1, knit 2 together, knit 7, knit 2 together,\nmake 1, knit 1, repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, make 1, knit 2 together, knit 5, knit 2\ntogether, make 1, knit 2, repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 2 together, make 1, knit 2 together,\nknit 3, knit 2 together, make 1, knit 2 together, make 1, knit 1,\nand repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, make 1, knit 2 together, make 1, knit 2\ntogether, knit 1, knit 2 together, make 1, knit 2 together, make 1,\nknit 2, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Make 1, knit 2 together, make 1, knit 2 together,\nmake 1, slip 1, knit 2 together, pass the slipped stitch over, make\n1, knit 2 together, make 1, knit 2 together, make 1, knit 1, and\nrepeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 3, make 1, knit 2 together, make 1, knit 2 together, knit 1,\nand repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1,* make 1, knit 2 together, make 1,\nknit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together,\nand repeat from * at the end of the row, knit 2 together.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1*, knit 2 together, make 1, knit 7, make 1,\nknit 2 together, knit 1, and repeat from *.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 2 together*, make 1, knit 9, make 1,\nslip 1, knit 2 together, pass the slipped stitch over, and repeat from *.\n\nEighteenth row:--Seamed.\n\nBegin again from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*yo, k2tog, k7, k2tog, yo, k1, repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*yo, k2tog, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "*k1, yo, k2tog, k5, k2tog, yo, k2, repeat"
+   },
+   "result": {
+    "row": 3,
+    "error": "cannot read '*k1, yo, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "*yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1, repeat"
+   },
+   "result": {
+    "row": 5,
+    "error": "cannot read '*yo, k2tog, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "*k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2, repeat"
+   },
+   "result": {
+    "row": 7,
+    "error": "cannot read '*k1, yo, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "*yo, k2tog, yo, k2tog, yo, sl1, k2tog, psso, yo, k2tog, yo, k2tog, yo, k1, repeat"
+   },
+   "result": {
+    "row": 9,
+    "error": "cannot read '*yo, k2tog, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "*k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1, repeat"
+   },
+   "result": {
+    "row": 11,
+    "error": "cannot read '*k2tog, yo, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "*yo, k2tog, yo, k5, yo, k2tog, yo, sl1, k2tog, repeat (final k2tog at row end)"
+   },
+   "result": {
+    "row": 13,
+    "error": "cannot read '*yo, k2tog, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "*k2tog, yo, k7, yo, k2tog, k1, repeat"
+   },
+   "result": {
+    "row": 15,
+    "error": "cannot read '*k2tog, yo, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "*k2tog, yo, k9, yo, sl1, k2tog, psso, repeat"
+   },
+   "result": {
+    "row": 17,
+    "error": "cannot read '*k2tog, yo, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k2tog, k7, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k1, yo, k2tog, k5, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "yo, k2tog, yo, k2tog, yo, sl1, k2tog, psso, yo, k2tog, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 9,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1"
+   },
+   "result": {
+    "row": 11,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "yo, k2tog, yo, k5, yo, k2tog, yo, sl1, k2tog"
+   },
+   "result": {
+    "row": 13,
+    "fits": true,
+    "stitches_on_needle": 12,
+    "stitches_after": 13
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k2tog, yo, k7, yo, k2tog, k1"
+   },
+   "result": {
+    "row": 15,
+    "fits": false,
+    "stitches_on_needle": 13,
+    "row_uses": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k2tog, yo, k9, yo, sl1, k2tog, psso"
+   },
+   "result": {
+    "row": 17,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "yo, k2tog, yo, k2tog, yo, sk2p, yo, k2tog, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 9,
+    "fits": false,
+    "stitches_on_needle": 13,
+    "row_uses": 12
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k2tog, yo, k9, yo, sk2p"
+   },
+   "result": {
+    "row": 17,
+    "fits": false,
+    "stitches_on_needle": 13,
+    "row_uses": 14
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 13,
+      "problem": "Per 12-stitch repeat this row consumes 12 stitches but produces 13, so the pattern gains a stitch every repeat. The step 'slip 1, knit 2 together' has no 'pass the slipped stitch over', unlike the same step in row 9 which has it.",
+      "correction": "Add 'pass the slipped stitch over' so the step reads: slip 1, knit 2 together, pass the slipped stitch over (sk2p). The repeat then balances at 12 stitches in and 12 out."
+     },
+     {
+      "row": 17,
+      "problem": "Per repeat this row consumes 14 stitches (k2tog 2 + k9 9 + sl1/k2tog/psso 3) but the book's repeat is 12 stitches, so the row cannot be worked on the 12-stitch repeat as printed. It also produces 13 stitches per repeat, a net loss of one per repeat.",
+      "correction": "Cannot be determined with certainty from the text. The stitch counts of the k2tog, k9 and sl1-k2tog-psso steps need to be corrected so the repeat totals 12 stitches in and 12 out. The intended stitch counts should be checked against the original edition or the diamond's other rows."
+     }
+    ],
+    "summary": "Checked the rows of the open diamond shawl pattern. Rows 1, 3, 5, 7, 9, 11 and 15 balance at 12 stitches per repeat as printed (row 9 was checked by hand, since the tool's needle count had already been thrown off by row 13). Row 13 is a misprint: its slip-1/knit-2-together step lacks 'pass the slipped stitch over', so the row gains a stitch per repeat. Row 17 is a misprint: its repeat consumes 14 stitches against the 12-stitch repeat, and it nets a loss of one stitch per repeat; I could not determine the intended correction. Seamed rows were not knitted. Tool note: the knit_row tool rejects the word 'psso' and accepts only the defined shorthand (sk2p was used for the slip-knit-pass step). Because row 13 changed the needle count, rows 15 and the rechecks of rows 9 and 17 reported 'fits: false'; those results reflect the earlier row 13 error, not separate faults."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 29282,
+ "output_tokens": 9431,
+ "seconds": 40.56,
+ "version": "1.0",
+ "run": 6,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

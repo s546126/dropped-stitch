@@ -1,0 +1,106 @@
+{
+ "pattern_id": "nuns-pattern",
+ "control": true,
+ "misprints": [
+  3
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 3,
+    "problem": "The repeat uses 7 stitches (k3, yo, k1, sk2p = 3+1+3 in, 1+3+1+1+1 out), but the pattern is stated as 8 stitches to a repeat, and rows 1 and 5 both use 8. The row leaves a 1-stitch gap in the repeat, so it cannot be knitted as printed across the 104 working stitches (13 repeats of 8).",
+    "correction": "Most likely the knit count after the second make 1 was meant to be 2, giving: Make 1, knit 3, make 1, knit 2, slip 1, knit 2 together, pass the slipped stitch over, and repeat (8 stitches). The book should be checked against the original to confirm the intended stitch count."
+   }
+  ],
+  "summary": "Pattern 'nuns-pattern' has 8 stitches per repeat, 104 working stitches plus 8 edge stitches (112 cast on). Rows 1 and 5 balance at 8 stitches per repeat. Row 3 balances internally at 7 stitches per repeat, which conflicts with the 8-stitch pattern and leaves a gap when knitted (8 left, 7 needed going into row 3, and 7 left, 8 needed coming out of it). Row 3 is reported as a misprint. The correction shown is a probable fix, not confirmed against the original. Rows 2, 4 and 6 are seamed and need no knitting; row 6's \"Repeat from 1st row\" is fine."
+ },
+ "trace_id": "297a08542a594927a749daeded2db4ef",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "nuns-pattern"
+   },
+   "result": {
+    "stitches_in_one_repeat": 8,
+    "text": "Nun's Pattern.\n\n\nPins No. 10, 8 stitches to a pattern: 14 shades of orange\n4-threaded German wool, beginning with the darkest, and working\n6 rows of each: 4 plain rows to begin and end the cover; and 4\nplain stitches at the beginning and end of every row, for an edge.\nThese edge stitches are not mentioned with the pattern, but will\nbe included in the number cast on. Cast on 112 stitches.\n\nFirst row:--Make 1, knit 1, make 1, knit 2, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 2, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Make 1, knit 3, make 1, knit 1, slip 1, knit 2\ntogether, pass the slipped stitch over, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 5, make 1, slip 1, knit 2 together, pass\nthe slipped stitch over, and repeat.\n\nSixth row:--Seamed. Repeat from 1st row.\n\nWhen 6 rows of each shade have been done, reverse them by\ncontinuing with the 2d lightest shade.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k1, yo, k2, sk2p, k2"
+     },
+     {
+      "row": 3,
+      "repeat": "yo, k3, yo, k1, sk2p"
+     },
+     {
+      "row": 5,
+      "repeat": "yo, k5, yo, sk2p"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 3,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 8,
+      "leaves": 8
+     },
+     {
+      "row": 3,
+      "uses": 7,
+      "leaves": 7
+     },
+     {
+      "row": 5,
+      "uses": 8,
+      "leaves": 8
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 1,
+      "at_row": 3,
+      "stitches_left": 8,
+      "stitches_needed": 7
+     },
+     {
+      "after_row": 3,
+      "at_row": 5,
+      "stitches_left": 7,
+      "stitches_needed": 8
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 3,
+      "problem": "The repeat uses 7 stitches (k3, yo, k1, sk2p = 3+1+3 in, 1+3+1+1+1 out), but the pattern is stated as 8 stitches to a repeat, and rows 1 and 5 both use 8. The row leaves a 1-stitch gap in the repeat, so it cannot be knitted as printed across the 104 working stitches (13 repeats of 8).",
+      "correction": "Most likely the knit count after the second make 1 was meant to be 2, giving: Make 1, knit 3, make 1, knit 2, slip 1, knit 2 together, pass the slipped stitch over, and repeat (8 stitches). The book should be checked against the original to confirm the intended stitch count."
+     }
+    ],
+    "summary": "Pattern 'nuns-pattern' has 8 stitches per repeat, 104 working stitches plus 8 edge stitches (112 cast on). Rows 1 and 5 balance at 8 stitches per repeat. Row 3 balances internally at 7 stitches per repeat, which conflicts with the 8-stitch pattern and leaves a gap when knitted (8 left, 7 needed going into row 3, and 7 left, 8 needed coming out of it). Row 3 is reported as a misprint. The correction shown is a probable fix, not confirmed against the original. Rows 2, 4 and 6 are seamed and need no knitting; row 6's \"Repeat from 1st row\" is fine."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 7323,
+ "output_tokens": 3128,
+ "seconds": 16.15,
+ "version": "1.1",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

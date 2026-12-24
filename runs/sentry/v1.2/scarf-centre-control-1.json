@@ -1,0 +1,133 @@
+{
+ "pattern_id": "scarf-centre",
+ "control": true,
+ "misprints": [
+  9
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 9,
+    "problem": "The row as printed (k1, yo, sk2p, yo, k2, yo, k2tog, k3, k2tog, yo, k2; repeat) uses only 15 stitches per 16-stitch repeat. Every other pattern row uses and leaves exactly 16, so this row is one stitch short per repeat and the stitch count drifts across the scarf. The printed row can't be knitted as written without losing a stitch.",
+    "correction": "The printed text is missing one stitch per repeat. The most likely fix is to make one of the plain-knit counts one larger, for example 'knit 3' before the final 'knit 2 together' becomes 'knit 4' (or the first 'knit 2' becomes 'knit 3'). The book should be checked against the original, since the intended stitch cannot be determined from the text alone."
+   }
+  ],
+  "summary": "Checked all twelve rows of scarf-centre. Rows 1, 3, 5, 7 and 11 each use and leave 16 stitches per repeat, matching the 16-stitch pattern. Row 9 uses and leaves only 15 per repeat, so the printed instruction is one stitch short and cannot be knitted exactly as printed. Rows 2, 4, 6, 8, 10 and 12 are seamed and were not translated. The row 9 correction is a best guess; the original should be checked."
+ },
+ "trace_id": "d7bf9cf636d347cfbf260cc2833b14cc",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "scarf-centre"
+   },
+   "result": {
+    "stitches_in_one_repeat": 16,
+    "text": "Beautiful Pattern for a Scarf. (Centre.)\n\n\nOnly 1 stitch is for the edge at each side, the pattern is of 16 stitches.\n\nFirst row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 5, make 1, slip 1, knit 2 together,\npass the slipped stitch over, make 1, knit 4; repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2 together, make 1, knit 1, make 1, knit 2\ntogether, knit 2, knit 2 together, make 1, knit 3, make 1, knit 2\ntogether, taking the back of the stitches, knit 2; repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 2, knit 2 together, make 1, knit\n5, make 1, knit 2 together, taking the back of the stitches, knit\n1; repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 2 together, make 1, knit 1, make 1,\nknit 2 together twice, make 1, knit 7, make 1, knit 2 together;\nrepeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 2, make 1, knit 2 together, knit 3,\nknit 2 together, make 1, knit 2; repeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 1, make 1, knit\n2 together, knit 3, make 1, knit 2 together, knit 1, knit 2 together,\nmake 1, knit 3; repeat.\n\nTwelfth row:--Seamed.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "k1, yo, sk2p, yo, k5, yo, sk2p, yo, k4"
+     },
+     {
+      "row": 3,
+      "repeat": "k2tog, yo, k1, yo, k2tog, k2, k2tog, yo, k3, yo, k2togtbl, k2"
+     },
+     {
+      "row": 5,
+      "repeat": "k1, yo, sk2p, yo, k2, k2tog, yo, k5, yo, k2togtbl, k1"
+     },
+     {
+      "row": 7,
+      "repeat": "k2tog, yo, k1, yo, k2tog, k2tog, yo, k7, yo, k2tog"
+     },
+     {
+      "row": 9,
+      "repeat": "k1, yo, sk2p, yo, k2, yo, k2tog, k3, k2tog, yo, k2"
+     },
+     {
+      "row": 11,
+      "repeat": "k2tog, yo, k1, yo, k2tog, k3, yo, k2tog, k1, k2tog, yo, k3"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 3,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 5,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 7,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 9,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 11,
+      "uses": 16,
+      "leaves": 16
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 7,
+      "at_row": 9,
+      "stitches_left": 16,
+      "stitches_needed": 15
+     },
+     {
+      "after_row": 9,
+      "at_row": 11,
+      "stitches_left": 15,
+      "stitches_needed": 16
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 9,
+      "problem": "The row as printed (k1, yo, sk2p, yo, k2, yo, k2tog, k3, k2tog, yo, k2; repeat) uses only 15 stitches per 16-stitch repeat. Every other pattern row uses and leaves exactly 16, so this row is one stitch short per repeat and the stitch count drifts across the scarf. The printed row can't be knitted as written without losing a stitch.",
+      "correction": "The printed text is missing one stitch per repeat. The most likely fix is to make one of the plain-knit counts one larger, for example 'knit 3' before the final 'knit 2 together' becomes 'knit 4' (or the first 'knit 2' becomes 'knit 3'). The book should be checked against the original, since the intended stitch cannot be determined from the text alone."
+     }
+    ],
+    "summary": "Checked all twelve rows of scarf-centre. Rows 1, 3, 5, 7 and 11 each use and leave 16 stitches per repeat, matching the 16-stitch pattern. Row 9 uses and leaves only 15 per repeat, so the printed instruction is one stitch short and cannot be knitted exactly as printed. Rows 2, 4, 6, 8, 10 and 12 are seamed and were not translated. The row 9 correction is a best guess; the original should be checked."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 9467,
+ "output_tokens": 4906,
+ "seconds": 21.39,
+ "version": "1.2",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

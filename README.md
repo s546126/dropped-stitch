@@ -35,7 +35,7 @@ shape of the spans.
 scripts/cloud_run.sh                                           # everything, sent to your Sentry project
 ```
 
-`runs/local` holds development runs. They were recorded by the Sentry SDK on this machine and never reached Sentry.
+`runs/sentry` holds the runs behind the article; Sentry accepted all 174 of them. `runs/local` holds earlier development runs. They were recorded by the Sentry SDK on this machine and never reached Sentry.
 
 ## The text and the ground truth
 
@@ -43,7 +43,7 @@ scripts/cloud_run.sh                                           # everything, sen
 public domain; the transcription is [Project Gutenberg's eBook 21032](https://www.gutenberg.org/ebooks/21032).
 
 - `dropped_stitch/prose.py` reads the printed words literally, and `truth.py` adds up the stitches. No model is involved.
-- Ten patterns add up as printed. In the open diamond shawl, row 13 prints "slip 1, knit 2 together" without "pass the
+- In ten patterns the stitches add up as printed. In the open diamond shawl, row 13 prints "slip 1, knit 2 together" without "pass the
   slipped stitch over", so 12 stitches become 13. Rows 9 and 17 print the full phrase. The omission is on the scanned
   page (`media/page-123.png`) and in the [1847 copy at the Internet Archive](https://archive.org/details/krl00394019).
 - Six controls in `patterns.py` are misprints we planted, one phrase each. They check that a careful agent still finds faults.

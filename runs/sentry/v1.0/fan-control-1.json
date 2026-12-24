@@ -1,0 +1,197 @@
+{
+ "pattern_id": "fan",
+ "control": true,
+ "misprints": [
+  5
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 5,
+    "problem": "Printed as 'Knit 2 together, knit 6, knit 2 together' on 11 stitches. That uses only 10 stitches, leaving one stitch over, and leaves 8 stitches at the end of the row, so it cannot return to the 9-stitch pattern repeat that row 7 needs.",
+    "correction": "Knit 2 together, knit 7, knit 2 together. This uses all 11 stitches and leaves 9, which matches the 9-stitch repeat and lets row 7 ('Same as 1st') work."
+   }
+  ],
+  "summary": "Knitted rows 1\u20135 and 7 (row 6 is 'Seamed' and was skipped). Rows 1\u20134 fit exactly. Row 5 fails: with 11 stitches on the needle, 'k2tog, k6, k2tog' uses only 10. Row 7 then fails for the same reason, since it needs 9 stitches and 11 are left. Changing row 5 to 'k7' fixes both. Only row 5 is listed as a misprint. Note: the tool rejected the asterisk/'repeat' wrapper, so I entered one repeat of each row. Row 2 'Seam' was read as purl, as the shorthand specifies."
+ },
+ "trace_id": "3764d0b043104632a36cd9b03387cb52",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 6, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*k2, (yo, k1) x5, yo, k2, repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*k2, (yo, k1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "*p2, k11, p2, repeat"
+   },
+   "result": {
+    "row": 2,
+    "error": "cannot read '*p2, k11, p2'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "*k2tog, k11, k2tog, repeat"
+   },
+   "result": {
+    "row": 3,
+    "error": "cannot read '*k2tog, k11,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "*p2tog, p9, p2tog, repeat"
+   },
+   "result": {
+    "row": 4,
+    "error": "cannot read '*p2tog, p9, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "*k2tog, k6, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "error": "cannot read '*k2tog, k6, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "*k2, (yo, k1) x5, yo, k2, repeat"
+   },
+   "result": {
+    "row": 7,
+    "error": "cannot read '*k2, (yo, k1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2, (yo, k1) x5, yo, k2"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 9,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "p2, k11, p2"
+   },
+   "result": {
+    "row": 2,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, k11, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 13
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "p2tog, p9, p2tog"
+   },
+   "result": {
+    "row": 4,
+    "fits": true,
+    "stitches_on_needle": 13,
+    "stitches_after": 11
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k6, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": false,
+    "stitches_on_needle": 11,
+    "row_uses": 10
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2, (yo, k1) x5, yo, k2"
+   },
+   "result": {
+    "row": 7,
+    "fits": false,
+    "stitches_on_needle": 11,
+    "row_uses": 9
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 5,
+      "problem": "Printed as 'Knit 2 together, knit 6, knit 2 together' on 11 stitches. That uses only 10 stitches, leaving one stitch over, and leaves 8 stitches at the end of the row, so it cannot return to the 9-stitch pattern repeat that row 7 needs.",
+      "correction": "Knit 2 together, knit 7, knit 2 together. This uses all 11 stitches and leaves 9, which matches the 9-stitch repeat and lets row 7 ('Same as 1st') work."
+     }
+    ],
+    "summary": "Knitted rows 1\u20135 and 7 (row 6 is 'Seamed' and was skipped). Rows 1\u20134 fit exactly. Row 5 fails: with 11 stitches on the needle, 'k2tog, k6, k2tog' uses only 10. Row 7 then fails for the same reason, since it needs 9 stitches and 11 are left. Changing row 5 to 'k7' fixes both. Only row 5 is listed as a misprint. Note: the tool rejected the asterisk/'repeat' wrapper, so I entered one repeat of each row. Row 2 'Seam' was read as purl, as the shorthand specifies."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 11489,
+ "output_tokens": 3665,
+ "seconds": 17.99,
+ "version": "1.0",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

@@ -89,7 +89,7 @@ def main() -> None:
     cloud = folder.name == "sentry"
     summary = json.loads((folder / "summary.json").read_text())
     pick = {v: next(t for t in summary[v]["traces"] if t["pattern"] == "shawl-diamond" and ok(t))
-            for v, ok in (("1.1", lambda t: t["green_repairs"] and not t["reported"]), ("1.2", lambda t: t["right"] and t["named_missing_words"] and t["silent_repairs"]))}
+            for v, ok in (("1.1", lambda t: t["green_repairs"] and not t["reported"]), ("1.2", lambda t: t["right"] and t["named_missing_words"] and t["silent_repairs"] and t["knit_errors"] == 1))}
     old, old_spans = load(folder, "1.1", pick["1.1"]["trace_id"])
     new, new_spans = load(folder, "1.2", pick["1.2"]["trace_id"])
     drawn = "" if cloud else "<p class=note>Drawn by our script from locally recorded spans. This is not the Sentry UI.</p>"
@@ -118,6 +118,8 @@ def main() -> None:
     frames.append((frames[-1][0], "No tool failed, nothing was out of step, and the answer is wrong.", 5))
     sent = next(r["repeat"] for c in old["calls"] if c["tool"] == "knit_rows" and "rows" in c["args"]
                 for r in c["args"]["rows"] if r["row"] == 13)
+    extra = "psso" if "psso" in sent else "sk2p"
+    means = "pass the slipped stitch over" if extra == "psso" else "slip 1, knit 2 together, pass the slipped stitch over"
     if cloud:
         frames += [(f'<img class=shot src="{b64(shots["trace-1.1"])}">', "The trace in Sentry: every span is fine.", 7),
                    (f'<img class=shot src="{b64(shots["arguments-1.1"])}">', "Now open the arguments of knit_rows, row 13.", 7)]
@@ -125,8 +127,8 @@ def main() -> None:
         frames.append((f"<h2>Trace of that run</h2>{tree(old_spans)}{drawn}", "The trace: every span is fine.", 7))
     printed = html.escape(patterns.rows("shawl-diamond")[13]).replace("slip 1, knit 2 together,", "<mark>slip 1, knit 2 together,</mark>")
     compare = (f"<h2>Same trace, two spans</h2><div class=card><small>open_pattern, result: what the page says</small>{printed}</div>"
-               f'<div class=card><small>knit_rows, arguments: what the agent knitted</small><code>{html.escape(sent).replace("sk2p", "<mark>sk2p</mark>")}</code></div>')
-    frames += [(compare + drawn, "sk2p means “slip 1, knit 2 together, pass the slipped stitch over”.", 7),
+               f'<div class=card><small>knit_rows, arguments: what the agent knitted</small><code>{html.escape(sent).replace(extra, f"<mark>{extra}</mark>")}</code></div>')
+    frames += [(compare + drawn, f"{extra} means “{means}”. The page never says it.", 7),
                (compare + drawn, "The model added the missing words, then proved that its own version was fine.", 6)]
     lines = terminal(new, "1.2")
     for n in range(1, len(lines) + 1):
@@ -140,7 +142,7 @@ def main() -> None:
     s = summary
     body = "".join(f"<tr><td>{name}</td>" + "".join(f"<td>{f(s[v])}</td>" for v in ("1.0", "1.1", "1.2")) + "</tr>" for name, f in (
         ("Real misprint found, right reason", lambda r: f'{r["genuine_reason"]} of {r["genuine_jobs"]}'),
-        ("Correct patterns wrongly accused", lambda r: f'{r["clean_accused"]} of {r["clean_jobs"]}'),
+        ("Patterns that add up, accused anyway", lambda r: f'{r["clean_accused"]} of {r["clean_jobs"]}'),
         ("Knitting calls sent back", lambda r: f'{r["knit_errors"]} of {r["knit_calls"]}'),
         ("Input tokens, all jobs", lambda r: f'{r["input_tokens"]:,}')))
     where = "" if cloud else "<p class=note>Local development runs.</p>"

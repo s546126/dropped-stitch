@@ -1,0 +1,139 @@
+{
+ "pattern_id": "fan",
+ "control": true,
+ "misprints": [
+  5
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 5,
+    "problem": "Stitch count does not match. The row begins with 11 stitches (left from row 4), but 'knit 2 together, knit 6, knit 2 together' uses only 10 and leaves 8, so the pattern drops below the 9 stitches needed for row 7 ('same as 1st').",
+    "correction": "knit 2 together, knit 7, knit 2 together (uses 11, leaves 9)."
+   }
+  ],
+  "summary": "Pattern 'fan' (nine-stitch repeat, seven rows). Rows 1-4 and 6 are consistent. Row 5 is misprinted: 'knit 6' should be 'knit 7', since the row begins with 11 stitches. As printed, the row leaves 8 stitches, one short of the 9 needed for row 7 (same as row 1). Row 7 itself is correct and is a consequence of the row 5 error. Apart from that correction, the pattern can be knitted as printed."
+ },
+ "trace_id": "a01f107a3ef84d98b58a1ad536ae0a99",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 6, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k2, (yo, k1)x5, yo, k2"
+     },
+     {
+      "row": 2,
+      "before_star": "",
+      "repeat": "p2, k11, p2"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k2tog, k11, k2tog"
+     },
+     {
+      "row": 4,
+      "before_star": "",
+      "repeat": "p2tog, p9, p2tog"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k2tog, k6, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k2, (yo, k1)x5, yo, k2"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 9,
+      "leaves": 15
+     },
+     {
+      "row": 2,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 3,
+      "uses": 15,
+      "leaves": 13
+     },
+     {
+      "row": 4,
+      "uses": 13,
+      "leaves": 11
+     },
+     {
+      "row": 5,
+      "uses": 10,
+      "leaves": 8
+     },
+     {
+      "row": 7,
+      "uses": 9,
+      "leaves": 15
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 4,
+      "at_row": 5,
+      "stitches_left": 11,
+      "stitches_needed": 10
+     },
+     {
+      "after_row": 5,
+      "at_row": 7,
+      "stitches_left": 8,
+      "stitches_needed": 9
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 5,
+      "problem": "Stitch count does not match. The row begins with 11 stitches (left from row 4), but 'knit 2 together, knit 6, knit 2 together' uses only 10 and leaves 8, so the pattern drops below the 9 stitches needed for row 7 ('same as 1st').",
+      "correction": "knit 2 together, knit 7, knit 2 together (uses 11, leaves 9)."
+     }
+    ],
+    "summary": "Pattern 'fan' (nine-stitch repeat, seven rows). Rows 1-4 and 6 are consistent. Row 5 is misprinted: 'knit 6' should be 'knit 7', since the row begins with 11 stitches. As printed, the row leaves 8 stitches, one short of the 9 needed for row 7 (same as row 1). Row 7 itself is correct and is a consequence of the row 5 error. Apart from that correction, the pattern can be knitted as printed."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 8008,
+ "output_tokens": 3834,
+ "seconds": 18.46,
+ "version": "1.1",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

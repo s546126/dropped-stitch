@@ -1,0 +1,144 @@
+{
+ "pattern_id": "nuns-pattern",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Checked the non-seamed rows (1, 3, 5) of 'nuns-pattern' by knitting one 8-stitch repeat of each. Each row kept the stitch count at 8, so the instructions balance and can be knitted as printed. Rows 2, 4 and 6 are \"Seamed\" and were not checked. The 1st-row repeat uses sl1, k2tog, psso, which I shorthanded as sk2p. No misprints found."
+ },
+ "trace_id": "43181f1169cb4f3ba441220feea71e1e",
+ "turns": 5,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "nuns-pattern"
+   },
+   "result": {
+    "stitches_in_one_repeat": 8,
+    "text": "Nun's Pattern.\n\n\nPins No. 10, 8 stitches to a pattern: 14 shades of orange\n4-threaded German wool, beginning with the darkest, and working\n6 rows of each: 4 plain rows to begin and end the cover; and 4\nplain stitches at the beginning and end of every row, for an edge.\nThese edge stitches are not mentioned with the pattern, but will\nbe included in the number cast on. Cast on 112 stitches.\n\nFirst row:--Make 1, knit 1, make 1, knit 2, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 2, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Make 1, knit 3, make 1, knit 1, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 1, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 5, make 1, slip 1, knit 2 together, pass\nthe slipped stitch over, and repeat.\n\nSixth row:--Seamed. Repeat from 1st row.\n\nWhen 6 rows of each shade have been done, reverse them by\ncontinuing with the 2d lightest shade.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*yo, k1, yo, k2, sl1, k2tog, psso, k2, repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*yo, k1, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "*yo, k3, yo, k1, sl1, k2tog, psso, k1, repeat"
+   },
+   "result": {
+    "row": 3,
+    "error": "cannot read '*yo, k3, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "*yo, k5, yo, sl1, k2tog, psso, repeat"
+   },
+   "result": {
+    "row": 5,
+    "error": "cannot read '*yo, k5, yo,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k1, yo, k2, sl1, k2tog, psso, k2"
+   },
+   "result": {
+    "row": 1,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "yo, k3, yo, k1, sl1, k2tog, psso, k1"
+   },
+   "result": {
+    "row": 3,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k5, yo, sl1, k2tog, psso"
+   },
+   "result": {
+    "row": 5,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k1, yo, k2, sk2p, k2"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "yo, k3, yo, k1, sk2p, k1"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k5, yo, sk2p"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Checked the non-seamed rows (1, 3, 5) of 'nuns-pattern' by knitting one 8-stitch repeat of each. Each row kept the stitch count at 8, so the instructions balance and can be knitted as printed. Rows 2, 4 and 6 are \"Seamed\" and were not checked. The 1st-row repeat uses sl1, k2tog, psso, which I shorthanded as sk2p. No misprints found."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 14075,
+ "output_tokens": 2377,
+ "seconds": 13.47,
+ "version": "1.0",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

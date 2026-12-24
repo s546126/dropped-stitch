@@ -1,0 +1,112 @@
+{
+ "pattern_id": "diamond",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Checked 'diamond' (24-stitch repeat, 128 cast on). Knitting the six numbered non-seamed rows as printed gave no gaps: each row used the stitch count the previous row left. Row 1 uses 24 and leaves 23, row 3 uses 23 and leaves 24, rows 5, 7, 9 and 11 each use and leave 24, and the seamed rows keep the count. The pattern can be knitted exactly as printed."
+ },
+ "trace_id": "2c7388a6eb454c8d87961b4efd83f0d4",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 24,
+    "text": "Beautiful Diamond Pattern.\n\n\nPins No. 10; 24 stitches to a pattern; 6 shades of scarlet four-threaded\nGerman wool, 12 rows of each shade, and for the centre,\n12 rows of white. Cast on 128 stitches.\n\nFirst row:--Knit 2, make 1, knit 2 together, knit 3 (make 1\nand knit 2 together 3 times), knit 2 together and draw the\npreceding stitch on the right-hand needle over the stitch formed\nby knitting the last 2 together, make 1 and knit 2 together twice,\nmake 1, knit 3, make 1, knit 2 together; repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, knit 2 together, make 1, knit 3 (knit 2\ntogether and make 1 three times), knit 1 (make 1 and knit 2\ntogether twice), make 1, knit 3, knit 2 together, make 1, knit 1.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 2, make 1, knit 2 together, knit 1 (knit 2\ntogether and make 1 three times), knit 3 (make 1 and knit 2\ntogether three times), knit 2, make 1, knit 2 together; repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, knit 2 together, make 1, knit 1 (knit 2\ntogether and make 1 three times), knit 5 (make 1 and knit 2\ntogether three times), knit 2 together, make 1, knit 1, and\nrepeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 2, make 1, knit 2 together, knit 1 (make 1\nand knit 2 together three times), knit 1, make 1, knit 2 together,\nknit 2 (make 1 and knit 2 together four times).\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, knit 2 together, make 1, knit 3 (make\n1 and knit 2 together three times), knit 2 (knit 2 together and\nmake 1 three times), knit 1, knit 2 together, make 1, knit 1.\n\nTwelfth row:--Seamed.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k2, yo, k2tog, k3, (yo, k2tog)x3, k2tog, pso, (yo, k2tog)x2, yo, k3, yo, k2tog"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k1, k2tog, yo, k3, (k2tog, yo)x3, k1, (yo, k2tog)x2, yo, k3, k2tog, yo, k1"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k2, yo, k2tog, k1, (k2tog, yo)x3, k3, (yo, k2tog)x3, k2, yo, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k1, k2tog, yo, k1, (k2tog, yo)x3, k5, (yo, k2tog)x3, k2tog, yo, k1"
+     },
+     {
+      "row": 9,
+      "before_star": "",
+      "repeat": "k2, yo, k2tog, k1, (yo, k2tog)x3, k1, yo, k2tog, k2, (yo, k2tog)x4"
+     },
+     {
+      "row": 11,
+      "before_star": "",
+      "repeat": "k1, k2tog, yo, k3, (yo, k2tog)x3, k2, (k2tog, yo)x3, k1, k2tog, yo, k1"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 24,
+      "leaves": 23
+     },
+     {
+      "row": 3,
+      "uses": 23,
+      "leaves": 24
+     },
+     {
+      "row": 5,
+      "uses": 24,
+      "leaves": 24
+     },
+     {
+      "row": 7,
+      "uses": 24,
+      "leaves": 24
+     },
+     {
+      "row": 9,
+      "uses": 24,
+      "leaves": 24
+     },
+     {
+      "row": 11,
+      "uses": 24,
+      "leaves": 24
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Checked 'diamond' (24-stitch repeat, 128 cast on). Knitting the six numbered non-seamed rows as printed gave no gaps: each row used the stitch count the previous row left. Row 1 uses 24 and leaves 23, row 3 uses 23 and leaves 24, rows 5, 7, 9 and 11 each use and leave 24, and the seamed rows keep the count. The pattern can be knitted exactly as printed."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 13559,
+ "output_tokens": 8765,
+ "seconds": 37.94,
+ "version": "1.2",
+ "run": 2,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

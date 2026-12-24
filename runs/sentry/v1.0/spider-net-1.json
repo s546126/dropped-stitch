@@ -1,0 +1,213 @@
+{
+ "pattern_id": "spider-net",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Knitted all ten rows of 'Spider-Net' (35-stitch repeat). Every row was accepted with the stated instructions. Rows 1, 2, 5, 6, 7 and 10 keep the count at 35. Rows 3 and 8 each drop the count from 35 to 33, and rows 4 and 9 each bring it back to 35. The net effect over each pair is zero, so this looks like deliberate shaping in the lace, not a printing error, and I have not listed it as a misprint. No instruction in the book is wrong as printed. (The only errors I hit were in my own shorthand, which I corrected: 'pass the slipped stitch over' was entered as sk2p and sp2p, not psso.)"
+ },
+ "trace_id": "196cc3902bb84207aa269eb2ad486212",
+ "turns": 12,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "spider-net"
+   },
+   "result": {
+    "stitches_in_one_repeat": 35,
+    "text": "Pretty Spider-Net Pattern, with Open Work between.\n\n\nPins No. 12; 35 stitches to a pattern. Fourteen shades of four-threaded\nscarlet German wool, 6 rows of each shade. Cast on 113 stitches.\n\nFirst row:--Knit 2, knit 2 together, make 1, knit 1, make 1,\nknit 2 together, make 1, knit 2 together, knit 9 (make 1, and knit\n2 together 6 times), knit 5; repeat.\n\nSecond row:--Seam 4 (seam 2 together and make 1 six times),\nseam 9 (seam 2 together and make 1 twice), seam 3, make 1,\nseam 2 together, seam 1, and repeat.\n\nThird row:--Knit 2 together, make 1, knit 2 together, knit 1,\nknit 2 together (make 1 and knit 2 together twice), knit 9 (make\n1 and knit 2 together six times), knit 3, and repeat.\n\nFourth row:--Seam 2 (seam 2 together and make 1 six times),\nseam 9 (seam 2 together and make 1 twice), seam 1, make 1, seam 3,\nmake 1, seam 2, and repeat.\n\nFifth row:--Knit 3, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 3 (make 1 and knit 2 together\ntwice), knit 9 (make 1 and knit 2 together six times), knit 1, repeat.\n\nSixth row:--Seam 3 (make 1 and seam 2 together six times), seam\n6, seam 2 together, make 1, seam 1, make 1, seam 2 together,\nmake 1, seam 2 together, seam 7, repeat.\n\nSeventh row:--Knit 6, knit 2 together, make 1, knit 2 together,\nmake 1, knit 3, make 1, knit 2 together, knit 4 (knit 2 together\nand make 1 six times), knit 4, repeat.\n\nEighth row:--Seam 5 (make 1 and seam 2 together six times),\nseam 2, seam 2 together, make 1, seam 2 together, seam 1, seam\n2 together, make 1, seam 2 together, make 1, seam 2 together,\nseam 5, repeat.\n\nNinth row:--Knit 4, knit 2 together, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 3, make 1, knit 3 (knit 2 together\nand make 1 six times), knit 6, repeat.\n\nTenth row:--Seam 7 (make 1 and seam 2 together six times),\nseam 3, make 1, slip 1, seam 2 together, pass the slipped stitch\nover, make 1, seam 3, make 1, seam 2 together, make 1, seam 2\ntogether, seam 3, repeat.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*k2, k2tog, yo, k1, yo, k2tog, yo, k2tog, k9, (yo, k2tog)x6, k5, repeat from *"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*k2, k2tog, '"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "*p4, (p2tog, yo)x6, p9, (p2tog, yo)x2, p3, yo, p2tog, p1, repeat from *"
+   },
+   "result": {
+    "row": 2,
+    "error": "cannot read '*p4, (p2tog,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2, k2tog, yo, k1, yo, k2tog, yo, k2tog, k9, (yo, k2tog)x6, k5"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 35,
+    "stitches_after": 35
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 2,
+    "shorthand": "p4, (p2tog, yo)x6, p9, (p2tog, yo)x2, p3, yo, p2tog, p1"
+   },
+   "result": {
+    "row": 2,
+    "fits": true,
+    "stitches_on_needle": 35,
+    "stitches_after": 35
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, yo, k2tog, k1, k2tog, (yo, k2tog)x2, k9, (yo, k2tog)x6, k3"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 35,
+    "stitches_after": 33
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 4,
+    "shorthand": "p2, (p2tog, yo)x6, p9, (p2tog, yo)x2, p1, yo, p3, yo, p2"
+   },
+   "result": {
+    "row": 4,
+    "fits": true,
+    "stitches_on_needle": 33,
+    "stitches_after": 35
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k3, yo, sl1, k2tog, psso, yo, k3, (yo, k2tog)x2, k9, (yo, k2tog)x6, k1"
+   },
+   "result": {
+    "row": 5,
+    "error": "unknown stitch 'psso'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 6,
+    "shorthand": "p3, (yo, p2tog)x6, p6, p2tog, yo, p1, yo, p2tog, yo, p2tog, p7"
+   },
+   "result": {
+    "row": 6,
+    "fits": true,
+    "stitches_on_needle": 35,
+    "stitches_after": 35
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k3, yo, sk2p, yo, k3, (yo, k2tog)x2, k9, (yo, k2tog)x6, k1"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 35,
+    "stitches_after": 35
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k6, k2tog, yo, k2tog, yo, k3, yo, k2tog, k4, (k2tog, yo)x6, k4"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 35,
+    "stitches_after": 35
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 8,
+    "shorthand": "p5, (yo, p2tog)x6, p2, p2tog, yo, p2tog, p1, p2tog, yo, p2tog, yo, p2tog, p5"
+   },
+   "result": {
+    "row": 8,
+    "fits": true,
+    "stitches_on_needle": 35,
+    "stitches_after": 33
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "k4, k2tog, yo, k2tog, yo, k1, yo, k3, yo, k3, (k2tog, yo)x6, k6"
+   },
+   "result": {
+    "row": 9,
+    "fits": true,
+    "stitches_on_needle": 33,
+    "stitches_after": 35
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 10,
+    "shorthand": "p7, (yo, p2tog)x6, p3, yo, p1, p2tog... "
+   },
+   "result": {
+    "row": 10,
+    "error": "cannot read '...'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 10,
+    "shorthand": "p7, (yo, p2tog)x6, p3, yo, sp2p, yo, p3, yo, p2tog, yo, p2tog, p3"
+   },
+   "result": {
+    "row": 10,
+    "fits": true,
+    "stitches_on_needle": 35,
+    "stitches_after": 35
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Knitted all ten rows of 'Spider-Net' (35-stitch repeat). Every row was accepted with the stated instructions. Rows 1, 2, 5, 6, 7 and 10 keep the count at 35. Rows 3 and 8 each drop the count from 35 to 33, and rows 4 and 9 each bring it back to 35. The net effect over each pair is zero, so this looks like deliberate shaping in the lace, not a printing error, and I have not listed it as a misprint. No instruction in the book is wrong as printed. (The only errors I hit were in my own shorthand, which I corrected: 'pass the slipped stitch over' was entered as sk2p and sp2p, not psso.)"
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 74128,
+ "output_tokens": 8209,
+ "seconds": 41.82,
+ "version": "1.0",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

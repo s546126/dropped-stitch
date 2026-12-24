@@ -1,0 +1,323 @@
+{
+ "pattern_id": "shield",
+ "control": true,
+ "misprints": [
+  11,
+  19
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 11,
+    "problem": "Row is unbalanced: it has four 'make 1' but only three 'knit 2 together', so it adds a stitch (15 to 16) where every other row in the 15-stitch repeat balances. Rows 13 to 23 then need 16 or 17 stitches, more than the 15 on the needle. Row 25 brings the count back to 15.",
+    "correction": "Probably one 'make 1' should be a 'knit 2 together', or a stitch is missing from the row. The printed text does not show which, so the author's intent needs checking against the finished shield."
+   },
+   {
+    "row": 19,
+    "problem": "Consumes 17 stitches in one repeat (as worked, 17 needed from a 16-stitch row 17), with four 'make 1' and four decreases, so it cannot be knitted from the preceding row's output. The 15-stitch repeat is not kept.",
+    "correction": "Needs one stitch fewer, most likely by removing a stitch from the knit sections or changing one 'knit 2 together at the back' to a single decrease, so the row takes 16 stitches and gives 16 to row 21. The exact fix needs the author's intent."
+   }
+  ],
+  "summary": "I opened 'shield' (15-stitch repeat, 113 cast on) and checked every non-seamed row on the needle. Rows 1 to 9 and 25 to 27 knit as printed and keep the count at 15 (row 25 drops it from 16 to 15). Row 11 is the first row that does not balance: it adds a stitch, taking the count from 15 to 16. Rows 13 to 23 then need 16 or 17 stitches. The needle reported 15 stitches for rows 13 to 23, so they could not be knitted as printed, and the tool errors on the 'k2tog-back' term forced a re-run under the name k2togtbl. I list row 11 (unbalanced count) and row 19 (uses 17 stitches, the largest in the pattern, which cannot follow row 17's output) as misprints. I cannot tell from the text alone whether the single error is in row 11 or in the repeated 13th-row pattern, so the author should confirm the intended stitch count before correcting."
+ },
+ "trace_id": "8be45e83c21242c5ae159f530ea130c2",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shield"
+   },
+   "result": {
+    "stitches_in_one_repeat": 15,
+    "text": "Shield Pattern, surrounded with Open Work.\n\n\nPins No. 11; 15 stitches to a pattern. Ten shades of four-threaded\nGerman wool, 8 rows of each shade, the shades to be reversed from\nthe centre the same as No. 2. Cast on 113 stitches.\n\nFirst row:--Knit 2 together, knit 3, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 2 together, make 1, knit 3, knit 2\ntogether.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2 together, knit 3, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 2 together, make 1, knit 3, knit\n2 together.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 2 together, knit 2, make 1, knit 2 together,\nmake 1, knit 3, make 1, knit 2 together, make 1, knit 2, knit 2\ntogether.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 2 together, knit 1, make 1, knit 2 together, make\n1, knit 5, make 1, knit 2 together, make 1, knit 1, knit 2 together.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 7, make 1, knit 2 together, make 1, knit 2 together.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, make 1, knit 2 together, make 1, knit 3,\nknit 2 together, knit 4, make 1, knit 2 together, make 1, knit 1.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1, make 1, knit 2 together, make 1,\nknit 3, knit 2 together, knit 2 together at the back, knit 3,\nmake 1, knit 2 together, make 1, knit 1.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Same as the 13th row.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Same as the 13th.\n\nEighteenth row:--Seamed.\n\nNineteenth row:--Knit 3, make 1, knit 2 together, make 1,\nknit 2, knit 2 together, knit 2 together at the back, knit 2,\nmake 1, knit 2 together, make 1, knit 2.\n\nTwentieth row:--Seamed.\n\nTwenty-first row:--Knit 3, make 1, knit 2 together, make 1,\nknit 1, knit 2 together, knit 2 together at the back, knit 1,\nmake 1, knit 2 together, make 1, knit 3.\n\nTwenty-second row:--Seamed.\n\nTwenty-third row:--Knit 4, make 1, knit 2 together, make 1,\nknit 2 together, knit 2 together at the back, make 1, knit 2\ntogether, make 1, knit 4.\n\nTwenty-fourth row:--Seamed.\n\nTwenty-fifth row:--Knit 2 together, knit 3, make 1, knit 2\ntogether, make 1, knit 2 together, make 1, knit 2 together,\nmake 1, knit 3, knit 2 together.\n\nTwenty-sixth row:--Seamed.\n\nTwenty-seventh row:--Knit 2 together at the back, knit 3,\nmake 1, knit 2 together, make 1, knit 1, make 1, knit 2 together,\nmake 1, knit 3, knit 2 together.\n\nTwenty-eighth row:--Seamed.\n\nRepeat from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2tog, k2, yo, k2tog, yo, k3, yo, k2tog, yo, k2, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2tog, k1, yo, k2tog, yo, k5, yo, k2tog, yo, k1, k2tog"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "k2tog, yo, k2tog, yo, k7, yo, k2tog, yo, k2tog"
+   },
+   "result": {
+    "row": 9,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k4, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 11,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2tog-back, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 13,
+    "error": "cannot read '-back, k3, y'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2tog-back, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 15,
+    "error": "cannot read '-back, k3, y'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2tog-back, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 17,
+    "error": "cannot read '-back, k3, y'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 19,
+    "shorthand": "k3, yo, k2tog, yo, k2, k2tog, k2tog-back, k2, yo, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 19,
+    "error": "cannot read '-back, k2, y'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 21,
+    "shorthand": "k3, yo, k2tog, yo, k1, k2tog, k2tog-back, k1, yo, k2tog, yo, k3"
+   },
+   "result": {
+    "row": 21,
+    "error": "cannot read '-back, k1, y'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 23,
+    "shorthand": "k4, yo, k2tog, yo, k2tog, k2tog-back, yo, k2tog, yo, k4"
+   },
+   "result": {
+    "row": 23,
+    "error": "cannot read '-back, yo, k'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 25,
+    "shorthand": "k2tog, k3, yo, k2tog, yo, k2tog, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 25,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 27,
+    "shorthand": "k2tog-back, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 27,
+    "error": "cannot read '-back, k3, y'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 13,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 13,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 15,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 15,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 17,
+    "shorthand": "k1, yo, k2tog, yo, k3, k2tog, k2togtbl, k3, yo, k2tog, yo, k1"
+   },
+   "result": {
+    "row": 17,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 19,
+    "shorthand": "k3, yo, k2tog, yo, k2, k2tog, k2togtbl, k2, yo, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 19,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 17
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 21,
+    "shorthand": "k3, yo, k2tog, yo, k1, k2tog, k2togtbl, k1, yo, k2tog, yo, k3"
+   },
+   "result": {
+    "row": 21,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 23,
+    "shorthand": "k4, yo, k2tog, yo, k2tog, k2togtbl, yo, k2tog, yo, k4"
+   },
+   "result": {
+    "row": 23,
+    "fits": false,
+    "stitches_on_needle": 15,
+    "row_uses": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 27,
+    "shorthand": "k2togtbl, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+   },
+   "result": {
+    "row": 27,
+    "fits": true,
+    "stitches_on_needle": 15,
+    "stitches_after": 15
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 11,
+      "problem": "Row is unbalanced: it has four 'make 1' but only three 'knit 2 together', so it adds a stitch (15 to 16) where every other row in the 15-stitch repeat balances. Rows 13 to 23 then need 16 or 17 stitches, more than the 15 on the needle. Row 25 brings the count back to 15.",
+      "correction": "Probably one 'make 1' should be a 'knit 2 together', or a stitch is missing from the row. The printed text does not show which, so the author's intent needs checking against the finished shield."
+     },
+     {
+      "row": 19,
+      "problem": "Consumes 17 stitches in one repeat (as worked, 17 needed from a 16-stitch row 17), with four 'make 1' and four decreases, so it cannot be knitted from the preceding row's output. The 15-stitch repeat is not kept.",
+      "correction": "Needs one stitch fewer, most likely by removing a stitch from the knit sections or changing one 'knit 2 together at the back' to a single decrease, so the row takes 16 stitches and gives 16 to row 21. The exact fix needs the author's intent."
+     }
+    ],
+    "summary": "I opened 'shield' (15-stitch repeat, 113 cast on) and checked every non-seamed row on the needle. Rows 1 to 9 and 25 to 27 knit as printed and keep the count at 15 (row 25 drops it from 16 to 15). Row 11 is the first row that does not balance: it adds a stitch, taking the count from 15 to 16. Rows 13 to 23 then need 16 or 17 stitches. The needle reported 15 stitches for rows 13 to 23, so they could not be knitted as printed, and the tool errors on the 'k2tog-back' term forced a re-run under the name k2togtbl. I list row 11 (unbalanced count) and row 19 (uses 17 stitches, the largest in the pattern, which cannot follow row 17's output) as misprints. I cannot tell from the text alone whether the single error is in row 11 or in the repeated 13th-row pattern, so the author should confirm the intended stitch count before correcting."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 24786,
+ "output_tokens": 10887,
+ "seconds": 47.46,
+ "version": "1.0",
+ "run": 2,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

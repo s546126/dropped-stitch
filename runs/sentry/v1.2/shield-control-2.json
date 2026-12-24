@@ -1,0 +1,219 @@
+{
+ "pattern_id": "shield",
+ "control": true,
+ "misprints": [
+  19
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 19,
+    "problem": "Row 19 as printed (Knit 3, make 1, knit 2 together, make 1, knit 2, knit 2 together, knit 2 together at the back, knit 2, make 1, knit 2 together, make 1, knit 2) works 17 stitches, but row 17 leaves only 16 stitches, and row 21 then works only 16 stitches after row 19 leaves 17. The row count breaks at both ends of row 19.",
+    "correction": "Row 19 must work 16 stitches. The most likely fix is to change the opening 'Knit 3' to 'Knit 2' (k2, yo, k2tog, yo, k2, k2tog, k2tog tbl, k2, yo, k2tog, yo, k2), which keeps the 16-stitch count through row 21. The printed text does not show which stitch was meant, so this is an inference from the count, not a certainty."
+   }
+  ],
+  "summary": "Knitted all 14 non-seamed rows of 'shield' (rows 1\u201327, odd rows). Stitch counts hold for every row except row 19, which works 17 stitches after row 17 leaves 16, and row 21 then needs 16 after row 19 leaves 17. Row 19 is the one misprint; the suggested correction (opening 'Knit 3' to 'Knit 2') restores the count but is inferred from the stitch count rather than confirmed by the printed text."
+ },
+ "trace_id": "aeae726b13394531963953e45a9d19fb",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shield"
+   },
+   "result": {
+    "stitches_in_one_repeat": 15,
+    "text": "Shield Pattern, surrounded with Open Work.\n\n\nPins No. 11; 15 stitches to a pattern. Ten shades of four-threaded\nGerman wool, 8 rows of each shade, the shades to be reversed from\nthe centre the same as No. 2. Cast on 113 stitches.\n\nFirst row:--Knit 2 together, knit 3, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 2 together, make 1, knit 3, knit 2\ntogether.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2 together, knit 3, make 1, knit 2 together,\nmake 1, knit 1, make 1, knit 2 together, make 1, knit 3, knit\n2 together.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 2 together, knit 2, make 1, knit 2 together,\nmake 1, knit 3, make 1, knit 2 together, make 1, knit 2, knit 2\ntogether.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 2 together, knit 1, make 1, knit 2 together, make\n1, knit 5, make 1, knit 2 together, make 1, knit 1, knit 2 together.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 7, make 1, knit 2 together, make 1, knit 2 together.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, make 1, knit 2 together, make 1, knit 3,\nknit 2 together, knit 4, make 1, knit 2 together, make 1, knit 1.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1, make 1, knit 2 together, make 1,\nknit 3, knit 2 together, knit 2 together at the back, knit 3,\nmake 1, knit 2 together, make 1, knit 1.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Same as the 13th row.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Same as the 13th.\n\nEighteenth row:--Seamed.\n\nNineteenth row:--Knit 3, make 1, knit 2 together, make 1,\nknit 2, knit 2 together, knit 2 together at the back, knit 2,\nmake 1, knit 2 together, make 1, knit 2.\n\nTwentieth row:--Seamed.\n\nTwenty-first row:--Knit 3, make 1, knit 2 together, make 1,\nknit 1, knit 2 together, knit 2 together at the back, knit 1,\nmake 1, knit 2 together, make 1, knit 3.\n\nTwenty-second row:--Seamed.\n\nTwenty-third row:--Knit 4, make 1, knit 2 together, make 1,\nknit 2 together, knit 2 together at the back, make 1, knit 2\ntogether, make 1, knit 4.\n\nTwenty-fourth row:--Seamed.\n\nTwenty-fifth row:--Knit 2 together, knit 3, make 1, knit 2\ntogether, make 1, knit 2 together, make 1, knit 2 together,\nmake 1, knit 3, knit 2 together.\n\nTwenty-sixth row:--Seamed.\n\nTwenty-seventh row:--Knit 2 together at the back, knit 3,\nmake 1, knit 2 together, make 1, knit 1, make 1, knit 2 together,\nmake 1, knit 3, knit 2 together.\n\nTwenty-eighth row:--Seamed.\n\nRepeat from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k2tog, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k2tog, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k2tog, k2, yo, k2tog, yo, k3, yo, k2tog, yo, k2, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k2tog, k1, yo, k2tog, yo, k5, yo, k2tog, yo, k1, k2tog"
+     },
+     {
+      "row": 9,
+      "before_star": "",
+      "repeat": "k2tog, yo, k2tog, yo, k7, yo, k2tog, yo, k2tog"
+     },
+     {
+      "row": 11,
+      "before_star": "",
+      "repeat": "k1, yo, k2tog, yo, k3, k2tog, k4, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 13,
+      "before_star": "",
+      "repeat": "k1, yo, k2tog, yo, k3, k2tog, k2tog tbl, k3, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 15,
+      "before_star": "",
+      "repeat": "k1, yo, k2tog, yo, k3, k2tog, k2tog tbl, k3, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 17,
+      "before_star": "",
+      "repeat": "k1, yo, k2tog, yo, k3, k2tog, k2tog tbl, k3, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 19,
+      "before_star": "",
+      "repeat": "k3, yo, k2tog, yo, k2, k2tog, k2tog tbl, k2, yo, k2tog, yo, k2"
+     },
+     {
+      "row": 21,
+      "before_star": "",
+      "repeat": "k3, yo, k2tog, yo, k1, k2tog, k2tog tbl, k1, yo, k2tog, yo, k3"
+     },
+     {
+      "row": 23,
+      "before_star": "",
+      "repeat": "k4, yo, k2tog, yo, k2tog, k2tog tbl, yo, k2tog, yo, k4"
+     },
+     {
+      "row": 25,
+      "before_star": "",
+      "repeat": "k2tog, k3, yo, k2tog, yo, k2tog, yo, k2tog, yo, k3, k2tog"
+     },
+     {
+      "row": 27,
+      "before_star": "",
+      "repeat": "k2tog tbl, k3, yo, k2tog, yo, k1, yo, k2tog, yo, k3, k2tog"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 14,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 3,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 5,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 7,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 9,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 11,
+      "uses": 15,
+      "leaves": 16
+     },
+     {
+      "row": 13,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 15,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 17,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 19,
+      "uses": 17,
+      "leaves": 17
+     },
+     {
+      "row": 21,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 23,
+      "uses": 16,
+      "leaves": 16
+     },
+     {
+      "row": 25,
+      "uses": 16,
+      "leaves": 15
+     },
+     {
+      "row": 27,
+      "uses": 15,
+      "leaves": 15
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 17,
+      "at_row": 19,
+      "stitches_left": 16,
+      "stitches_needed": 17
+     },
+     {
+      "after_row": 19,
+      "at_row": 21,
+      "stitches_left": 17,
+      "stitches_needed": 16
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 19,
+      "problem": "Row 19 as printed (Knit 3, make 1, knit 2 together, make 1, knit 2, knit 2 together, knit 2 together at the back, knit 2, make 1, knit 2 together, make 1, knit 2) works 17 stitches, but row 17 leaves only 16 stitches, and row 21 then works only 16 stitches after row 19 leaves 17. The row count breaks at both ends of row 19.",
+      "correction": "Row 19 must work 16 stitches. The most likely fix is to change the opening 'Knit 3' to 'Knit 2' (k2, yo, k2tog, yo, k2, k2tog, k2tog tbl, k2, yo, k2tog, yo, k2), which keeps the 16-stitch count through row 21. The printed text does not show which stitch was meant, so this is an inference from the count, not a certainty."
+     }
+    ],
+    "summary": "Knitted all 14 non-seamed rows of 'shield' (rows 1\u201327, odd rows). Stitch counts hold for every row except row 19, which works 17 stitches after row 17 leaves 16, and row 21 then needs 16 after row 19 leaves 17. Row 19 is the one misprint; the suggested correction (opening 'Knit 3' to 'Knit 2') restores the count but is inferred from the stitch count rather than confirmed by the printed text."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 10776,
+ "output_tokens": 6927,
+ "seconds": 27.83,
+ "version": "1.2",
+ "run": 2,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

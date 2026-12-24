@@ -1,0 +1,183 @@
+{
+ "pattern_id": "viennoise",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Viennoise: 9-stitch repeat. Rows 1, 3, 5, 7, 9 and 11 were each translated and knitted. Every repeat consumes 9 stitches, as the book's 9-stitch repeat requires. Each non-seamed row produces 10 stitches per repeat (the double-wrapped yo2 counts as two loops), and the seamed even rows (2, 4, 6, 8, 10, 12) are what reduce that back to 9. The make-1 position advances one stitch per odd row consistently (row 1 at the start, row 3 after k1, and so on up to row 11 after k5). The cast-on of 116 less 8 edge stitches gives 108, which is 12 repeats of 9, so the arithmetic is consistent. The tool flagged rows 3 through 11 as not fitting, but only because the seamed row 2 was skipped as instructed, so the needle still held 10 stitches per repeat. That is an artifact of the skip, not a printed error. No misprints found. Seamed rows were not knitted, per the procedure, so their instructions were checked by reasoning only."
+ },
+ "trace_id": "24d393dd45c046b391c7a20899d8906d",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "viennoise"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Viennoise Pattern.\n\n\nPins No. 10, 9 stitches to a pattern. Eight shades of scarlet\nfour-threaded German wool, 12 rows of each, the shades to be\narranged and reversed as No. 2. Cast on 116 stitches (this\nincludes the 8 edge stitches).\n\nFirst row:--Make 1, knit 5, knit 2 together, pass the wool\ntwice over the pin, knit 2 together, repeat.\n\nSecond row:--Seamed. The stitches that were passed twice\nover the pin to be knitted only as 1 stitch.\n\nThird row:--Knit 1, make 1, knit 4, knit 2 together, pass the\nwool twice over the pin, knit 2 together, repeat.\n\nFourth row:--Seamed as before.\n\nFifth row:--Knit 2, make 1, knit 3, knit 2 together, pass the\nwool twice over the pin, knit 2 together, repeat.\n\nSixth row:--Seamed as before.\n\nSeventh row:--Knit 3, make 1, knit 2, knit 2 together, pass\nthe wool twice over the pin, knit 2 together, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 4, make 1, knit 1, knit 2 together, pass the\nwool twice over the pin, knit 2 together, and repeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 5, make 1, knit 2 together, pass the wool\ntwice over the pin, knit 2 together, and repeat.\n\nTwelfth row:--Seamed, then repeat from the 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "*yo, k5, k2tog, yo2, k2tog, repeat"
+   },
+   "result": {
+    "row": 1,
+    "error": "cannot read '*yo, k5, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "*k1, yo, k4, k2tog, yo2, k2tog, repeat"
+   },
+   "result": {
+    "row": 3,
+    "error": "cannot read '*k1, yo, k4,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "*k2, yo, k3, k2tog, yo2, k2tog, repeat"
+   },
+   "result": {
+    "row": 5,
+    "error": "cannot read '*k2, yo, k3,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "*k3, yo, k2, k2tog, yo2, k2tog, repeat"
+   },
+   "result": {
+    "row": 7,
+    "error": "cannot read '*k3, yo, k2,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "*k4, yo, k1, k2tog, yo2, k2tog, repeat"
+   },
+   "result": {
+    "row": 9,
+    "error": "cannot read '*k4, yo, k1,'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "*k5, yo, k2tog, yo2, k2tog, repeat"
+   },
+   "result": {
+    "row": 11,
+    "error": "cannot read '*k5, yo, k2t'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k5, k2tog, yo2, k2tog"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 9,
+    "stitches_after": 10
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k1, yo, k4, k2tog, yo2, k2tog"
+   },
+   "result": {
+    "row": 3,
+    "fits": false,
+    "stitches_on_needle": 10,
+    "row_uses": 9
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k2, yo, k3, k2tog, yo2, k2tog"
+   },
+   "result": {
+    "row": 5,
+    "fits": false,
+    "stitches_on_needle": 10,
+    "row_uses": 9
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k3, yo, k2, k2tog, yo2, k2tog"
+   },
+   "result": {
+    "row": 7,
+    "fits": false,
+    "stitches_on_needle": 10,
+    "row_uses": 9
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "k4, yo, k1, k2tog, yo2, k2tog"
+   },
+   "result": {
+    "row": 9,
+    "fits": false,
+    "stitches_on_needle": 10,
+    "row_uses": 9
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k5, yo, k2tog, yo2, k2tog"
+   },
+   "result": {
+    "row": 11,
+    "fits": false,
+    "stitches_on_needle": 10,
+    "row_uses": 9
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Viennoise: 9-stitch repeat. Rows 1, 3, 5, 7, 9 and 11 were each translated and knitted. Every repeat consumes 9 stitches, as the book's 9-stitch repeat requires. Each non-seamed row produces 10 stitches per repeat (the double-wrapped yo2 counts as two loops), and the seamed even rows (2, 4, 6, 8, 10, 12) are what reduce that back to 9. The make-1 position advances one stitch per odd row consistently (row 1 at the start, row 3 after k1, and so on up to row 11 after k5). The cast-on of 116 less 8 edge stitches gives 108, which is 12 repeats of 9, so the arithmetic is consistent. The tool flagged rows 3 through 11 as not fitting, but only because the seamed row 2 was skipped as instructed, so the needle still held 10 stitches per repeat. That is an artifact of the skip, not a printed error. No misprints found. Seamed rows were not knitted, per the procedure, so their instructions were checked by reasoning only."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 11320,
+ "output_tokens": 4200,
+ "seconds": 20.73,
+ "version": "1.0",
+ "run": 3,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

@@ -1,0 +1,79 @@
+{
+ "pattern_id": "nuns-pattern",
+ "control": false,
+ "misprints": [],
+ "report": {
+  "misprints": [],
+  "summary": "Nun's Pattern checked by knitting rows 1, 3 and 5 (the only non-seamed rows; rows 2, 4 and 6 are seamed). Each repeat uses 8 stitches and leaves 8, and the ledger shows no gaps. The instructions are consistent with the 8-stitch repeat, so the pattern can be knitted exactly as printed."
+ },
+ "trace_id": "7c8c886d39ea4d528944a2472de8499f",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "nuns-pattern"
+   },
+   "result": {
+    "stitches_in_one_repeat": 8,
+    "text": "Nun's Pattern.\n\n\nPins No. 10, 8 stitches to a pattern: 14 shades of orange\n4-threaded German wool, beginning with the darkest, and working\n6 rows of each: 4 plain rows to begin and end the cover; and 4\nplain stitches at the beginning and end of every row, for an edge.\nThese edge stitches are not mentioned with the pattern, but will\nbe included in the number cast on. Cast on 112 stitches.\n\nFirst row:--Make 1, knit 1, make 1, knit 2, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 2, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Make 1, knit 3, make 1, knit 1, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 1, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 5, make 1, slip 1, knit 2 together, pass\nthe slipped stitch over, and repeat.\n\nSixth row:--Seamed. Repeat from 1st row.\n\nWhen 6 rows of each shade have been done, reverse them by\ncontinuing with the 2d lightest shade.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k1, yo, k2, sl1, k2tog, psso, k2"
+     },
+     {
+      "row": 3,
+      "repeat": "yo, k3, yo, k1, sl1, k2tog, psso, k1"
+     },
+     {
+      "row": 5,
+      "repeat": "yo, k5, yo, sl1, k2tog, psso"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 3,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 8,
+      "leaves": 8
+     },
+     {
+      "row": 3,
+      "uses": 8,
+      "leaves": 8
+     },
+     {
+      "row": 5,
+      "uses": 8,
+      "leaves": 8
+     }
+    ],
+    "gaps": []
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [],
+    "summary": "Nun's Pattern checked by knitting rows 1, 3 and 5 (the only non-seamed rows; rows 2, 4 and 6 are seamed). Each repeat uses 8 stitches and leaves 8, and the ledger shows no gaps. The instructions are consistent with the 8-stitch repeat, so the pattern can be knitted exactly as printed."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 6207,
+ "output_tokens": 1500,
+ "seconds": 8.81,
+ "version": "1.2",
+ "run": 2,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

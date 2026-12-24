@@ -1,0 +1,92 @@
+{
+ "pattern_id": "nuns-pattern",
+ "control": true,
+ "misprints": [
+  3
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 3,
+    "problem": "The repeat uses only 7 stitches (k3, k1, sk2p = 3+1+3) but the pattern is 8 stitches to a repeat, so the stitch count drifts by one each repeat and the row does not fit the pattern as printed.",
+    "correction": "Change 'knit 3' to 'knit 4' so the repeat reads: make 1, knit 4, make 1, knit 1, slip 1, knit 2 together, pass the slipped stitch over (8 stitches in, 8 out). This is the most likely intended wording because it matches the balance of rows 1 and 5; the book's intent should be confirmed if possible."
+   }
+  ],
+  "summary": "Checked the three non-seamed rows (1, 3, 5) by knitting one repeat of each. Rows 1 and 5 fit the 8-stitch repeat exactly. Row 3 as printed consumes only 7 stitches per 8-stitch repeat, so it is misprinted; the likely correction is 'knit 4' in place of 'knit 3'. Rows 2, 4 and 6 are plain 'Seamed' and were not knitted."
+ },
+ "trace_id": "adc164ea10a544c6945ba2b40703709d",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "nuns-pattern"
+   },
+   "result": {
+    "stitches_in_one_repeat": 8,
+    "text": "Nun's Pattern.\n\n\nPins No. 10, 8 stitches to a pattern: 14 shades of orange\n4-threaded German wool, beginning with the darkest, and working\n6 rows of each: 4 plain rows to begin and end the cover; and 4\nplain stitches at the beginning and end of every row, for an edge.\nThese edge stitches are not mentioned with the pattern, but will\nbe included in the number cast on. Cast on 112 stitches.\n\nFirst row:--Make 1, knit 1, make 1, knit 2, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 2, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Make 1, knit 3, make 1, knit 1, slip 1, knit 2\ntogether, pass the slipped stitch over, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 5, make 1, slip 1, knit 2 together, pass\nthe slipped stitch over, and repeat.\n\nSixth row:--Seamed. Repeat from 1st row.\n\nWhen 6 rows of each shade have been done, reverse them by\ncontinuing with the 2d lightest shade.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "yo, k1, yo, k2, sk2p, k2"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "yo, k3, yo, k1, sk2p"
+   },
+   "result": {
+    "row": 3,
+    "fits": false,
+    "stitches_on_needle": 8,
+    "row_uses": 7
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "yo, k5, yo, sk2p"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 8,
+    "stitches_after": 8
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 3,
+      "problem": "The repeat uses only 7 stitches (k3, k1, sk2p = 3+1+3) but the pattern is 8 stitches to a repeat, so the stitch count drifts by one each repeat and the row does not fit the pattern as printed.",
+      "correction": "Change 'knit 3' to 'knit 4' so the repeat reads: make 1, knit 4, make 1, knit 1, slip 1, knit 2 together, pass the slipped stitch over (8 stitches in, 8 out). This is the most likely intended wording because it matches the balance of rows 1 and 5; the book's intent should be confirmed if possible."
+     }
+    ],
+    "summary": "Checked the three non-seamed rows (1, 3, 5) by knitting one repeat of each. Rows 1 and 5 fit the 8-stitch repeat exactly. Row 3 as printed consumes only 7 stitches per 8-stitch repeat, so it is misprinted; the likely correction is 'knit 4' in place of 'knit 3'. Rows 2, 4 and 6 are plain 'Seamed' and were not knitted."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 6131,
+ "output_tokens": 2049,
+ "seconds": 11.12,
+ "version": "1.0",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

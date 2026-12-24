@@ -1,0 +1,139 @@
+{
+ "pattern_id": "fan",
+ "control": true,
+ "misprints": [
+  5
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 5,
+    "problem": "Printed as 'Knit 2 together, knit 6, knit 2 together' on 11 stitches. That uses only 10 stitches, leaving 1 stitch unworked and leaving 8 stitches. Row 6 (Seamed) and row 7 (Same as 1st, which needs 9 stitches per repeat) then cannot be worked as printed.",
+    "correction": "Knit 2 together, knit 7, knit 2 together. This uses all 11 stitches and leaves 9, which matches rows 6 and 7."
+   }
+  ],
+  "summary": "Pattern 'fan' (9-stitch repeat). Rows 1-4 and 7 check out in stitch count. Row 5 is a misprint: 'knit 6' should be 'knit 7'. The stitch gap at row 5 (11 stitches on the needle, 10 used) also causes the row 7 gap (8 stitches left, 9 needed). Correcting row 5 fixes both. Row 6 ('Seamed') was not translated, as instructed."
+ },
+ "trace_id": "b2ebb32a833f41c198f6e5d1ae83d7f6",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 6, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k2, (yo, k1)x5, yo, k2"
+     },
+     {
+      "row": 2,
+      "before_star": "",
+      "repeat": "p2, k11, p2"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k2tog, k11, k2tog"
+     },
+     {
+      "row": 4,
+      "before_star": "",
+      "repeat": "p2tog, p9, p2tog"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k2tog, k6, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k2, (yo, k1)x5, yo, k2"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 9,
+      "leaves": 15
+     },
+     {
+      "row": 2,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 3,
+      "uses": 15,
+      "leaves": 13
+     },
+     {
+      "row": 4,
+      "uses": 13,
+      "leaves": 11
+     },
+     {
+      "row": 5,
+      "uses": 10,
+      "leaves": 8
+     },
+     {
+      "row": 7,
+      "uses": 9,
+      "leaves": 15
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 4,
+      "at_row": 5,
+      "stitches_left": 11,
+      "stitches_needed": 10
+     },
+     {
+      "after_row": 5,
+      "at_row": 7,
+      "stitches_left": 8,
+      "stitches_needed": 9
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 5,
+      "problem": "Printed as 'Knit 2 together, knit 6, knit 2 together' on 11 stitches. That uses only 10 stitches, leaving 1 stitch unworked and leaving 8 stitches. Row 6 (Seamed) and row 7 (Same as 1st, which needs 9 stitches per repeat) then cannot be worked as printed.",
+      "correction": "Knit 2 together, knit 7, knit 2 together. This uses all 11 stitches and leaves 9, which matches rows 6 and 7."
+     }
+    ],
+    "summary": "Pattern 'fan' (9-stitch repeat). Rows 1-4 and 7 check out in stitch count. Row 5 is a misprint: 'knit 6' should be 'knit 7'. The stitch gap at row 5 (11 stitches on the needle, 10 used) also causes the row 7 gap (8 stitches left, 9 needed). Correcting row 5 fixes both. Row 6 ('Seamed') was not translated, as instructed."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 8399,
+ "output_tokens": 4143,
+ "seconds": 19.47,
+ "version": "1.2",
+ "run": 3,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

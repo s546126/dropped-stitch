@@ -1,0 +1,144 @@
+{
+ "pattern_id": "diamond",
+ "control": false,
+ "misprints": [
+  1,
+  3
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 1,
+    "problem": "Per 24-stitch repeat, row 1 has 7 make-1s but 9 decreases (the 'knit 2 together and draw the preceding stitch over' counts as two decreases), so the row leaves 22 stitches per repeat instead of 24. Row 3 then expects 23 stitches, which is the first mismatch in the pattern.",
+    "correction": "Not certain which printed step is wrong. Either the 'draw the preceding stitch over' step, or one of the 'knit 2 together' steps in row 1, should be checked against the original or a second copy. Row 1 should leave the count that row 3 needs."
+   },
+   {
+    "row": 3,
+    "problem": "Row 3 as printed uses only 23 stitches of the 24-stitch repeat (8 make-1s against 7 decreases, so it adds one stitch). Rows 5 to 11 each use and leave 24, so row 3 is the only row that does not balance within the repeat.",
+    "correction": "Check the stitch count of row 3 against the original. The count printed in row 3 does not match the 24-stitch repeat, and I cannot tell from the text alone which stitch was dropped."
+   }
+  ],
+  "summary": "Knitted the pattern 'diamond' rows 1, 3, 5, 7, 9 and 11 (the seamed rows were skipped as instructed). Rows 5 to 11 each use and leave 24 stitches per repeat, which is consistent. Row 1 leaves 22 stitches per repeat, and row 3 needs 23 and uses 23, so the count fails at the row 1 to row 3 junction. I flagged rows 1 and 3, but I cannot determine the exact printed error from the text alone, so the corrections are only suggestions to check against the original."
+ },
+ "trace_id": "302f95af4ab0495eb413cca8d2ef26c9",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 24,
+    "text": "Beautiful Diamond Pattern.\n\n\nPins No. 10; 24 stitches to a pattern; 6 shades of scarlet four-threaded\nGerman wool, 12 rows of each shade, and for the centre,\n12 rows of white. Cast on 128 stitches.\n\nFirst row:--Knit 2, make 1, knit 2 together, knit 3 (make 1\nand knit 2 together 3 times), knit 2 together and draw the\npreceding stitch on the right-hand needle over the stitch formed\nby knitting the last 2 together, make 1 and knit 2 together twice,\nmake 1, knit 3, make 1, knit 2 together; repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, knit 2 together, make 1, knit 3 (knit 2\ntogether and make 1 three times), knit 1 (make 1 and knit 2\ntogether twice), make 1, knit 3, knit 2 together, make 1, knit 1.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 2, make 1, knit 2 together, knit 1 (knit 2\ntogether and make 1 three times), knit 3 (make 1 and knit 2\ntogether three times), knit 2, make 1, knit 2 together; repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, knit 2 together, make 1, knit 1 (knit 2\ntogether and make 1 three times), knit 5 (make 1 and knit 2\ntogether three times), knit 2 together, make 1, knit 1, and\nrepeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 2, make 1, knit 2 together, knit 1 (make 1\nand knit 2 together three times), knit 1, make 1, knit 2 together,\nknit 2 (make 1 and knit 2 together four times).\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 1, knit 2 together, make 1, knit 3 (make\n1 and knit 2 together three times), knit 2 (knit 2 together and\nmake 1 three times), knit 1, knit 2 together, make 1, knit 1.\n\nTwelfth row:--Seamed.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k2, yo, k2tog, k3, (yo, k2tog)x3, k2tog, pso, yo, k2tog, k2tog, yo, k3, yo, k2tog"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k1, k2tog, yo, k3, (k2tog, yo)x3, k1, (yo, k2tog)x2, yo, k3, k2tog, yo, k1"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k2, yo, k2tog, k1, (k2tog, yo)x3, k3, (yo, k2tog)x3, k2, yo, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k1, k2tog, yo, k1, (k2tog, yo)x3, k5, (yo, k2tog)x3, k2tog, yo, k1"
+     },
+     {
+      "row": 9,
+      "before_star": "",
+      "repeat": "k2, yo, k2tog, k1, (yo, k2tog)x3, k1, yo, k2tog, k2, (yo, k2tog)x4"
+     },
+     {
+      "row": 11,
+      "before_star": "",
+      "repeat": "k1, k2tog, yo, k3, (yo, k2tog)x3, k2, (k2tog, yo)x3, k1, k2tog, yo, k1"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 24,
+      "leaves": 22
+     },
+     {
+      "row": 3,
+      "uses": 23,
+      "leaves": 24
+     },
+     {
+      "row": 5,
+      "uses": 24,
+      "leaves": 24
+     },
+     {
+      "row": 7,
+      "uses": 24,
+      "leaves": 24
+     },
+     {
+      "row": 9,
+      "uses": 24,
+      "leaves": 24
+     },
+     {
+      "row": 11,
+      "uses": 24,
+      "leaves": 24
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 1,
+      "at_row": 3,
+      "stitches_left": 22,
+      "stitches_needed": 23
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 1,
+      "problem": "Per 24-stitch repeat, row 1 has 7 make-1s but 9 decreases (the 'knit 2 together and draw the preceding stitch over' counts as two decreases), so the row leaves 22 stitches per repeat instead of 24. Row 3 then expects 23 stitches, which is the first mismatch in the pattern.",
+      "correction": "Not certain which printed step is wrong. Either the 'draw the preceding stitch over' step, or one of the 'knit 2 together' steps in row 1, should be checked against the original or a second copy. Row 1 should leave the count that row 3 needs."
+     },
+     {
+      "row": 3,
+      "problem": "Row 3 as printed uses only 23 stitches of the 24-stitch repeat (8 make-1s against 7 decreases, so it adds one stitch). Rows 5 to 11 each use and leave 24, so row 3 is the only row that does not balance within the repeat.",
+      "correction": "Check the stitch count of row 3 against the original. The count printed in row 3 does not match the 24-stitch repeat, and I cannot tell from the text alone which stitch was dropped."
+     }
+    ],
+    "summary": "Knitted the pattern 'diamond' rows 1, 3, 5, 7, 9 and 11 (the seamed rows were skipped as instructed). Rows 5 to 11 each use and leave 24 stitches per repeat, which is consistent. Row 1 leaves 22 stitches per repeat, and row 3 needs 23 and uses 23, so the count fails at the row 1 to row 3 junction. I flagged rows 1 and 3, but I cannot determine the exact printed error from the text alone, so the corrections are only suggestions to check against the original."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 12110,
+ "output_tokens": 10938,
+ "seconds": 47.66,
+ "version": "1.2",
+ "run": 3,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

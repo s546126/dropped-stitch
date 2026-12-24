@@ -1,0 +1,213 @@
+{
+ "pattern_id": "shawl-diamond",
+ "control": false,
+ "misprints": [
+  13
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 13,
+    "problem": "The printed instruction reads 'slip 1, knit 2 together' with no pass-over. Every other slip-decrease in the pattern (rows 9 and 17) says 'pass the slipped stitch over', and without it this row adds a stitch in each repeat, so the count drifts and the next row no longer fits the repeats.",
+    "correction": "Knit 1, * make 1, knit 2 together, make 1, knit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together, pass the slipped stitch over; repeat from * to the end of the row, ending with knit 2 together. (Shorthand: k1, *yo, k2tog, yo, k5, yo, k2tog, yo, sk2p; repeat from *, k2tog.)"
+   }
+  ],
+  "summary": "Checked all 18 rows of the 12-stitch open diamond. Rows 1\u201311, 15 and 17 knit cleanly with the printed counts. Row 13 is misprinted: the slip-1/knit-2-together decrease omits 'pass the slipped stitch over', which makes each repeat add a stitch and produces the stitch-count gap reported before row 15. Adding the pass-over fixes that. Note for the proof-reader: even with that fix, row 13's trailing 'knit 2 together' after the repeats and the 'knit 1' opening do not divide the 240 cast-on evenly into 12-stitch repeats, so the first repeat boundary in rows 13\u201315 may need checking against the original edition. I did not flag this as a separate misprint because I could not confirm it as a printing error from the text alone."
+ },
+ "trace_id": "14cea65551854911a2dfc6d2236c6ac1",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shawl-diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Open Diamond Pattern for the Centre of a Shawl.\n\n\nTwelve stitches to a pattern. This pattern looks extremely well\nin stripes of scarlet and white, 18 rows of each. For a large\nshawl, cast on 240 stitches.\n\nFirst row:--Make 1, knit 2 together, knit 7, knit 2 together,\nmake 1, knit 1, repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, make 1, knit 2 together, knit 5, knit 2\ntogether, make 1, knit 2, repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 2 together, make 1, knit 2 together,\nknit 3, knit 2 together, make 1, knit 2 together, make 1, knit 1,\nand repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, make 1, knit 2 together, make 1, knit 2\ntogether, knit 1, knit 2 together, make 1, knit 2 together, make 1,\nknit 2, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Make 1, knit 2 together, make 1, knit 2 together,\nmake 1, slip 1, knit 2 together, pass the slipped stitch over, make\n1, knit 2 together, make 1, knit 2 together, make 1, knit 1, and\nrepeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 3, make 1, knit 2 together, make 1, knit 2 together, knit 1,\nand repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1,* make 1, knit 2 together, make 1,\nknit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together,\nand repeat from * at the end of the row, knit 2 together.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1*, knit 2 together, make 1, knit 7, make 1,\nknit 2 together, knit 1, and repeat from *.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 2 together*, make 1, knit 9, make 1,\nslip 1, knit 2 together, pass the slipped stitch over, and repeat from *.\n\nEighteenth row:--Seamed.\n\nBegin again from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k2tog, k7, k2tog, yo, k1"
+     },
+     {
+      "row": 3,
+      "repeat": "k1, yo, k2tog, k5, k2tog, yo, k2"
+     },
+     {
+      "row": 5,
+      "repeat": "yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 7,
+      "repeat": "k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2"
+     },
+     {
+      "row": 9,
+      "repeat": "yo, k2tog, yo, k2tog, yo, sk2p, yo, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 11,
+      "repeat": "k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1"
+     },
+     {
+      "row": 13,
+      "before_star": "k1",
+      "repeat": "yo, k2tog, yo, k5, yo, k2tog, yo, sk2p"
+     },
+     {
+      "row": 15,
+      "before_star": "k1",
+      "repeat": "k2tog, yo, k7, yo, k2tog, k1"
+     },
+     {
+      "row": 17,
+      "before_star": "k2tog",
+      "repeat": "yo, k9, yo, sk2p"
+     }
+    ]
+   },
+   "result": {
+    "error": "The shorthand must say what the page says, mistakes included. Send all rows again.",
+    "rows": [
+     {
+      "row": 13,
+      "printed": "Knit 1,* make 1, knit 2 together, make 1, knit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together, and repeat from * at the end of the row, knit 2 together.",
+      "problem": "your shorthand passes a slipped stitch over 1 time(s), the page 0"
+     }
+    ]
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k2tog, k7, k2tog, yo, k1"
+     },
+     {
+      "row": 3,
+      "repeat": "k1, yo, k2tog, k5, k2tog, yo, k2"
+     },
+     {
+      "row": 5,
+      "repeat": "yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 7,
+      "repeat": "k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2"
+     },
+     {
+      "row": 9,
+      "repeat": "yo, k2tog, yo, k2tog, yo, sk2p, yo, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 11,
+      "repeat": "k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1"
+     },
+     {
+      "row": 13,
+      "before_star": "k1",
+      "repeat": "yo, k2tog, yo, k5, yo, k2tog, yo, sl1, k2tog"
+     },
+     {
+      "row": 15,
+      "before_star": "k1",
+      "repeat": "k2tog, yo, k7, yo, k2tog, k1"
+     },
+     {
+      "row": 17,
+      "before_star": "k2tog",
+      "repeat": "yo, k9, yo, sk2p"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 9,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 3,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 5,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 7,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 9,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 11,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 13,
+      "uses": 12,
+      "leaves": 13
+     },
+     {
+      "row": 15,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 17,
+      "uses": 12,
+      "leaves": 12
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 13,
+      "at_row": 15,
+      "stitches_left": 13,
+      "stitches_needed": 12
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 13,
+      "problem": "The printed instruction reads 'slip 1, knit 2 together' with no pass-over. Every other slip-decrease in the pattern (rows 9 and 17) says 'pass the slipped stitch over', and without it this row adds a stitch in each repeat, so the count drifts and the next row no longer fits the repeats.",
+      "correction": "Knit 1, * make 1, knit 2 together, make 1, knit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together, pass the slipped stitch over; repeat from * to the end of the row, ending with knit 2 together. (Shorthand: k1, *yo, k2tog, yo, k5, yo, k2tog, yo, sk2p; repeat from *, k2tog.)"
+     }
+    ],
+    "summary": "Checked all 18 rows of the 12-stitch open diamond. Rows 1\u201311, 15 and 17 knit cleanly with the printed counts. Row 13 is misprinted: the slip-1/knit-2-together decrease omits 'pass the slipped stitch over', which makes each repeat add a stitch and produces the stitch-count gap reported before row 15. Adding the pass-over fixes that. Note for the proof-reader: even with that fix, row 13's trailing 'knit 2 together' after the repeats and the 'knit 1' opening do not divide the 240 cast-on evenly into 12-stitch repeats, so the first repeat boundary in rows 13\u201315 may need checking against the original edition. I did not flag this as a separate misprint because I could not confirm it as a printing error from the text alone."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 22642,
+ "output_tokens": 9872,
+ "seconds": 44.51,
+ "version": "1.2",
+ "run": 10,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

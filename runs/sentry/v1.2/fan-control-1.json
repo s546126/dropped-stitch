@@ -1,0 +1,139 @@
+{
+ "pattern_id": "fan",
+ "control": true,
+ "misprints": [
+  5
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 5,
+    "problem": "Printed 'Knit 2 together, knit 6, knit 2 together' works 10 stitches, but row 4 leaves 11 stitches, and row 7 needs 9 stitches to start the pattern again. The row is one stitch short.",
+    "correction": "Knit 2 together, knit 7, knit 2 together (uses 11, leaves 9)."
+   }
+  ],
+  "summary": "Knitted rows 1-5 and 7 as printed (row 6 is plain 'Seamed'). Stitch counts go 9 \u2192 15 \u2192 15 \u2192 13 \u2192 11, then row 5 needs 10 stitches with 11 left, and row 7 needs 9 with 8 left. Row 5 should read 'knit 7' instead of 'knit 6', which makes the counts 11 \u2192 9 \u2192 9 \u2192 15 and the pattern repeats correctly. No other misprints found."
+ },
+ "trace_id": "54c60056cb944809a6d966ad05e5ca2a",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "fan"
+   },
+   "result": {
+    "stitches_in_one_repeat": 9,
+    "text": "Fan Pattern.\n\n\nNine stitches to a pattern.\n\nFirst row:--Knit 2, (make 1 and knit 1 for five times,) make 1,\nknit 2, and repeat.\n\nSecond row:--Seam 2, knit 11, seam 2.\n\nThird row:--Knit 2 together, knit 11, knit 2 together, and\nrepeat.\n\nFourth row:--Seam 2 together, seam 9, seam 2 together, and\nrepeat.\n\nFifth row:--Knit 2 together, knit 6, knit 2 together.\n\nSixth row:--Seamed.\n\nSeventh row:--Same as 1st.\n\n\n\nFINIS.\n\nPRINTED BY WOOD BROTHERS PARSONAGE LANE, BATH.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "before_star": "",
+      "repeat": "k2, (yo, k1)x5, yo, k2"
+     },
+     {
+      "row": 2,
+      "before_star": "",
+      "repeat": "p2, k11, p2"
+     },
+     {
+      "row": 3,
+      "before_star": "",
+      "repeat": "k2tog, k11, k2tog"
+     },
+     {
+      "row": 4,
+      "before_star": "",
+      "repeat": "p2tog, p9, p2tog"
+     },
+     {
+      "row": 5,
+      "before_star": "",
+      "repeat": "k2tog, k6, k2tog"
+     },
+     {
+      "row": 7,
+      "before_star": "",
+      "repeat": "k2, (yo, k1)x5, yo, k2"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 6,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 9,
+      "leaves": 15
+     },
+     {
+      "row": 2,
+      "uses": 15,
+      "leaves": 15
+     },
+     {
+      "row": 3,
+      "uses": 15,
+      "leaves": 13
+     },
+     {
+      "row": 4,
+      "uses": 13,
+      "leaves": 11
+     },
+     {
+      "row": 5,
+      "uses": 10,
+      "leaves": 8
+     },
+     {
+      "row": 7,
+      "uses": 9,
+      "leaves": 15
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 4,
+      "at_row": 5,
+      "stitches_left": 11,
+      "stitches_needed": 10
+     },
+     {
+      "after_row": 5,
+      "at_row": 7,
+      "stitches_left": 8,
+      "stitches_needed": 9
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 5,
+      "problem": "Printed 'Knit 2 together, knit 6, knit 2 together' works 10 stitches, but row 4 leaves 11 stitches, and row 7 needs 9 stitches to start the pattern again. The row is one stitch short.",
+      "correction": "Knit 2 together, knit 7, knit 2 together (uses 11, leaves 9)."
+     }
+    ],
+    "summary": "Knitted rows 1-5 and 7 as printed (row 6 is plain 'Seamed'). Stitch counts go 9 \u2192 15 \u2192 15 \u2192 13 \u2192 11, then row 5 needs 10 stitches with 11 left, and row 7 needs 9 with 8 left. Row 5 should read 'knit 7' instead of 'knit 6', which makes the counts 11 \u2192 9 \u2192 9 \u2192 15 and the pattern repeats correctly. No other misprints found."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 9269,
+ "output_tokens": 4993,
+ "seconds": 23.77,
+ "version": "1.2",
+ "run": 1,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

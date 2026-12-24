@@ -1,0 +1,197 @@
+{
+ "pattern_id": "scarf-centre",
+ "control": true,
+ "misprints": [
+  9
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 9,
+    "problem": "The row as printed uses only 15 stitches per repeat, but the pattern is 16 stitches and the row must use all 16 (the row-count check fails: 16 on the needle, 15 used). The stitch counts for rows 1, 3, 5, 7 and 11 all balance at 16.",
+    "correction": "The text does not show which stitch is missing, so the fix is uncertain. The most likely intended reading is to add one stitch to the final knit group, changing 'knit 2' to 'knit 3' so the row is: knit 1, make 1, slip 1, knit 2 together, pass the slipped stitch over, make 1, knit 2, make 1, knit 2 together, knit 3, knit 2 together, make 1, knit 3; repeat. The editor should confirm against the original plate or the stitch pattern in rows 1 and 5."
+   }
+  ],
+  "summary": "Checked all six non-seamed rows (1, 3, 5, 7, 9, 11) by knitting one repeat of each. Rows 1, 3, 5, 7 and 11 each fill the 16-stitch repeat exactly. Row 9 uses only 15 stitches per repeat, so it is a misprint. The printed text does not show which stitch is missing; the suggested correction (knit 2 to knit 3 at the end of the row) is a best guess that needs checking against the original. Rows 2, 4, 6, 8, 10 and 12 are marked \"Seamed\" and were not knitted."
+ },
+ "trace_id": "df61fed0be8f40918316f858a7ab49b7",
+ "turns": 4,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "scarf-centre"
+   },
+   "result": {
+    "stitches_in_one_repeat": 16,
+    "text": "Beautiful Pattern for a Scarf. (Centre.)\n\n\nOnly 1 stitch is for the edge at each side, the pattern is of 16 stitches.\n\nFirst row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 5, make 1, slip 1, knit 2 together,\npass the slipped stitch over, make 1, knit 4; repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 2 together, make 1, knit 1, make 1, knit 2\ntogether, knit 2, knit 2 together, make 1, knit 3, make 1, knit 2\ntogether, taking the back of the stitches, knit 2; repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 2, knit 2 together, make 1, knit\n5, make 1, knit 2 together, taking the back of the stitches, knit\n1; repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 2 together, make 1, knit 1, make 1,\nknit 2 together twice, make 1, knit 7, make 1, knit 2 together;\nrepeat.\n\nEighth row:--Seamed.\n\nNinth row:--Knit 1, make 1, slip 1, knit 2 together, pass the\nslipped stitch over, make 1, knit 2, make 1, knit 2 together, knit 3,\nknit 2 together, make 1, knit 2; repeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 1, make 1, knit\n2 together, knit 3, make 1, knit 2 together, knit 1, knit 2 together,\nmake 1, knit 3; repeat.\n\nTwelfth row:--Seamed.\n"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k1, m1, sl1, k2tog, psso, m1, k5, m1, sl1, k2tog, psso, m1, k4"
+   },
+   "result": {
+    "row": 1,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, m1, k1, m1, k2tog, k2, k2tog, m1, k3, m1, k2tog-tbl, k2"
+   },
+   "result": {
+    "row": 3,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k1, m1, sl1, k2tog, psso, m1, k2, k2tog, m1, k5, m1, k2tog-tbl, k1"
+   },
+   "result": {
+    "row": 5,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2tog, m1, k1, m1, k2tog, k2tog, m1, k7, m1, k2tog"
+   },
+   "result": {
+    "row": 7,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "k1, m1, sl1, k2tog, psso, m1, k2, m1, k2tog, k3, k2tog, m1, k2"
+   },
+   "result": {
+    "row": 9,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k2tog, m1, k1, m1, k2tog, k3, m1, k2tog, k1, k2tog, m1, k3"
+   },
+   "result": {
+    "row": 11,
+    "error": "unknown stitch 'm1'"
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 1,
+    "shorthand": "k1, yo, sk2p, yo, k5, yo, sk2p, yo, k4"
+   },
+   "result": {
+    "row": 1,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 3,
+    "shorthand": "k2tog, yo, k1, yo, k2tog, k2, k2tog, yo, k3, yo, k2togtbl, k2"
+   },
+   "result": {
+    "row": 3,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 5,
+    "shorthand": "k1, yo, sk2p, yo, k2, k2tog, yo, k5, yo, k2togtbl, k1"
+   },
+   "result": {
+    "row": 5,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 7,
+    "shorthand": "k2tog, yo, k1, yo, k2tog, k2tog, yo, k7, yo, k2tog"
+   },
+   "result": {
+    "row": 7,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 9,
+    "shorthand": "k1, yo, sk2p, yo, k2, yo, k2tog, k3, k2tog, yo, k2"
+   },
+   "result": {
+    "row": 9,
+    "fits": false,
+    "stitches_on_needle": 16,
+    "row_uses": 15
+   }
+  },
+  {
+   "tool": "knit_row",
+   "args": {
+    "row": 11,
+    "shorthand": "k2tog, yo, k1, yo, k2tog, k3, yo, k2tog, k1, k2tog, yo, k3"
+   },
+   "result": {
+    "row": 11,
+    "fits": true,
+    "stitches_on_needle": 16,
+    "stitches_after": 16
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 9,
+      "problem": "The row as printed uses only 15 stitches per repeat, but the pattern is 16 stitches and the row must use all 16 (the row-count check fails: 16 on the needle, 15 used). The stitch counts for rows 1, 3, 5, 7 and 11 all balance at 16.",
+      "correction": "The text does not show which stitch is missing, so the fix is uncertain. The most likely intended reading is to add one stitch to the final knit group, changing 'knit 2' to 'knit 3' so the row is: knit 1, make 1, slip 1, knit 2 together, pass the slipped stitch over, make 1, knit 2, make 1, knit 2 together, knit 3, knit 2 together, make 1, knit 3; repeat. The editor should confirm against the original plate or the stitch pattern in rows 1 and 5."
+     }
+    ],
+    "summary": "Checked all six non-seamed rows (1, 3, 5, 7, 9, 11) by knitting one repeat of each. Rows 1, 3, 5, 7 and 11 each fill the 16-stitch repeat exactly. Row 9 uses only 15 stitches per repeat, so it is a misprint. The printed text does not show which stitch is missing; the suggested correction (knit 2 to knit 3 at the end of the row) is a best guess that needs checking against the original. Rows 2, 4, 6, 8, 10 and 12 are marked \"Seamed\" and were not knitted."
+   },
+   "result": {
+    "received": true
+   }
+  }
+ ],
+ "input_tokens": 15943,
+ "output_tokens": 5374,
+ "seconds": 22.86,
+ "version": "1.0",
+ "run": 3,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

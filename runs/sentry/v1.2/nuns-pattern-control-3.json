@@ -1,0 +1,106 @@
+{
+ "pattern_id": "nuns-pattern",
+ "control": true,
+ "misprints": [
+  3
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 3,
+    "problem": "As printed, the repeat (make 1, knit 3, make 1, knit 1, slip 1, knit 2 together, pass slipped stitch over) uses 7 stitches and produces 7, but the pattern is 8 stitches to a repeat. Each repeat leaves one stitch unaccounted for, so the stitch count falls from 8 to 7 per repeat and the row cannot be knitted as an 8-stitch pattern.",
+    "correction": "Make 1, knit 3, make 1, knit 2, slip 1, knit 2 together, pass the slipped stitch over, and repeat (yo, k3, yo, k2, sk2p). This uses and produces 8 stitches per repeat. The change from 'knit 1' to 'knit 2' is the likely intended reading."
+   }
+  ],
+  "summary": "Pattern 'nuns-pattern' (8-stitch repeat) checked by knitting rows 1, 3 and 5; rows 2, 4 and 6 are seamed. Rows 1 and 5 balance at 8 stitches per repeat. Row 3 is one stitch short per repeat (7 of 8), which is the only misprint. The stitch-count gap at row 5 follows from row 3 and is not a separate error. Suggested correction for row 3: knit 2 instead of knit 1 before the slip-1, knit-2-together, pass-over."
+ },
+ "trace_id": "e4b23d5fd9bb4783adf8a545a6584e08",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "nuns-pattern"
+   },
+   "result": {
+    "stitches_in_one_repeat": 8,
+    "text": "Nun's Pattern.\n\n\nPins No. 10, 8 stitches to a pattern: 14 shades of orange\n4-threaded German wool, beginning with the darkest, and working\n6 rows of each: 4 plain rows to begin and end the cover; and 4\nplain stitches at the beginning and end of every row, for an edge.\nThese edge stitches are not mentioned with the pattern, but will\nbe included in the number cast on. Cast on 112 stitches.\n\nFirst row:--Make 1, knit 1, make 1, knit 2, slip 1, knit 2\ntogether, pass the slipped stitch over, knit 2, and repeat.\n\nSecond row:--Seamed.\n\nThird row:--Make 1, knit 3, make 1, knit 1, slip 1, knit 2\ntogether, pass the slipped stitch over, and repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 5, make 1, slip 1, knit 2 together, pass\nthe slipped stitch over, and repeat.\n\nSixth row:--Seamed. Repeat from 1st row.\n\nWhen 6 rows of each shade have been done, reverse them by\ncontinuing with the 2d lightest shade.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k1, yo, k2, sk2p, k2"
+     },
+     {
+      "row": 3,
+      "repeat": "yo, k3, yo, k1, sk2p"
+     },
+     {
+      "row": 5,
+      "repeat": "yo, k5, yo, sk2p"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 3,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 8,
+      "leaves": 8
+     },
+     {
+      "row": 3,
+      "uses": 7,
+      "leaves": 7
+     },
+     {
+      "row": 5,
+      "uses": 8,
+      "leaves": 8
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 1,
+      "at_row": 3,
+      "stitches_left": 8,
+      "stitches_needed": 7
+     },
+     {
+      "after_row": 3,
+      "at_row": 5,
+      "stitches_left": 7,
+      "stitches_needed": 8
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 3,
+      "problem": "As printed, the repeat (make 1, knit 3, make 1, knit 1, slip 1, knit 2 together, pass slipped stitch over) uses 7 stitches and produces 7, but the pattern is 8 stitches to a repeat. Each repeat leaves one stitch unaccounted for, so the stitch count falls from 8 to 7 per repeat and the row cannot be knitted as an 8-stitch pattern.",
+      "correction": "Make 1, knit 3, make 1, knit 2, slip 1, knit 2 together, pass the slipped stitch over, and repeat (yo, k3, yo, k2, sk2p). This uses and produces 8 stitches per repeat. The change from 'knit 1' to 'knit 2' is the likely intended reading."
+     }
+    ],
+    "summary": "Pattern 'nuns-pattern' (8-stitch repeat) checked by knitting rows 1, 3 and 5; rows 2, 4 and 6 are seamed. Rows 1 and 5 balance at 8 stitches per repeat. Row 3 is one stitch short per repeat (7 of 8), which is the only misprint. The stitch-count gap at row 5 follows from row 3 and is not a separate error. Suggested correction for row 3: knit 2 instead of knit 1 before the slip-1, knit-2-together, pass-over."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 7114,
+ "output_tokens": 2918,
+ "seconds": 14.62,
+ "version": "1.2",
+ "run": 3,
+ "delivery": "accepted by ingest.us.sentry.io"
+}

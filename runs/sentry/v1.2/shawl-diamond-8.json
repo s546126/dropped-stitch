@@ -1,0 +1,157 @@
+{
+ "pattern_id": "shawl-diamond",
+ "control": false,
+ "misprints": [
+  13
+ ],
+ "report": {
+  "misprints": [
+   {
+    "row": 13,
+    "problem": "The repeat gains a stitch every time it is worked: make 1, knit 2 together, make 1, knit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together uses 12 stitches and produces 13. Every other decrease in the diamond pairs the slip-1 with a pass-over (as in rows 9 and 17), and without it the row cannot match the 12-stitch repeat. The ledger shows 13 stitches left after row 13, and row 15 then receives a count it cannot use.",
+    "correction": "Work 'slip 1, knit 2 together, pass the slipped stitch over' (sk2p) in place of 'slip 1, knit 2 together', so the repeat reads: yo, k2tog, yo, k5, yo, k2tog, yo, sk2p. This uses 12 stitches and leaves 12."
+   }
+  ],
+  "summary": "Knitted rows 1\u201317 (the 9 non-seamed rows) as printed. Rows 1\u201311 and 15 and 17 leave 12 stitches per repeat. Row 13 as printed leaves 13 per repeat, so the count drifts and row 15 receives 13 stitches where it needs 12 per repeat. The likely fix is adding 'pass the slipped stitch over' after the final slip 1, knit 2 together in row 13. Note: the edge stitches in rows 13, 15 and 17 (the leading k1/k2tog and trailing k2tog) do not divide cleanly into 240 stitches of 12-stitch repeats; I have not listed these as misprints because the printed per-repeat instructions are internally consistent, but the edge treatment may need checking against the cast-on count."
+ },
+ "trace_id": "5e90b1dbf13c4230b4e90e98e6cb5829",
+ "turns": 3,
+ "calls": [
+  {
+   "tool": "open_pattern",
+   "args": {
+    "pattern_id": "shawl-diamond"
+   },
+   "result": {
+    "stitches_in_one_repeat": 12,
+    "text": "Open Diamond Pattern for the Centre of a Shawl.\n\n\nTwelve stitches to a pattern. This pattern looks extremely well\nin stripes of scarlet and white, 18 rows of each. For a large\nshawl, cast on 240 stitches.\n\nFirst row:--Make 1, knit 2 together, knit 7, knit 2 together,\nmake 1, knit 1, repeat.\n\nSecond row:--Seamed.\n\nThird row:--Knit 1, make 1, knit 2 together, knit 5, knit 2\ntogether, make 1, knit 2, repeat.\n\nFourth row:--Seamed.\n\nFifth row:--Make 1, knit 2 together, make 1, knit 2 together,\nknit 3, knit 2 together, make 1, knit 2 together, make 1, knit 1,\nand repeat.\n\nSixth row:--Seamed.\n\nSeventh row:--Knit 1, make 1, knit 2 together, make 1, knit 2\ntogether, knit 1, knit 2 together, make 1, knit 2 together, make 1,\nknit 2, and repeat.\n\nEighth row:--Seamed.\n\nNinth row:--Make 1, knit 2 together, make 1, knit 2 together,\nmake 1, slip 1, knit 2 together, pass the slipped stitch over, make\n1, knit 2 together, make 1, knit 2 together, make 1, knit 1, and\nrepeat.\n\nTenth row:--Seamed.\n\nEleventh row:--Knit 2 together, make 1, knit 2 together, make\n1, knit 3, make 1, knit 2 together, make 1, knit 2 together, knit 1,\nand repeat.\n\nTwelfth row:--Seamed.\n\nThirteenth row:--Knit 1,* make 1, knit 2 together, make 1,\nknit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together,\nand repeat from * at the end of the row, knit 2 together.\n\nFourteenth row:--Seamed.\n\nFifteenth row:--Knit 1*, knit 2 together, make 1, knit 7, make 1,\nknit 2 together, knit 1, and repeat from *.\n\nSixteenth row:--Seamed.\n\nSeventeenth row:--Knit 2 together*, make 1, knit 9, make 1,\nslip 1, knit 2 together, pass the slipped stitch over, and repeat from *.\n\nEighteenth row:--Seamed.\n\nBegin again from 1st row.\n"
+   }
+  },
+  {
+   "tool": "knit_rows",
+   "args": {
+    "rows": [
+     {
+      "row": 1,
+      "repeat": "yo, k2tog, k7, k2tog, yo, k1"
+     },
+     {
+      "row": 3,
+      "repeat": "k1, yo, k2tog, k5, k2tog, yo, k2"
+     },
+     {
+      "row": 5,
+      "repeat": "yo, k2tog, yo, k2tog, k3, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 7,
+      "repeat": "k1, yo, k2tog, yo, k2tog, k1, k2tog, yo, k2tog, yo, k2"
+     },
+     {
+      "row": 9,
+      "repeat": "yo, k2tog, yo, k2tog, yo, sk2p, yo, k2tog, yo, k2tog, yo, k1"
+     },
+     {
+      "row": 11,
+      "repeat": "k2tog, yo, k2tog, yo, k3, yo, k2tog, yo, k2tog, k1"
+     },
+     {
+      "row": 13,
+      "before_star": "k1",
+      "repeat": "yo, k2tog, yo, k5, yo, k2tog, yo, sl1, k2tog"
+     },
+     {
+      "row": 15,
+      "before_star": "k1",
+      "repeat": "k2tog, yo, k7, yo, k2tog, k1"
+     },
+     {
+      "row": 17,
+      "before_star": "k2tog",
+      "repeat": "yo, k9, yo, sk2p"
+     }
+    ]
+   },
+   "result": {
+    "rows_knitted": 9,
+    "ledger": [
+     {
+      "row": 1,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 3,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 5,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 7,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 9,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 11,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 13,
+      "uses": 12,
+      "leaves": 13
+     },
+     {
+      "row": 15,
+      "uses": 12,
+      "leaves": 12
+     },
+     {
+      "row": 17,
+      "uses": 12,
+      "leaves": 12
+     }
+    ],
+    "gaps": [
+     {
+      "after_row": 13,
+      "at_row": 15,
+      "stitches_left": 13,
+      "stitches_needed": 12
+     }
+    ]
+   }
+  },
+  {
+   "tool": "submit_report",
+   "args": {
+    "misprints": [
+     {
+      "row": 13,
+      "problem": "The repeat gains a stitch every time it is worked: make 1, knit 2 together, make 1, knit 5, make 1, knit 2 together, make 1, slip 1, knit 2 together uses 12 stitches and produces 13. Every other decrease in the diamond pairs the slip-1 with a pass-over (as in rows 9 and 17), and without it the row cannot match the 12-stitch repeat. The ledger shows 13 stitches left after row 13, and row 15 then receives a count it cannot use.",
+      "correction": "Work 'slip 1, knit 2 together, pass the slipped stitch over' (sk2p) in place of 'slip 1, knit 2 together', so the repeat reads: yo, k2tog, yo, k5, yo, k2tog, yo, sk2p. This uses 12 stitches and leaves 12."
+     }
+    ],
+    "summary": "Knitted rows 1\u201317 (the 9 non-seamed rows) as printed. Rows 1\u201311 and 15 and 17 leave 12 stitches per repeat. Row 13 as printed leaves 13 per repeat, so the count drifts and row 15 receives 13 stitches where it needs 12 per repeat. The likely fix is adding 'pass the slipped stitch over' after the final slip 1, knit 2 together in row 13. Note: the edge stitches in rows 13, 15 and 17 (the leading k1/k2tog and trailing k2tog) do not divide cleanly into 240 stitches of 12-stitch repeats; I have not listed these as misprints because the printed per-repeat instructions are internally consistent, but the edge treatment may need checking against the cast-on count."
+   },
+   "result": {
+    "accepted": true
+   }
+  }
+ ],
+ "input_tokens": 12023,
+ "output_tokens": 8474,
+ "seconds": 36.56,
+ "version": "1.2",
+ "run": 8,
+ "delivery": "accepted by ingest.us.sentry.io"
+}
