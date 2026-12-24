@@ -1,0 +1,12 @@
+{
+  "repo": "https://github.com/s546126/dropped-stitch",
+  "images": {
+    "media/cover.png": "https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/cover.png",
+    "media/page-123.png": "https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/page-123.png",
+    "media/sentry/trace-1.1.png": "https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/trace-1.1.png",
+    "media/sentry/arguments-1.1.png": "https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/arguments-1.1.png",
+    "media/sentry/trace-1.2.png": "https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/trace-1.2.png",
+    "media/sentry/agents-overview.png": "https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/agents-overview.png",
+    "media/sentry/agents-conversations.png": "https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/agents-conversations.png"
+  }
+}

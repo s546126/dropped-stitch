@@ -3,7 +3,7 @@ title: Every stitch fit. My agent had quietly fixed the page.
 published: false
 description: An agent proof-reads an 1846 knitting book. Its tools never failed, and it still missed a real misprint. Sentry's tool arguments showed why.
 tags: devchallenge, sentrychallenge, ai, python
-cover_image: ../media/cover.png
+cover_image: https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/cover.png
 ---
 
 *This is a submission for the [Sentry Agent Tracing Challenge](https://dev.to/challenges/sentry-2026-12-02)*
@@ -26,7 +26,7 @@ The agent opens a pattern, translates each row into modern shorthand, and "knits
 
 I worked out the right answers without a model, by reading the printed words literally and adding up the stitches. In ten of the eleven patterns the stitches add up. In one they don't:
 
-![Page 123 of Exercises in Knitting, with rows 13, 15 and 17 of the open diamond pattern](../media/page-123.png)
+![Page 123 of Exercises in Knitting, with rows 13, 15 and 17 of the open diamond pattern](https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/page-123.png)
 
 *Row 17 says "slip 1, knit 2 together, pass the slipped stitch over". Row 13 stops at "knit 2 together". Without the last step, 12 stitches become 13 and row 15 no longer fits. The [1847 copy at the Internet Archive](https://archive.org/details/krl00394019) has the same gap.*
 
@@ -38,7 +38,7 @@ The video replays two recorded runs on that page, releases 1.1 and 1.2, next to 
 
 ## Code
 
-{% embed ADD-REPO-URL %}
+{% embed https://github.com/s546126/dropped-stitch %}
 
 The repository has the agent, the 1846 text, the tests, and the script that computes every number below from the recorded spans.
 
@@ -155,19 +155,19 @@ The check is narrow by design. It catches added pass-overs, the repair I saw in 
 
 ## Traces and Screenshots
 
-![Sentry trace of release 1.1 on the faulty page: agent, model and tool spans, none failed](../media/sentry/trace-1.1.png)
+![Sentry trace of release 1.1 on the faulty page: agent, model and tool spans, none failed](https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/trace-1.1.png)
 
 *Release 1.1, "no misprints". Trace `dc940238cf794d2ebebb17c969667b11`: seven spans, no errors.*
 
-![The knit_rows span in Sentry with its arguments open at row 13](../media/sentry/arguments-1.1.png)
+![The knit_rows span in Sentry with its arguments open at row 13](https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/arguments-1.1.png)
 
 *The same trace, with the `knit_rows` arguments open. Row 13 ends in `psso`. The page doesn't.*
 
-![Sentry trace of release 1.2 on the same page, with one failed knit_rows span](../media/sentry/trace-1.2.png)
+![Sentry trace of release 1.2 on the same page, with one failed knit_rows span](https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/trace-1.2.png)
 
 *Release 1.2. Trace `2a4bc74a9c6e49848057369e4a9d2f34`. The waterfall colours every bar the same, so open the first `knit_rows`: Sentry shows `tool_error`, and the result quotes the printed row 13. (It also returned rows 3 and 7, for a misplaced `before_star`.) The second `knit_rows` knits the page as printed.*
 
-![Sentry's Agents page with cost, agent runs, tool calls and a list of recent traces](../media/sentry/agents-overview.png)
+![Sentry's Agents page with cost, agent runs, tool calls and a list of recent traces](https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/agents-overview.png)
 
 *Sentry's Agents page. The totals cover all three releases plus a two-job smoke test: 174 + 2 agent runs and 1,265 + 6 tool calls. The list shows the newest traces with their model calls, tool calls and tokens.*
 
@@ -177,7 +177,7 @@ The check is narrow by design. It catches added pass-overs, the repair I saw in 
 - **Wasted tokens:** 51% fewer input tokens per job from 1.0 to 1.2.
 - **Conversations:** each job has its own conversation ID, such as `shawl-diamond-2-v1.2`, so I can find one page and one release by name.
 
-![Sentry's Conversations list, one conversation per proof-reading job](../media/sentry/agents-conversations.png)
+![Sentry's Conversations list, one conversation per proof-reading job](https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/sentry/agents-conversations.png)
 
 *The newest conversations. Each error is a `knit_rows` call that release 1.2 sent back.*
 
