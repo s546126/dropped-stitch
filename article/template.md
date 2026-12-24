@@ -1,6 +1,6 @@
 ---
 title: Every stitch fit. My agent had quietly fixed the page.
-published: false
+published: true
 description: An agent proof-reads an 1846 knitting book. Its tools never failed, and it still missed a real misprint. Sentry's tool arguments showed why.
 tags: devchallenge, sentrychallenge, ai, python
 cover_image: {{image:media/cover.png}}

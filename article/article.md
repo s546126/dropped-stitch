@@ -1,6 +1,6 @@
 ---
 title: Every stitch fit. My agent had quietly fixed the page.
-published: false
+published: true
 description: An agent proof-reads an 1846 knitting book. Its tools never failed, and it still missed a real misprint. Sentry's tool arguments showed why.
 tags: devchallenge, sentrychallenge, ai, python
 cover_image: https://raw.githubusercontent.com/s546126/dropped-stitch/main/media/cover.png
@@ -32,7 +32,7 @@ I worked out the right answers without a model, by reading the printed words lit
 
 ## Demo
 
-{% embed ADD-VIDEO-URL %}
+{% embed https://youtu.be/iKItXuDKem8 %}
 
 The video replays two recorded runs on that page, releases 1.1 and 1.2, next to their traces in Sentry.
 
