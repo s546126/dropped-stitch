@@ -34,7 +34,7 @@ I worked out the right answers without a model, by reading the printed words lit
 
 {{video}}
 
-The video replays recorded runs of releases 1.1 and 1.2 on that page.
+The video replays two recorded runs on that page, releases 1.1 and 1.2, next to their traces in Sentry.
 
 ## Code
 
@@ -92,9 +92,11 @@ I ran every release on the same {{1.0.jobs}} jobs: 17 texts three times, and the
 
 Almost all of the time is the model. In release 1.0 the tools took {{1.0.tool_seconds}} seconds in total, against {{1.0.model_seconds}} seconds of model calls. Making the needle faster would have gained nothing.
 
+The costs in the table are mine: recorded tokens times the list price, ${{total_cost}} for all {{total_jobs}} jobs. Sentry's own estimate, in the Agents page screenshot below, is lower: $0.405, two smoke-test jobs included. I haven't found out why the two differ.
+
 ### Problem 1: my tool refused the way knitters write
 
-In release 1.0, {{1.0.knit_errors}} of {{1.0.knit_calls}} `knit_row` spans were red. The arguments were perfectly good shorthand: `*yo, k2tog, k7, k2tog, yo, k1, repeat`, or `sl1, k2tog, psso`. My parser didn't know `*`, `psso` or `m1`. The model rewrote each row until the tool gave in.
+In release 1.0, {{1.0.knit_errors}} of {{1.0.knit_calls}} `knit_row` spans ended with an error. The arguments were perfectly good shorthand: `*yo, k2tog, k7, k2tog, yo, k1, repeat`, or `sl1, k2tog, psso`. My parser didn't know `*`, `psso` or `m1`. The model rewrote each row until the tool gave in.
 
 Two quieter faults were hiding behind those errors:
 
@@ -103,7 +105,7 @@ Two quieter faults were hiding behind those errors:
 
 **The fix, 1.1:** read the common shorthand, add a `before_star` field, and knit the whole pattern in one call, in order. Input tokens per job fell from {{1.0.input_per_job}} to {{1.1.input_per_job}}, and failed knitting calls from {{1.0.knit_errors}} to {{1.1.knit_errors}}. The agent still blamed row 17 in {{1.1.row_17_accused}} of {{1.1.genuine_jobs}} runs, and in none with 1.2.
 
-### Problem 2: the green trace that was wrong
+### Problem 2: the trace with no errors and a wrong answer
 
 Release 1.1 looked finished. Then I opened a run on the faulty page that reported no misprints. Every span was fine, and the tool result said `"gaps": []`.
 
@@ -119,7 +121,7 @@ The arguments of `knit_rows`, row 13:
 
 `psso` means "**pass the slipped stitch over**". Those words aren't on the page. The model knows how this decrease normally goes, and it wrote the normal version. My tool then proved, correctly, that the normal version works.
 
-It doesn't happen every time, which makes it worse. In {{green_genuine}} of 20 runs of 1.0 and 1.1 on this page, a repaired row passed with a green span. {{missed}} runs failed to report row 13, and **all {{missed}} were among those {{green_genuine}}**. No run that knitted only the printed words missed it. Error counts and latency couldn't show me that. The arguments did.
+It doesn't happen every time, which makes it worse. In {{green_genuine}} of 20 runs of 1.0 and 1.1 on this page, a repaired row went through in a span with no error. {{missed}} runs failed to report row 13, and **all {{missed}} were among those {{green_genuine}}**. No run that knitted only the printed words missed it. Error counts and latency couldn't show me that. The arguments did.
 
 **The fix, 1.2:** the tool now holds the arguments against the page before it knits.
 
@@ -131,7 +133,7 @@ if passes > on_page:
                      f"your shorthand passes a slipped stitch over {passes} time(s), the page {on_page}"})
 ```
 
-With 1.2 the model still added the missing words in {{1.2.genuine_repairs}} of {{1.2.genuine_jobs}} runs on the faulty page. Each time the tool span turned red, with the printed row in the result, and the repaired row was never knitted.
+With 1.2 the model still added the missing words in {{1.2.genuine_repairs}} of {{1.2.genuine_jobs}} runs on the faulty page. Each time the tool span ended with an error, with the printed row in the result, and the repaired row was never knitted.
 
 ### Problem 3: the agent overruled its own tool
 
@@ -155,7 +157,7 @@ The check is narrow by design. It catches added pass-overs, the repair I saw in 
 
 ![Sentry trace of release 1.1 on the faulty page: agent, model and tool spans, none failed]({{image:media/sentry/trace-1.1.png}})
 
-*Release 1.1, "no misprints". Trace `{{trace:1.1}}`. Nothing here looks wrong.*
+*Release 1.1, "no misprints". Trace `{{trace:1.1}}`: seven spans, no errors.*
 
 ![The knit_rows span in Sentry with its arguments open at row 13]({{image:media/sentry/arguments-1.1.png}})
 
@@ -163,19 +165,23 @@ The check is narrow by design. It catches added pass-overs, the repair I saw in 
 
 ![Sentry trace of release 1.2 on the same page, with one failed knit_rows span]({{image:media/sentry/trace-1.2.png}})
 
-*Release 1.2. Trace `{{trace:1.2}}`. The repair is now a failed span, and the next call knits the row as printed.*
+*Release 1.2. Trace `{{trace:1.2}}`. The waterfall colours every bar the same, so open the first `knit_rows`: Sentry shows `tool_error`, and the result quotes the printed row 13. (It also returned rows 3 and 7, for a misplaced `before_star`.) The second `knit_rows` knits the page as printed.*
 
-![Sentry's view of the agent's models, tools and token usage]({{image:media/sentry/agents-overview.png}})
+![Sentry's Agents page with cost, agent runs, tool calls and a list of recent traces]({{image:media/sentry/agents-overview.png}})
 
-*Model calls, tool calls and token usage across all three releases.*
+*Sentry's Agents page. The totals cover all three releases plus a two-job smoke test: {{total_jobs}} + 2 agent runs and {{total_tools}} + 6 tool calls. The list shows the newest traces with their model calls, tool calls and tokens.*
 
 ## Bonus
 
 - **Broken tool calls:** {{1.0.knit_errors}} refused calls in release 1.0, down to {{1.1.knit_errors}} in 1.1. Nearly all of the {{1.2.knit_errors}} in 1.2 come from the new checks, mostly for a misplaced `before_star`.
 - **Wasted tokens:** {{saved_percent}}% fewer input tokens per job from 1.0 to 1.2.
-- **Conversations:** each job has its own conversation ID, such as `shawl-diamond-2-v1.1`, so the page, the agent's shorthand and the report read as one exchange.
+- **Conversations:** each job has its own conversation ID, such as `shawl-diamond-2-v1.2`, so I can find one page and one release by name.
 
-If your agent turns a document into tool arguments, compare the two. A green span tells you the tool worked. It doesn't tell you what it worked on.
+![Sentry's Conversations list, one conversation per proof-reading job]({{image:media/sentry/agents-conversations.png}})
+
+*The newest conversations. Each error is a `knit_rows` call that release 1.2 sent back.*
+
+If your agent turns a document into tool arguments, compare the two. A span without an error tells you the tool worked. It doesn't tell you what it worked on.
 
 ---
 

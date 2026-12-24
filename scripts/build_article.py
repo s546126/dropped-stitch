@@ -43,6 +43,10 @@ def claims(s: dict) -> dict[str, bool]:
         "1.2 costs more input tokens than 1.1 and less than 1.0": b["input_per_job"] < c["input_per_job"] < a["input_per_job"],
         "1.2's two wrong jobs are the ones described":
             sorted(wrong) == [("another-leaf", True, [7]), ("diamond", False, [1, 3])],
+        # Sentry's Agents page, screenshot of December 24: 176 runs and 1,271 tool calls, smoke test included.
+        "jobs and tool calls add up to the totals in the Sentry screenshot":
+            sum(v["jobs"] for v in s.values()) + 2 == 176
+            and sum(t["tool_calls"] for v in s.values() for t in v["traces"]) + 6 == 1271,
         "there is a corrected 1.2 run to show": any(is_fixed(t) for t in c["traces"]),
     }
 
@@ -75,6 +79,12 @@ def main() -> None:
             return str(sum(t["green_repairs"] > 0 for t in pages))
         if key == "missed":
             return str(sum(not t["found"] for t in pages))
+        if key == "total_jobs":
+            return str(sum(v["jobs"] for v in s.values()))
+        if key == "total_tools":
+            return f'{sum(t["tool_calls"] for v in s.values() for t in v["traces"]):,}'
+        if key == "total_cost":
+            return f'{sum(t["cost"] for v in s.values() for t in v["traces"]):.2f}'
         if key == "wrong_12":
             return str(s["1.2"]["jobs"] - s["1.2"]["right"])
         if key == "args13":

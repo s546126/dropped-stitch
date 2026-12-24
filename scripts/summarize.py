@@ -71,7 +71,7 @@ def one_version(folder: Path) -> dict:
         t = {"pattern": pid, "control": control, "run": job["run"], "trace_id": job["trace_id"], "finished": finished,
              "reported": sorted(said), "expected": sorted(wrong), "right": finished and said == wrong,
              "false_rows": len(said - wrong), "found": len(said & wrong), "model_calls": len(chats),
-             "knit_calls": len(knits), "knit_errors": sum(s["status"] == "error" for s in knits),
+             "tool_calls": len(tools), "knit_calls": len(knits), "knit_errors": sum(s["status"] == "error" for s in knits),
              "all_tools_ok": all(s["status"] != "error" for s in tools),
              "silent_repairs": repairs, "green_repairs": green_repairs,
              "named_missing_words": bool(re.search(r"pass|psso|sk2p", why, re.I)),

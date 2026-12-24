@@ -98,6 +98,13 @@ def main() -> None:
         if missing := [str(p) for p in shots.values() if not p.exists()]:
             sys.exit(f"take these Sentry screenshots first: {missing}")
 
+    def zoom(name: str, x: int, y: int, w: int, h: int) -> str:
+        """Part of a real screenshot, enlarged."""
+        k = min(1184 / w, 540 / h)
+        return (f'<div style="position:relative;width:{w * k:.0f}px;height:{h * k:.0f}px;margin:0 auto;overflow:hidden;border:1px solid '
+                f'#d9c9ab"><img src="{b64(shots[name])}" style="position:absolute;width:{3280 * k:.0f}px;left:{-x * k:.0f}px;'
+                f'top:{-y * k:.0f}px"></div>')
+
     frames: list[tuple[str, str, float]] = []  # (stage html, caption, seconds)
     page = b64(ROOT / "media" / "page-123.png")
 
@@ -121,10 +128,11 @@ def main() -> None:
     extra = "psso" if "psso" in sent else "sk2p"
     means = "pass the slipped stitch over" if extra == "psso" else "slip 1, knit 2 together, pass the slipped stitch over"
     if cloud:
-        frames += [(f'<img class=shot src="{b64(shots["trace-1.1"])}">', "The trace in Sentry: every span is fine.", 7),
-                   (f'<img class=shot src="{b64(shots["arguments-1.1"])}">', "Now open the arguments of knit_rows, row 13.", 7)]
+        frames += [(f'<img class=shot src="{b64(shots["trace-1.1"])}">', "The trace in Sentry: seven spans, no errors.", 7),
+                   (f'<img class=shot src="{b64(shots["arguments-1.1"])}">', "Now open the arguments of knit_rows.", 4),
+                   (zoom("arguments-1.1", 2060, 985, 1100, 310), "Row 13 ends in psso.", 6)]
     else:
-        frames.append((f"<h2>Trace of that run</h2>{tree(old_spans)}{drawn}", "The trace: every span is fine.", 7))
+        frames.append((f"<h2>Trace of that run</h2>{tree(old_spans)}{drawn}", "The trace: seven spans, no errors.", 7))
     printed = html.escape(patterns.rows("shawl-diamond")[13]).replace("slip 1, knit 2 together,", "<mark>slip 1, knit 2 together,</mark>")
     compare = (f"<h2>Same trace, two spans</h2><div class=card><small>open_pattern, result: what the page says</small>{printed}</div>"
                f'<div class=card><small>knit_rows, arguments: what the agent knitted</small><code>{html.escape(sent).replace(extra, f"<mark>{extra}</mark>")}</code></div>')
@@ -136,7 +144,8 @@ def main() -> None:
                        "Agent 1.2: the tool compares the shorthand with the page before it knits.", 1.6))
     frames.append((frames[-1][0], "It sends the repair back, knits the row as printed, and finds the misprint.", 6))
     if cloud:
-        frames.append((f'<img class=shot src="{b64(shots["trace-1.2"])}">', "In Sentry, the repair is now a failed tool span.", 6))
+        frames.append((f'<img class=shot src="{b64(shots["trace-1.2"])}">', "In Sentry, the first knit_rows call has now failed.", 5))
+        frames.append((zoom("trace-1.2", 2010, 462, 1190, 120) + "<br>" + zoom("trace-1.2", 2010, 1235, 1190, 240), "tool_error, with the printed row 13 in the result.", 6))
     else:
         frames.append((f"<h2>Trace of that run</h2>{tree(new_spans)}{drawn}", "The repair is now a failed tool span.", 6))
     s = summary
@@ -147,7 +156,7 @@ def main() -> None:
         ("Input tokens, all jobs", lambda r: f'{r["input_tokens"]:,}')))
     where = "" if cloud else "<p class=note>Local development runs.</p>"
     frames.append((f"<h2>{s['1.0']['jobs']} jobs per release</h2><table><tr><th></th><th>1.0</th><th>1.1</th><th>1.2</th></tr>{body}</table>{where}",
-                   "Green spans told me the tools worked. The arguments told me what they worked on.", 9))
+                   "The spans told me the tools worked. The arguments told me what they worked on.", 9))
 
     from playwright.sync_api import sync_playwright
     with tempfile.TemporaryDirectory() as tmp, sync_playwright() as p:
@@ -161,7 +170,7 @@ def main() -> None:
         browser.close()
         Path(tmp, "list.txt").write_text(playlist + f"file '{tmp}/{len(frames) - 1:03}.png'\n")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt", "-vf",
-                        "fps=25,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-movflags", "+faststart", str(target)], check=True)
+                        "fps=25,format=yuv420p", "-t", str(sum(f[2] for f in frames)), "-c:v", "libx264", "-crf", "18", "-movflags", "+faststart", str(target)], check=True)
     print(f"{target}: {sum(f[2] for f in frames):.0f} s, {len(frames)} frames, {'Sentry' if cloud else 'LOCAL'} data")
 
 
