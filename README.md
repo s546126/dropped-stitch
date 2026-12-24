@@ -4,7 +4,11 @@ An AI agent that proof-reads knitting patterns printed in 1846. It reads the pag
 shorthand, knits it on a simulated needle and reports the rows that are misprinted. Every model call, tool call and
 token count goes to Sentry Agent Tracing.
 
+![Row 13 of the pattern, with the five words the printer left out](media/cover.png)
+
 Built for the [Sentry Agent Tracing Challenge](https://dev.to/challenges/sentry-2026-12-02).
+
+The article is in [article/article.md](article/article.md), and the 100-second video is [media/demo.mp4](media/demo.mp4).
 
 ## Run it
 
