@@ -21,6 +21,16 @@ AGENT = "Dropped Stitch"
 _OFFLINE_DSN = "https://offline@o0.ingest.invalid/0"
 
 
+def _without_dsn(envelope: bytes) -> bytes:
+    """The envelope header carries the DSN's key and organisation. Keep them out of the local copy."""
+    header, rest = envelope.split(b"\n", 1)
+    fields = json.loads(header)
+    fields.pop("dsn", None)
+    for name in ("public_key", "org_id"):
+        fields.get("trace", {}).pop(name, None)
+    return json.dumps(fields).encode() + b"\n" + rest
+
+
 class RecordingTransport(HttpTransport):
     """Keeps a local copy of every envelope, and sends it to Sentry only if SENTRY_DSN is set.
 
@@ -36,7 +46,7 @@ class RecordingTransport(HttpTransport):
         if self.directory is not None:
             body = io.BytesIO()
             envelope.serialize_into(body)
-            (self.directory / f"{time.time_ns()}-{os.getpid()}.envelope").write_bytes(body.getvalue())
+            (self.directory / f"{time.time_ns()}-{os.getpid()}.envelope").write_bytes(_without_dsn(body.getvalue()))
         if self.online:
             super().capture_envelope(envelope)
 

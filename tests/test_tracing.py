@@ -71,3 +71,35 @@ def test_a_lost_envelope_is_an_error_not_a_success(monkeypatch):
         tracing.deliver()
     monkeypatch.delenv("SENTRY_DSN")
     tracing.init("test")
+
+
+def test_the_dsn_never_reaches_disk_or_output(tmp_path, monkeypatch, capfd):
+    import http.server
+    import threading
+
+    class Ok(http.server.BaseHTTPRequestHandler):
+        def do_POST(self):
+            self.rfile.read(int(self.headers.get("Content-Length", 0)))
+            self.send_response(200)
+            self.end_headers()
+            self.wfile.write(b"{}")
+
+        def log_message(self, *_):
+            pass
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Ok)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    monkeypatch.setenv("SENTRY_DSN", f"http://5ec4e7k3y@127.0.0.1:{server.server_port}/424242")
+    monkeypatch.setattr(tracing.RecordingTransport, "accepted", 0)
+    monkeypatch.setattr(tracing.RecordingTransport, "lost", 0)
+    tracing.init("test", record_to=tmp_path)
+    with tracing.tool_span("knit_rows", "", {}):
+        pass
+    print(tracing.deliver())
+    server.shutdown()
+    recorded = b"".join(p.read_bytes() for p in tmp_path.iterdir())
+    out = "".join(capfd.readouterr())
+    assert recorded and "accepted by" in out
+    for secret in ("5ec4e7k3y", "424242"):
+        assert secret.encode() not in recorded and secret not in out
+    monkeypatch.delenv("SENTRY_DSN")
+    tracing.init("test")
