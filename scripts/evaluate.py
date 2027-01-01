@@ -28,7 +28,7 @@ def job(version: str, pattern_id: str, control: bool, run: int, out: str) -> dic
 
 
 def main() -> None:
-    from dropped_stitch import patterns
+    from dropped_stitch import agent, patterns
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", choices=("1.0", "1.1", "1.2"), required=True)
     ap.add_argument("--runs", type=int, default=3)
@@ -40,7 +40,13 @@ def main() -> None:
         futures = [pool.submit(job, a.version, p, control, i, a.out) for i in range(a.first_run, a.first_run + a.runs)
                    for p in a.patterns for control in (False, True) if not control or p in patterns.CONTROLS]
         for f in futures:
-            r = f.result()
+            try:
+                r = f.result()
+            except TypeError as exc:
+                if not agent.lacks_credentials(exc):
+                    raise
+                pool.shutdown(cancel_futures=True)
+                sys.exit("No Anthropic key found. Set ANTHROPIC_API_KEY; every run calls the model.")
             print(f"{r['pattern_id']:14} {'control' if r['control'] else '':7} run {r['run']}  misprints {r['misprints']!s:10} {r['turns']:2} model calls "
                   f"{r['input_tokens']:7} in {r['output_tokens']:6} out {r['seconds']:6}s  {r['trace_id']}", flush=True)
 

@@ -255,6 +255,11 @@ def proofread(pattern_id: str, client: anthropic.Anthropic, version: str = "1.0"
                   round(time.perf_counter() - started, 2))
 
 
+def lacks_credentials(exc: TypeError) -> bool:
+    """The SDK looks for a key only when it sends the first request, and then raises a bare TypeError."""
+    return "Could not resolve authentication method" in str(exc)
+
+
 def start_job(job_id: str) -> None:
     """One trace and one Sentry conversation per proof-reading job."""
     sentry_sdk.traces.new_trace()
