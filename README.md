@@ -15,6 +15,12 @@ Built for the [Sentry Agent Tracing Challenge](https://dev.to/challenges/sentry-
 
 ```sh
 python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python -m dropped_stitch shawl-diamond --no-model    # no key: only adds up the stitches as printed
+```
+
+To run the agent itself:
+
+```sh
 export ANTHROPIC_API_KEY=...                    # a job costs well under one US cent with Claude Haiku 5.5
 read -rs SENTRY_DSN && export SENTRY_DSN        # optional; without it nothing is sent anywhere
 .venv/bin/python -m dropped_stitch shawl-diamond --version 1.2
@@ -35,12 +41,17 @@ shape of the spans.
 ## Repeat the experiment
 
 ```sh
-.venv/bin/python scripts/evaluate.py --version 1.0 --runs 3    # 11 patterns + 6 controls, three times
-.venv/bin/python scripts/summarize.py runs/local
+.venv/bin/python scripts/summarize.py runs/local                 # the recorded results, no key needed
+.venv/bin/python scripts/evaluate.py --version 1.0 --runs 3 --out runs/mine   # 11 patterns + 6 controls, three times
+.venv/bin/python scripts/summarize.py runs/mine
 scripts/cloud_run.sh                                           # everything, sent to your Sentry project
 ```
 
 `runs/sentry` holds the runs behind the article; Sentry accepted all 174 of them. `runs/local` holds earlier development runs. They were recorded by the Sentry SDK on this machine and never reached Sentry.
+
+The raw spans of both are not in git. For them `summarize.py` prints the committed `summary.json`; for runs you make yourself
+it works everything out from the spans. `evaluate.py` and `cloud_run.sh` need an `ANTHROPIC_API_KEY`. Without `--out`, `evaluate.py`
+writes into the committed `runs/local`.
 
 ## The text and the ground truth
 

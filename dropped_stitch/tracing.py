@@ -34,7 +34,7 @@ def _without_dsn(envelope: bytes) -> bytes:
 class RecordingTransport(HttpTransport):
     """Keeps a local copy of every envelope, and sends it to Sentry only if SENTRY_DSN is set.
 
-    The copy is for auditing with scripts/audit.py. It is never a substitute for the trace in Sentry.
+    The copy is what scripts/summarize.py reads. It is never a substitute for the trace in Sentry.
     """
 
     directory: Path | None = None

@@ -2,6 +2,8 @@
 
 Writes <folder>/summary.json and prints a table. Tokens, durations, tool arguments and tool results are read from
 the spans; only the final report is read from the job files.
+
+The spans (v*/envelopes) are not in git. For a folder that came without them, this prints its committed summary.json.
 """
 from __future__ import annotations
 
@@ -50,7 +52,10 @@ def one_version(folder: Path) -> dict:
         mine = by_trace[job["trace_id"]]
         chats = [s for s in mine if s["attributes"]["sentry.op"] == "gen_ai.chat"]
         tools = [s for s in mine if s["attributes"]["sentry.op"] == "gen_ai.execute_tool"]
-        root = next(s for s in mine if s["attributes"]["sentry.op"] == "gen_ai.invoke_agent")
+        root = next((s for s in mine if s["attributes"]["sentry.op"] == "gen_ai.invoke_agent"), None)
+        if root is None:
+            sys.exit(f"no recorded spans for {pid} run {job['run']} in {folder}. Give evaluate.py a new --out folder, "
+                     "so that its runs do not mix with the ones in git.")
         tin = sum(s["attributes"]["gen_ai.usage.input_tokens"] for s in chats)
         tout = sum(s["attributes"]["gen_ai.usage.output_tokens"] for s in chats)
 # The span counts cached prompt tokens as input; the API reports them separately. The span is the full number.
@@ -124,9 +129,22 @@ def one_version(folder: Path) -> dict:
 
 
 def main() -> None:
+    if len(sys.argv) != 2:
+        sys.exit("usage: python scripts/summarize.py runs/local")
     folder = Path(sys.argv[1])
-    out = {p.name[1:]: one_version(p) for p in sorted(folder.glob("v*")) if p.is_dir()}
-    (folder / "summary.json").write_text(json.dumps(out, indent=1) + "\n")
+    versions = [p for p in sorted(folder.glob("v*")) if p.is_dir()]
+    if not versions:
+        sys.exit(f"no runs in {folder}")
+    bare = [p.name for p in versions if not any((p / "envelopes").glob("*.envelope"))]
+    summary = folder / "summary.json"
+    if len(bare) == len(versions) and summary.exists():
+        print(f"The recorded spans of {folder} are not in git. This is its committed summary.json.\n")
+        out = json.loads(summary.read_text())
+    elif bare:
+        sys.exit(f"no recorded spans in {folder} for {', '.join(bare)}; run scripts/evaluate.py for them again")
+    else:
+        out = {p.name[1:]: one_version(p) for p in versions}
+        summary.write_text(json.dumps(out, indent=1) + "\n")
     keys = [k for k in next(iter(out.values())) if k != "traces"]
     print(f"{'':22}" + "".join(f"{v:>12}" for v in out))
     for k in keys:
